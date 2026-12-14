@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>WVS Economic Benchmark</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css"><script defer src="ui.js"></script></head>
+<body><header><div class="wrap top">
+<nav><button id="bench" class="current">Benchmark</button><button id="study">Study results</button><button id="history">Run history</button><button id="method">Method</button></nav>
+<div class="local"><i></i><span id="online">Local session</span></div><button class="icon" id="quit" title="Quit WVS Economic Benchmark" aria-label="Quit WVS Economic Benchmark" data-icon="power"></button></div></header>
+<main class="wrap"><div class="heading"><div><h1>WVS Economic Benchmark</h1><p>Compare local language models with the World Values Survey.</p></div><div class="wave"><span data-icon="globe"></span> Wave 7 <b>·</b> 2017–2023</div></div>
+<div id="fatal" role="alert"></div>
+<div class="layout"><aside><section id="setup"><h2><span data-icon="settings"></span>Run setup</h2>
+<fieldset id="controls" disabled>
+<label for="country">Country or territory</label><div class="pick"><button class="input" id="country" aria-expanded="false">Reading survey…</button>
+<div class="menu" id="countries" hidden><input id="search" type="search" placeholder="Find a country…" aria-label="Find a country"><div class="scroll" id="places"></div></div></div>
+<div class="label"><label for="models">Local models</label><button id="add" class="text">+ Add model</button></div>
+<div class="pick"><button class="input" id="models" aria-expanded="false">Select models</button><div id="modelmenu" class="menu" hidden></div></div>
+<div id="selected"></div><div id="hint"></div>
+<label for="questions">Survey question</label>
+<div class="select"><select id="questions"><option value="both">Both questions</option><option value="Q106">Q106 · Income equality</option><option value="Q107">Q107 · Business ownership</option></select></div>
+<div class="switchrow"><label for="groups">Include income groups</label><input type="checkbox" checked id="groups" role="switch"></div>
+<div class="switchrow"><label for="n">Draws per profile</label><div class="step"><button id="less" aria-label="Fewer draws">−</button><input id="n" type="number" value="50" min="1" max="500"><button id="more" aria-label="More draws">+</button></div></div>
+<details id="opts"><summary>Prompt settings</summary>
+<label for="word">Income description</label><div class="select"><select id="word"><option value="numbers">Numbered steps (1–4, 7–10)</option><option value="words">Bottom / top four steps</option></select></div>
+<p>English · Temperature 1 · 8 tokens</p></details>
+</fieldset><div class="estimate"><span id="count"></span><button id="preview" class="text">View prompts</button></div>
+<button class="primary" id="run" disabled>Run benchmark</button>
+<div id="progress" hidden role="status"></div></section>
+<p class="privacy"><span data-icon="lock"></span>Models and responses stay on this device.</p></aside>
+<div class="right"><div id="output"><section class="loading">Loading benchmarks…</section></div></div></div>
+<footer>World Values Survey · Wave 7, v6.0 <button class="text" id="source">Data &amp; scoring</button></footer>
+</main><dialog id="dialog" aria-labelledby="title"><div class="dialoghead"><h2 id="title"></h2><button id="close" data-icon="close" class="icon" aria-label="Close"></button></div><div id="body"></div></dialog>
+<div id="toast" role="status" hidden></div></body></html>

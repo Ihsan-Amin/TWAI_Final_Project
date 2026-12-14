@@ -1,0 +1,4 @@
+# Preserve the signed app resources and the Windows launcher's line endings.
+**/Contents/** -text
+*.cmd -text
+*.zip binary

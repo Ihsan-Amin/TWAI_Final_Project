@@ -4,6 +4,8 @@ Trustworthy AI, William & Mary
 
 Code and data for my final project. I tested GLM-4.7-Flash, Inkling 2 Mini and Arete-27B on two questions (Q106 and Q107) from Wave 7 of the World Values Survey (WVS) and compared each model's national averages and income gaps in Bangladesh, Brazil and the U.S. to the survey.
 
+[Download WVS Economic Benchmark for Windows or macOS](https://github.com/Ihsan-Amin/TWAI_Final_Project/raw/refs/heads/main/benchmark/WVS_Economic_Benchmark.zip) to explore the 4,500 saved responses or test your own models. Extract the ZIP and open the `.cmd` file on Windows or the `.app` on macOS. The app requires Python 3.9 or newer. [Setup and scoring details](benchmark/README.md).
+
 To run the analysis, use Python 3.10 or newer:
 
 ```sh

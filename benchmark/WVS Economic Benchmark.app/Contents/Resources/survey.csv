@@ -1,0 +1,3951 @@
+"code","country","year","q","group","score","n","weight"
+"ARG","Argentina",2017,"Q106","national",1,124,133.184829578
+"BOL","Bolivia",2017,"Q106","national",1,176,176
+"GRC","Greece",2017,"Q106","national",1,58,57.732463113
+"RUS","Russia",2017,"Q106","national",1,128,130.733119733
+"SRB","Serbia",2017,"Q106","national",1,103,103
+"USA","United States",2017,"Q106","national",1,517,556.804148715
+"AND","Andorra",2018,"Q106","national",1,78,78
+"AUS","Australia",2018,"Q106","national",1,260,235.505543656
+"BGD","Bangladesh",2018,"Q106","national",1,334,334
+"BRA","Brazil",2018,"Q106","national",1,521,520.248811311
+"CHL","Chile",2018,"Q106","national",1,232,237.485013902
+"CHN","China",2018,"Q106","national",1,285,283.215831532
+"COL","Colombia",2018,"Q106","national",1,251,251
+"ECU","Ecuador",2018,"Q106","national",1,227,227
+"EGY","Egypt",2018,"Q106","national",1,80,80
+"DEU","Germany",2018,"Q106","national",1,112,112
+"HKG","Hong Kong",2018,"Q106","national",1,52,62.143548013
+"IDN","Indonesia",2018,"Q106","national",1,349,332.120460314001
+"IRQ","Iraq",2018,"Q106","national",1,290,290
+"JOR","Jordan",2018,"Q106","national",1,93,93
+"KAZ","Kazakhstan",2018,"Q106","national",1,31,31
+"LBN","Lebanon",2018,"Q106","national",1,47,47
+"MYS","Malaysia",2018,"Q106","national",1,63,63
+"MEX","Mexico",2018,"Q106","national",1,319,319.014069603
+"NGA","Nigeria",2018,"Q106","national",1,87,87.1858927
+"PAK","Pakistan",2018,"Q106","national",1,243,243
+"PER","Peru",2018,"Q106","national",1,144,131.380391483
+"PRI","Puerto Rico",2018,"Q106","national",1,145,145
+"ROU","Romania",2018,"Q106","national",1,110,126.936307725
+"KOR","South Korea",2018,"Q106","national",1,6,6
+"THA","Thailand",2018,"Q106","national",1,199,206.29263406
+"TUR","Turkey",2018,"Q106","national",1,313,313
+"CYP","Cyprus",2019,"Q106","national",1,196,194.080827092001
+"JPN","Japan",2019,"Q106","national",1,79,79
+"MAC","Macau",2019,"Q106","national",1,50,50
+"PHL","Philippines",2019,"Q106","national",1,127,143.138132067
+"TWN","Taiwan",2019,"Q106","national",1,42,42.530938446
+"TUN","Tunisia",2019,"Q106","national",1,161,161
+"CAN","Canada",2020,"Q106","national",1,457,468.079872916
+"ETH","Ethiopia",2020,"Q106","national",1,303,303
+"GTM","Guatemala",2020,"Q106","national",1,112,112
+"IRN","Iran",2020,"Q106","national",1,197,197
+"KGZ","Kyrgyzstan",2020,"Q106","national",1,47,45.44735718
+"MNG","Mongolia",2020,"Q106","national",1,76,93.284422879
+"MMR","Myanmar",2020,"Q106","national",1,278,278
+"NZL","New Zealand",2020,"Q106","national",1,105,105
+"NIC","Nicaragua",2020,"Q106","national",1,165,165
+"SGP","Singapore",2020,"Q106","national",1,57,57.63369767
+"TJK","Tajikistan",2020,"Q106","national",1,12,12
+"UKR","Ukraine",2020,"Q106","national",1,97,94.85378432
+"VNM","Vietnam",2020,"Q106","national",1,44,44
+"ZWE","Zimbabwe",2020,"Q106","national",1,299,299
+"ARM","Armenia",2021,"Q106","national",1,43,42.85614266
+"KEN","Kenya",2021,"Q106","national",1,158,158
+"MDV","Maldives",2021,"Q106","national",1,206,206
+"MAR","Morocco",2021,"Q106","national",1,184,184
+"VEN","Venezuela",2021,"Q106","national",1,61,61
+"CZE","Czechia",2022,"Q106","national",1,55,62.827233826
+"GBR","Great Britain",2022,"Q106","national",1,329,290.134928379
+"LBY","Libya",2022,"Q106","national",1,42,42
+"NLD","Netherlands",2022,"Q106","national",1,208,208
+"NIR","Northern Ireland",2022,"Q106","national",1,63,63.230527263
+"SVK","Slovakia",2022,"Q106","national",1,136,131.308994992
+"URY","Uruguay",2022,"Q106","national",1,192,182.588167336
+"UZB","Uzbekistan",2022,"Q106","national",1,84,84
+"IND","India",2023,"Q106","national",1,150,147.716066703
+"ARG","Argentina",2017,"Q106","national",2,56,53.860949125
+"BOL","Bolivia",2017,"Q106","national",2,91,91
+"GRC","Greece",2017,"Q106","national",2,107,110.527817565
+"RUS","Russia",2017,"Q106","national",2,43,41.332418328
+"SRB","Serbia",2017,"Q106","national",2,43,43
+"USA","United States",2017,"Q106","national",2,115,105.787534092
+"AND","Andorra",2018,"Q106","national",2,91,91
+"AUS","Australia",2018,"Q106","national",2,82,70.780977129
+"BGD","Bangladesh",2018,"Q106","national",2,160,160
+"BRA","Brazil",2018,"Q106","national",2,59,59.137874537
+"CHL","Chile",2018,"Q106","national",2,119,110.764734639
+"CHN","China",2018,"Q106","national",2,228,218.752129065
+"COL","Colombia",2018,"Q106","national",2,49,49
+"ECU","Ecuador",2018,"Q106","national",2,27,27
+"EGY","Egypt",2018,"Q106","national",2,45,45
+"DEU","Germany",2018,"Q106","national",2,66,66
+"HKG","Hong Kong",2018,"Q106","national",2,42,46.549147851
+"IDN","Indonesia",2018,"Q106","national",2,109,102.188757333
+"IRQ","Iraq",2018,"Q106","national",2,125,125
+"JOR","Jordan",2018,"Q106","national",2,12,12
+"KAZ","Kazakhstan",2018,"Q106","national",2,14,14
+"LBN","Lebanon",2018,"Q106","national",2,95,95
+"MYS","Malaysia",2018,"Q106","national",2,35,35
+"MEX","Mexico",2018,"Q106","national",2,94,92.671641122
+"NGA","Nigeria",2018,"Q106","national",2,37,38.3841219
+"PAK","Pakistan",2018,"Q106","national",2,44,44
+"PER","Peru",2018,"Q106","national",2,87,95.976252829
+"PRI","Puerto Rico",2018,"Q106","national",2,26,26
+"ROU","Romania",2018,"Q106","national",2,23,28.94180347
+"KOR","South Korea",2018,"Q106","national",2,9,9
+"THA","Thailand",2018,"Q106","national",2,63,66.64950696
+"TUR","Turkey",2018,"Q106","national",2,158,158
+"CYP","Cyprus",2019,"Q106","national",2,71,66.681860957
+"JPN","Japan",2019,"Q106","national",2,27,27
+"MAC","Macau",2019,"Q106","national",2,29,29
+"PHL","Philippines",2019,"Q106","national",2,64,69.456377229
+"TWN","Taiwan",2019,"Q106","national",2,19,15.405013371
+"TUN","Tunisia",2019,"Q106","national",2,84,84
+"CAN","Canada",2020,"Q106","national",2,264,266.708848883
+"ETH","Ethiopia",2020,"Q106","national",2,52,52
+"GTM","Guatemala",2020,"Q106","national",2,26,26
+"IRN","Iran",2020,"Q106","national",2,27,27
+"KGZ","Kyrgyzstan",2020,"Q106","national",2,13,16.84955031
+"MNG","Mongolia",2020,"Q106","national",2,38,40.133392666
+"MMR","Myanmar",2020,"Q106","national",2,52,52
+"NZL","New Zealand",2020,"Q106","national",2,50,50
+"NIC","Nicaragua",2020,"Q106","national",2,19,19
+"SGP","Singapore",2020,"Q106","national",2,28,28.28512656
+"TJK","Tajikistan",2020,"Q106","national",2,26,26
+"UKR","Ukraine",2020,"Q106","national",2,28,27.320086564
+"VNM","Vietnam",2020,"Q106","national",2,17,17
+"ZWE","Zimbabwe",2020,"Q106","national",2,32,32
+"ARM","Armenia",2021,"Q106","national",2,5,5.66685913
+"KEN","Kenya",2021,"Q106","national",2,44,44
+"MDV","Maldives",2021,"Q106","national",2,93,93
+"MAR","Morocco",2021,"Q106","national",2,41,41
+"VEN","Venezuela",2021,"Q106","national",2,31,31
+"CZE","Czechia",2022,"Q106","national",2,32,36.276557654
+"GBR","Great Britain",2022,"Q106","national",2,97,80.566375188
+"LBY","Libya",2022,"Q106","national",2,119,119
+"NLD","Netherlands",2022,"Q106","national",2,81,81
+"NIR","Northern Ireland",2022,"Q106","national",2,23,21.368373358
+"SVK","Slovakia",2022,"Q106","national",2,66,61.965502027
+"URY","Uruguay",2022,"Q106","national",2,25,27.639572924
+"UZB","Uzbekistan",2022,"Q106","national",2,27,27
+"IND","India",2023,"Q106","national",2,46,50.001000157
+"ARG","Argentina",2017,"Q106","national",3,73,62.8024019
+"BOL","Bolivia",2017,"Q106","national",3,118,118
+"GRC","Greece",2017,"Q106","national",3,173,170.064825137
+"RUS","Russia",2017,"Q106","national",3,89,89.856089518
+"SRB","Serbia",2017,"Q106","national",3,62,62
+"USA","United States",2017,"Q106","national",3,222,176.854425579
+"AND","Andorra",2018,"Q106","national",3,70,70
+"AUS","Australia",2018,"Q106","national",3,112,112.227893179
+"BGD","Bangladesh",2018,"Q106","national",3,108,108
+"BRA","Brazil",2018,"Q106","national",3,77,78.657480836
+"CHL","Chile",2018,"Q106","national",3,109,101.433066763
+"CHN","China",2018,"Q106","national",3,311,311.702659519
+"COL","Colombia",2018,"Q106","national",3,58,58
+"ECU","Ecuador",2018,"Q106","national",3,29,29
+"EGY","Egypt",2018,"Q106","national",3,132,132
+"DEU","Germany",2018,"Q106","national",3,122,122
+"HKG","Hong Kong",2018,"Q106","national",3,118,127.423774203
+"IDN","Indonesia",2018,"Q106","national",3,116,124.20506931
+"IRQ","Iraq",2018,"Q106","national",3,104,104
+"JOR","Jordan",2018,"Q106","national",3,21,21
+"KAZ","Kazakhstan",2018,"Q106","national",3,29,29
+"LBN","Lebanon",2018,"Q106","national",3,102,102
+"MYS","Malaysia",2018,"Q106","national",3,62,62
+"MEX","Mexico",2018,"Q106","national",3,90,89.4728317330001
+"NGA","Nigeria",2018,"Q106","national",3,61,62.8514295999999
+"PAK","Pakistan",2018,"Q106","national",3,55,55
+"PER","Peru",2018,"Q106","national",3,84,88.188295196
+"PRI","Puerto Rico",2018,"Q106","national",3,20,20
+"ROU","Romania",2018,"Q106","national",3,27,26.394309293
+"KOR","South Korea",2018,"Q106","national",3,54,54
+"THA","Thailand",2018,"Q106","national",3,80,78.394130085
+"TUR","Turkey",2018,"Q106","national",3,216,216
+"CYP","Cyprus",2019,"Q106","national",3,101,109.156484859
+"JPN","Japan",2019,"Q106","national",3,125,125
+"MAC","Macau",2019,"Q106","national",3,79,79
+"PHL","Philippines",2019,"Q106","national",3,50,46.599336414
+"TWN","Taiwan",2019,"Q106","national",3,35,32.9528823
+"TUN","Tunisia",2019,"Q106","national",3,74,74
+"CAN","Canada",2020,"Q106","national",3,335,328.238997843
+"ETH","Ethiopia",2020,"Q106","national",3,27,27
+"GTM","Guatemala",2020,"Q106","national",3,19,19
+"IRN","Iran",2020,"Q106","national",3,22,22
+"KGZ","Kyrgyzstan",2020,"Q106","national",3,2,1.52646303
+"MNG","Mongolia",2020,"Q106","national",3,51,49.687031748
+"MMR","Myanmar",2020,"Q106","national",3,71,71
+"NZL","New Zealand",2020,"Q106","national",3,76,76
+"NIC","Nicaragua",2020,"Q106","national",3,24,24
+"SGP","Singapore",2020,"Q106","national",3,60,61.79975881
+"TJK","Tajikistan",2020,"Q106","national",3,32,32
+"UKR","Ukraine",2020,"Q106","national",3,89,88.0437167760001
+"VNM","Vietnam",2020,"Q106","national",3,15,15
+"ZWE","Zimbabwe",2020,"Q106","national",3,27,27
+"ARM","Armenia",2021,"Q106","national",3,5,4.84924259
+"KEN","Kenya",2021,"Q106","national",3,57,57
+"MDV","Maldives",2021,"Q106","national",3,86,86
+"MAR","Morocco",2021,"Q106","national",3,65,65
+"VEN","Venezuela",2021,"Q106","national",3,45,45
+"CZE","Czechia",2022,"Q106","national",3,66,67.41481065
+"GBR","Great Britain",2022,"Q106","national",3,176,177.882516753
+"LBY","Libya",2022,"Q106","national",3,62,62
+"NLD","Netherlands",2022,"Q106","national",3,214,214
+"NIR","Northern Ireland",2022,"Q106","national",3,30,31.517942536
+"SVK","Slovakia",2022,"Q106","national",3,98,99.970259908
+"URY","Uruguay",2022,"Q106","national",3,37,44.69792175
+"UZB","Uzbekistan",2022,"Q106","national",3,39,39
+"IND","India",2023,"Q106","national",3,65,67.260766969
+"ARG","Argentina",2017,"Q106","national",4,82,86.382205896
+"BOL","Bolivia",2017,"Q106","national",4,122,122
+"GRC","Greece",2017,"Q106","national",4,138,132.435559517
+"RUS","Russia",2017,"Q106","national",4,101,101.304969796
+"SRB","Serbia",2017,"Q106","national",4,67,67
+"USA","United States",2017,"Q106","national",4,226,209.36856429
+"AND","Andorra",2018,"Q106","national",4,49,49
+"AUS","Australia",2018,"Q106","national",4,93,88.434245205
+"BGD","Bangladesh",2018,"Q106","national",4,99,99
+"BRA","Brazil",2018,"Q106","national",4,82,83.192453479
+"CHL","Chile",2018,"Q106","national",4,115,101.745653948
+"CHN","China",2018,"Q106","national",4,209,222.676052545
+"COL","Colombia",2018,"Q106","national",4,73,73
+"ECU","Ecuador",2018,"Q106","national",4,46,46
+"EGY","Egypt",2018,"Q106","national",4,65,65
+"DEU","Germany",2018,"Q106","national",4,114,114
+"HKG","Hong Kong",2018,"Q106","national",4,129,120.44217974
+"IDN","Indonesia",2018,"Q106","national",4,121,130.147168059
+"IRQ","Iraq",2018,"Q106","national",4,76,76
+"JOR","Jordan",2018,"Q106","national",4,22,22
+"KAZ","Kazakhstan",2018,"Q106","national",4,70,70
+"LBN","Lebanon",2018,"Q106","national",4,137,137
+"MYS","Malaysia",2018,"Q106","national",4,62,62
+"MEX","Mexico",2018,"Q106","national",4,86,88.595351098
+"NGA","Nigeria",2018,"Q106","national",4,39,40.4742144
+"PAK","Pakistan",2018,"Q106","national",4,81,81
+"PER","Peru",2018,"Q106","national",4,76,75.157320306
+"PRI","Puerto Rico",2018,"Q106","national",4,24,24
+"ROU","Romania",2018,"Q106","national",4,34,32.589628054
+"KOR","South Korea",2018,"Q106","national",4,86,86
+"THA","Thailand",2018,"Q106","national",4,98,95.79898534
+"TUR","Turkey",2018,"Q106","national",4,237,237
+"CYP","Cyprus",2019,"Q106","national",4,87,87.479793227
+"JPN","Japan",2019,"Q106","national",4,120,120
+"MAC","Macau",2019,"Q106","national",4,69,69
+"PHL","Philippines",2019,"Q106","national",4,64,61.687293547
+"TWN","Taiwan",2019,"Q106","national",4,24,25.739953678
+"TUN","Tunisia",2019,"Q106","national",4,59,59
+"CAN","Canada",2020,"Q106","national",4,377,370.214105746
+"ETH","Ethiopia",2020,"Q106","national",4,16,16
+"GTM","Guatemala",2020,"Q106","national",4,41,41
+"IRN","Iran",2020,"Q106","national",4,30,30
+"KGZ","Kyrgyzstan",2020,"Q106","national",4,5,5.48600936
+"MNG","Mongolia",2020,"Q106","national",4,66,58.438156479
+"MMR","Myanmar",2020,"Q106","national",4,39,39
+"NZL","New Zealand",2020,"Q106","national",4,66,66
+"NIC","Nicaragua",2020,"Q106","national",4,39,39
+"SGP","Singapore",2020,"Q106","national",4,74,76.42206056
+"TJK","Tajikistan",2020,"Q106","national",4,40,40
+"UKR","Ukraine",2020,"Q106","national",4,109,108.524632216
+"VNM","Vietnam",2020,"Q106","national",4,17,17
+"ZWE","Zimbabwe",2020,"Q106","national",4,21,21
+"ARM","Armenia",2021,"Q106","national",4,11,11.02147236
+"KEN","Kenya",2021,"Q106","national",4,55,55
+"MDV","Maldives",2021,"Q106","national",4,62,62
+"MAR","Morocco",2021,"Q106","national",4,47,47
+"VEN","Venezuela",2021,"Q106","national",4,72,72
+"CZE","Czechia",2022,"Q106","national",4,75,80.549764191
+"GBR","Great Britain",2022,"Q106","national",4,186,185.29169977
+"LBY","Libya",2022,"Q106","national",4,49,49
+"NLD","Netherlands",2022,"Q106","national",4,218,218
+"NIR","Northern Ireland",2022,"Q106","national",4,18,16.898578043
+"SVK","Slovakia",2022,"Q106","national",4,103,106.875657317
+"URY","Uruguay",2022,"Q106","national",4,33,28.544280706
+"UZB","Uzbekistan",2022,"Q106","national",4,39,39
+"IND","India",2023,"Q106","national",4,69,72.107307149
+"ARG","Argentina",2017,"Q106","national",5,124,123.718072524
+"BOL","Bolivia",2017,"Q106","national",5,227,227
+"GRC","Greece",2017,"Q106","national",5,173,175.548195772
+"RUS","Russia",2017,"Q106","national",5,230,228.953988215
+"SRB","Serbia",2017,"Q106","national",5,148,148
+"USA","United States",2017,"Q106","national",5,442,467.716700606
+"AND","Andorra",2018,"Q106","national",5,138,138
+"AUS","Australia",2018,"Q106","national",5,198,207.104926051
+"BGD","Bangladesh",2018,"Q106","national",5,161,161
+"BRA","Brazil",2018,"Q106","national",5,237,237.874933849
+"CHL","Chile",2018,"Q106","national",5,170,156.902297169
+"CHN","China",2018,"Q106","national",5,449,449.551858473001
+"COL","Colombia",2018,"Q106","national",5,221,221
+"ECU","Ecuador",2018,"Q106","national",5,197,197
+"EGY","Egypt",2018,"Q106","national",5,98,98
+"DEU","Germany",2018,"Q106","national",5,275,275
+"HKG","Hong Kong",2018,"Q106","national",5,303,310.445783618
+"IDN","Indonesia",2018,"Q106","national",5,311,304.722966023
+"IRQ","Iraq",2018,"Q106","national",5,134,134
+"JOR","Jordan",2018,"Q106","national",5,69,69
+"KAZ","Kazakhstan",2018,"Q106","national",5,160,160
+"LBN","Lebanon",2018,"Q106","national",5,181,181
+"MYS","Malaysia",2018,"Q106","national",5,209,209
+"MEX","Mexico",2018,"Q106","national",5,229,230.702611002
+"NGA","Nigeria",2018,"Q106","national",5,57,57.0320725
+"PAK","Pakistan",2018,"Q106","national",5,151,151
+"PER","Peru",2018,"Q106","national",5,149,145.369383439
+"PRI","Puerto Rico",2018,"Q106","national",5,97,97
+"ROU","Romania",2018,"Q106","national",5,90,88.274702096
+"KOR","South Korea",2018,"Q106","national",5,107,107
+"THA","Thailand",2018,"Q106","national",5,312,313.63623179
+"TUR","Turkey",2018,"Q106","national",5,305,305
+"CYP","Cyprus",2019,"Q106","national",5,141,167.388627485
+"JPN","Japan",2019,"Q106","national",5,352,352
+"MAC","Macau",2019,"Q106","national",5,220,220
+"PHL","Philippines",2019,"Q106","national",5,194,190.075925613001
+"TWN","Taiwan",2019,"Q106","national",5,145,165.988766081
+"TUN","Tunisia",2019,"Q106","national",5,59,59
+"CAN","Canada",2020,"Q106","national",5,476,471.818016380999
+"ETH","Ethiopia",2020,"Q106","national",5,91,91
+"GTM","Guatemala",2020,"Q106","national",5,121,121
+"IRN","Iran",2020,"Q106","national",5,204,204
+"KGZ","Kyrgyzstan",2020,"Q106","national",5,101,106.49808544
+"MNG","Mongolia",2020,"Q106","national",5,232,230.977832407999
+"MMR","Myanmar",2020,"Q106","national",5,61,61
+"NZL","New Zealand",2020,"Q106","national",5,91,91
+"NIC","Nicaragua",2020,"Q106","national",5,143,143
+"SGP","Singapore",2020,"Q106","national",5,315,315.93450042
+"TJK","Tajikistan",2020,"Q106","national",5,68,68
+"UKR","Ukraine",2020,"Q106","national",5,199,203.574127707
+"VNM","Vietnam",2020,"Q106","national",5,49,49
+"ZWE","Zimbabwe",2020,"Q106","national",5,99,99
+"ARM","Armenia",2021,"Q106","national",5,74,67.58575389
+"KEN","Kenya",2021,"Q106","national",5,156,156
+"MDV","Maldives",2021,"Q106","national",5,119,119
+"MAR","Morocco",2021,"Q106","national",5,105,105
+"VEN","Venezuela",2021,"Q106","national",5,131,131
+"CZE","Czechia",2022,"Q106","national",5,149,151.783759056
+"GBR","Great Britain",2022,"Q106","national",5,366,369.409680376999
+"LBY","Libya",2022,"Q106","national",5,131,131
+"NLD","Netherlands",2022,"Q106","national",5,332,332
+"NIR","Northern Ireland",2022,"Q106","national",5,78,65.798803339
+"SVK","Slovakia",2022,"Q106","national",5,140,149.294214499
+"URY","Uruguay",2022,"Q106","national",5,120,129.296414054
+"UZB","Uzbekistan",2022,"Q106","national",5,134,134
+"IND","India",2023,"Q106","national",5,103,92.410405625
+"ARG","Argentina",2017,"Q106","national",6,112,117.681792086
+"BOL","Bolivia",2017,"Q106","national",6,137,137
+"GRC","Greece",2017,"Q106","national",6,75,76.650419719
+"RUS","Russia",2017,"Q106","national",6,195,195.324873135
+"SRB","Serbia",2017,"Q106","national",6,55,55
+"USA","United States",2017,"Q106","national",6,273,275.268715671
+"AND","Andorra",2018,"Q106","national",6,41,41
+"AUS","Australia",2018,"Q106","national",6,130,129.482767515
+"BGD","Bangladesh",2018,"Q106","national",6,93,93
+"BRA","Brazil",2018,"Q106","national",6,99,102.018245176
+"CHL","Chile",2018,"Q106","national",6,84,132.25284806
+"CHN","China",2018,"Q106","national",6,345,348.923981317
+"COL","Colombia",2018,"Q106","national",6,79,79
+"ECU","Ecuador",2018,"Q106","national",6,75,75
+"EGY","Egypt",2018,"Q106","national",6,58,58
+"DEU","Germany",2018,"Q106","national",6,153,153
+"HKG","Hong Kong",2018,"Q106","national",6,381,354.068213623
+"IDN","Indonesia",2018,"Q106","national",6,226,221.733996518
+"IRQ","Iraq",2018,"Q106","national",6,92,92
+"JOR","Jordan",2018,"Q106","national",6,55,55
+"KAZ","Kazakhstan",2018,"Q106","national",6,166,166
+"LBN","Lebanon",2018,"Q106","national",6,99,99
+"MYS","Malaysia",2018,"Q106","national",6,163,163
+"MEX","Mexico",2018,"Q106","national",6,129,130.987553825
+"NGA","Nigeria",2018,"Q106","national",6,73,75.1625811
+"PAK","Pakistan",2018,"Q106","national",6,141,141
+"PER","Peru",2018,"Q106","national",6,142,146.660450274
+"PRI","Puerto Rico",2018,"Q106","national",6,48,48
+"ROU","Romania",2018,"Q106","national",6,74,72.202835527
+"KOR","South Korea",2018,"Q106","national",6,178,178
+"THA","Thailand",2018,"Q106","national",6,172,171.10731933
+"TUR","Turkey",2018,"Q106","national",6,319,319
+"CYP","Cyprus",2019,"Q106","national",6,81,71.883928687
+"JPN","Japan",2019,"Q106","national",6,200,200
+"MAC","Macau",2019,"Q106","national",6,176,176
+"PHL","Philippines",2019,"Q106","national",6,99,100.610531013
+"TWN","Taiwan",2019,"Q106","national",6,93,95.694010717
+"TUN","Tunisia",2019,"Q106","national",6,107,107
+"CAN","Canada",2020,"Q106","national",6,427,422.799611135
+"ETH","Ethiopia",2020,"Q106","national",6,26,26
+"GTM","Guatemala",2020,"Q106","national",6,139,139
+"IRN","Iran",2020,"Q106","national",6,87,87
+"KGZ","Kyrgyzstan",2020,"Q106","national",6,31,32.26493647
+"MNG","Mongolia",2020,"Q106","national",6,208,195.249242448
+"MMR","Myanmar",2020,"Q106","national",6,53,53
+"NZL","New Zealand",2020,"Q106","national",6,74,74
+"NIC","Nicaragua",2020,"Q106","national",6,79,79
+"SGP","Singapore",2020,"Q106","national",6,249,251.09884507
+"TJK","Tajikistan",2020,"Q106","national",6,82,82
+"UKR","Ukraine",2020,"Q106","national",6,129,136.704002945
+"VNM","Vietnam",2020,"Q106","national",6,39,39
+"ZWE","Zimbabwe",2020,"Q106","national",6,45,45
+"ARM","Armenia",2021,"Q106","national",6,40,42.3256702
+"KEN","Kenya",2021,"Q106","national",6,146,146
+"MDV","Maldives",2021,"Q106","national",6,80,80
+"MAR","Morocco",2021,"Q106","national",6,152,152
+"VEN","Venezuela",2021,"Q106","national",6,76,76
+"CZE","Czechia",2022,"Q106","national",6,150,148.503525646
+"GBR","Great Britain",2022,"Q106","national",6,253,258.95727506
+"LBY","Libya",2022,"Q106","national",6,68,68
+"NLD","Netherlands",2022,"Q106","national",6,274,274
+"NIR","Northern Ireland",2022,"Q106","national",6,34,39.865562489
+"SVK","Slovakia",2022,"Q106","national",6,113,102.457607927
+"URY","Uruguay",2022,"Q106","national",6,59,54.478293398
+"UZB","Uzbekistan",2022,"Q106","national",6,98,98
+"IND","India",2023,"Q106","national",6,129,124.586924575
+"ARG","Argentina",2017,"Q106","national",7,135,123.484901069
+"BOL","Bolivia",2017,"Q106","national",7,213,213
+"GRC","Greece",2017,"Q106","national",7,174,174.789114936
+"RUS","Russia",2017,"Q106","national",7,199,197.565004162
+"SRB","Serbia",2017,"Q106","national",7,97,97
+"USA","United States",2017,"Q106","national",7,286,268.254847714
+"AND","Andorra",2018,"Q106","national",7,105,105
+"AUS","Australia",2018,"Q106","national",7,206,198.699597582
+"BGD","Bangladesh",2018,"Q106","national",7,79,79
+"BRA","Brazil",2018,"Q106","national",7,108,109.005438947
+"CHL","Chile",2018,"Q106","national",7,62,51.403496116
+"CHN","China",2018,"Q106","national",7,340,328.6844868
+"COL","Colombia",2018,"Q106","national",7,87,87
+"ECU","Ecuador",2018,"Q106","national",7,112,112
+"EGY","Egypt",2018,"Q106","national",7,121,121
+"DEU","Germany",2018,"Q106","national",7,226,226
+"HKG","Hong Kong",2018,"Q106","national",7,432,402.34764694
+"IDN","Indonesia",2018,"Q106","national",7,283,295.681490195
+"IRQ","Iraq",2018,"Q106","national",7,77,77
+"JOR","Jordan",2018,"Q106","national",7,100,100
+"KAZ","Kazakhstan",2018,"Q106","national",7,150,150
+"LBN","Lebanon",2018,"Q106","national",7,110,110
+"MYS","Malaysia",2018,"Q106","national",7,232,232
+"MEX","Mexico",2018,"Q106","national",7,139,137.761715188
+"NGA","Nigeria",2018,"Q106","national",7,108,112.0022318
+"PAK","Pakistan",2018,"Q106","national",7,141,141
+"PER","Peru",2018,"Q106","national",7,200,198.553093821
+"PRI","Puerto Rico",2018,"Q106","national",7,65,65
+"ROU","Romania",2018,"Q106","national",7,91,90.426906314
+"KOR","South Korea",2018,"Q106","national",7,408,408
+"THA","Thailand",2018,"Q106","national",7,176,175.68896813
+"TUR","Turkey",2018,"Q106","national",7,277,277
+"CYP","Cyprus",2019,"Q106","national",7,107,93.0859964169999
+"JPN","Japan",2019,"Q106","national",7,203,203
+"MAC","Macau",2019,"Q106","national",7,158,158
+"PHL","Philippines",2019,"Q106","national",7,99,87.7398564949999
+"TWN","Taiwan",2019,"Q106","national",7,202,199.72502981
+"TUN","Tunisia",2019,"Q106","national",7,116,116
+"CAN","Canada",2020,"Q106","national",7,560,578.824061124
+"ETH","Ethiopia",2020,"Q106","national",7,26,26
+"GTM","Guatemala",2020,"Q106","national",7,109,109
+"IRN","Iran",2020,"Q106","national",7,144,144
+"KGZ","Kyrgyzstan",2020,"Q106","national",7,53,53.64790991
+"MNG","Mongolia",2020,"Q106","national",7,264,221.588923886
+"MMR","Myanmar",2020,"Q106","national",7,74,74
+"NZL","New Zealand",2020,"Q106","national",7,115,115
+"NIC","Nicaragua",2020,"Q106","national",7,88,88
+"SGP","Singapore",2020,"Q106","national",7,335,332.63037514
+"TJK","Tajikistan",2020,"Q106","national",7,95,95
+"UKR","Ukraine",2020,"Q106","national",7,182,179.862438916
+"VNM","Vietnam",2020,"Q106","national",7,99,99
+"ZWE","Zimbabwe",2020,"Q106","national",7,55,55
+"ARM","Armenia",2021,"Q106","national",7,38,43.1266912
+"KEN","Kenya",2021,"Q106","national",7,130,130
+"MDV","Maldives",2021,"Q106","national",7,75,75
+"MAR","Morocco",2021,"Q106","national",7,60,60
+"VEN","Venezuela",2021,"Q106","national",7,113,113
+"CZE","Czechia",2022,"Q106","national",7,152,153.838351187
+"GBR","Great Britain",2022,"Q106","national",7,364,350.099581084999
+"LBY","Libya",2022,"Q106","national",7,54,54
+"NLD","Netherlands",2022,"Q106","national",7,318,318
+"NIR","Northern Ireland",2022,"Q106","national",7,54,54.95597744
+"SVK","Slovakia",2022,"Q106","national",7,134,139.36551198
+"URY","Uruguay",2022,"Q106","national",7,65,75.108320385
+"UZB","Uzbekistan",2022,"Q106","national",7,96,96
+"IND","India",2023,"Q106","national",7,161,153.698052239
+"ARG","Argentina",2017,"Q106","national",8,122,116.851878312
+"BOL","Bolivia",2017,"Q106","national",8,400,400
+"GRC","Greece",2017,"Q106","national",8,151,146.947589358
+"RUS","Russia",2017,"Q106","national",8,218,215.527279777
+"SRB","Serbia",2017,"Q106","national",8,99,99
+"USA","United States",2017,"Q106","national",8,174,170.13213063
+"AND","Andorra",2018,"Q106","national",8,190,190
+"AUS","Australia",2018,"Q106","national",8,275,261.916126761
+"BGD","Bangladesh",2018,"Q106","national",8,76,76
+"BRA","Brazil",2018,"Q106","national",8,95,94.762244601
+"CHL","Chile",2018,"Q106","national",8,44,41.10329653
+"CHN","China",2018,"Q106","national",8,453,461.794917022
+"COL","Colombia",2018,"Q106","national",8,165,165
+"ECU","Ecuador",2018,"Q106","national",8,132,132
+"EGY","Egypt",2018,"Q106","national",8,153,153
+"DEU","Germany",2018,"Q106","national",8,255,255
+"HKG","Hong Kong",2018,"Q106","national",8,409,412.25604976
+"IDN","Indonesia",2018,"Q106","national",8,522,511.595336182001
+"IRQ","Iraq",2018,"Q106","national",8,89,89
+"JOR","Jordan",2018,"Q106","national",8,137,137
+"KAZ","Kazakhstan",2018,"Q106","national",8,155,155
+"LBN","Lebanon",2018,"Q106","national",8,222,222
+"MYS","Malaysia",2018,"Q106","national",8,234,234
+"MEX","Mexico",2018,"Q106","national",8,198,192.554970222
+"NGA","Nigeria",2018,"Q106","national",8,146,147.3849753
+"PAK","Pakistan",2018,"Q106","national",8,145,145
+"PER","Peru",2018,"Q106","national",8,202,205.266824863
+"PRI","Puerto Rico",2018,"Q106","national",8,119,119
+"ROU","Romania",2018,"Q106","national",8,143,136.456864672
+"KOR","South Korea",2018,"Q106","national",8,292,292
+"THA","Thailand",2018,"Q106","national",8,170,159.735442638
+"TUR","Turkey",2018,"Q106","national",8,283,283
+"CYP","Cyprus",2019,"Q106","national",8,77,80.358552589
+"JPN","Japan",2019,"Q106","national",8,106,106
+"MAC","Macau",2019,"Q106","national",8,134,134
+"PHL","Philippines",2019,"Q106","national",8,184,181.985421827001
+"TWN","Taiwan",2019,"Q106","national",8,335,324.882770676
+"TUN","Tunisia",2019,"Q106","national",8,98,98
+"CAN","Canada",2020,"Q106","national",8,544,541.634372194
+"ETH","Ethiopia",2020,"Q106","national",8,78,78
+"GTM","Guatemala",2020,"Q106","national",8,123,123
+"IRN","Iran",2020,"Q106","national",8,233,233
+"KGZ","Kyrgyzstan",2020,"Q106","national",8,36,32.82147511
+"MNG","Mongolia",2020,"Q106","national",8,245,228.05077854
+"MMR","Myanmar",2020,"Q106","national",8,131,131
+"NZL","New Zealand",2020,"Q106","national",8,203,203
+"NIC","Nicaragua",2020,"Q106","national",8,155,155
+"SGP","Singapore",2020,"Q106","national",8,394,392.696733760001
+"TJK","Tajikistan",2020,"Q106","national",8,197,197
+"UKR","Ukraine",2020,"Q106","national",8,135,128.553018141
+"VNM","Vietnam",2020,"Q106","national",8,168,168
+"ZWE","Zimbabwe",2020,"Q106","national",8,75,75
+"ARM","Armenia",2021,"Q106","national",8,35,36.00961747
+"KEN","Kenya",2021,"Q106","national",8,121,121
+"MDV","Maldives",2021,"Q106","national",8,121,121
+"MAR","Morocco",2021,"Q106","national",8,75,75
+"VEN","Venezuela",2021,"Q106","national",8,175,175
+"CZE","Czechia",2022,"Q106","national",8,240,230.587419047
+"GBR","Great Britain",2022,"Q106","national",8,374,413.799894124999
+"LBY","Libya",2022,"Q106","national",8,74,74
+"NLD","Netherlands",2022,"Q106","national",8,179,179
+"NIR","Northern Ireland",2022,"Q106","national",8,60,71.032470043
+"SVK","Slovakia",2022,"Q106","national",8,160,160.558534854
+"URY","Uruguay",2022,"Q106","national",8,133,134.467998591
+"UZB","Uzbekistan",2022,"Q106","national",8,150,150
+"IND","India",2023,"Q106","national",8,228,235.892775866
+"ARG","Argentina",2017,"Q106","national",9,62,64.769936814
+"BOL","Bolivia",2017,"Q106","national",9,205,205
+"GRC","Greece",2017,"Q106","national",9,44,42.590632691
+"RUS","Russia",2017,"Q106","national",9,139,139.540901377
+"SRB","Serbia",2017,"Q106","national",9,94,94
+"USA","United States",2017,"Q106","national",9,71,72.287310509
+"AND","Andorra",2018,"Q106","national",9,110,110
+"AUS","Australia",2018,"Q106","national",9,132,134.742688337
+"BGD","Bangladesh",2018,"Q106","national",9,44,44
+"BRA","Brazil",2018,"Q106","national",9,46,45.898006243
+"CHL","Chile",2018,"Q106","national",9,19,22.722777252
+"CHN","China",2018,"Q106","national",9,171,169.240466379
+"COL","Colombia",2018,"Q106","national",9,118,118
+"ECU","Ecuador",2018,"Q106","national",9,72,72
+"EGY","Egypt",2018,"Q106","national",9,95,95
+"DEU","Germany",2018,"Q106","national",9,61,61
+"HKG","Hong Kong",2018,"Q106","national",9,85,84.626586049
+"IDN","Indonesia",2018,"Q106","national",9,336,377.568163096001
+"IRQ","Iraq",2018,"Q106","national",9,90,90
+"JOR","Jordan",2018,"Q106","national",9,98,98
+"KAZ","Kazakhstan",2018,"Q106","national",9,94,94
+"LBN","Lebanon",2018,"Q106","national",9,112,112
+"MYS","Malaysia",2018,"Q106","national",9,129,129
+"MEX","Mexico",2018,"Q106","national",9,105,107.08734704
+"NGA","Nigeria",2018,"Q106","national",9,99,96.1433838
+"PAK","Pakistan",2018,"Q106","national",9,126,126
+"PER","Peru",2018,"Q106","national",9,121,115.194943246
+"PRI","Puerto Rico",2018,"Q106","national",9,78,78
+"ROU","Romania",2018,"Q106","national",9,83,89.564197458
+"KOR","South Korea",2018,"Q106","national",9,83,83
+"THA","Thailand",2018,"Q106","national",9,95,97.380004212
+"TUR","Turkey",2018,"Q106","national",9,93,93
+"CYP","Cyprus",2019,"Q106","national",9,27,24.601033865
+"JPN","Japan",2019,"Q106","national",9,27,27
+"MAC","Macau",2019,"Q106","national",9,34,34
+"PHL","Philippines",2019,"Q106","national",9,93,82.651855341
+"TWN","Taiwan",2019,"Q106","national",9,114,105.316096544
+"TUN","Tunisia",2019,"Q106","national",9,104,104
+"CAN","Canada",2020,"Q106","national",9,243,241.286245462
+"ETH","Ethiopia",2020,"Q106","national",9,90,90
+"GTM","Guatemala",2020,"Q106","national",9,117,117
+"IRN","Iran",2020,"Q106","national",9,100,100
+"KGZ","Kyrgyzstan",2020,"Q106","national",9,45,39.69853433
+"MNG","Mongolia",2020,"Q106","national",9,172,177.32749695
+"MMR","Myanmar",2020,"Q106","national",9,79,79
+"NZL","New Zealand",2020,"Q106","national",9,82,82
+"NIC","Nicaragua",2020,"Q106","national",9,71,71
+"SGP","Singapore",2020,"Q106","national",9,141,142.63465448
+"TJK","Tajikistan",2020,"Q106","national",9,198,198
+"UKR","Ukraine",2020,"Q106","national",9,44,45.538241604
+"VNM","Vietnam",2020,"Q106","national",9,184,184
+"ZWE","Zimbabwe",2020,"Q106","national",9,62,62
+"ARM","Armenia",2021,"Q106","national",9,36,40.47951833
+"KEN","Kenya",2021,"Q106","national",9,59,59
+"MDV","Maldives",2021,"Q106","national",9,74,74
+"MAR","Morocco",2021,"Q106","national",9,88,88
+"VEN","Venezuela",2021,"Q106","national",9,191,191
+"CZE","Czechia",2022,"Q106","national",9,124,113.786951192
+"GBR","Great Britain",2022,"Q106","national",9,121,135.666529345
+"LBY","Libya",2022,"Q106","national",9,87,87
+"NLD","Netherlands",2022,"Q106","national",9,42,42
+"NIR","Northern Ireland",2022,"Q106","national",9,25,19.119233255
+"SVK","Slovakia",2022,"Q106","national",9,71,68.693235188
+"URY","Uruguay",2022,"Q106","national",9,59,51.830711023
+"UZB","Uzbekistan",2022,"Q106","national",9,85,85
+"IND","India",2023,"Q106","national",9,175,183.927695455
+"ARG","Argentina",2017,"Q106","national",10,90,89.457064619
+"BOL","Bolivia",2017,"Q106","national",10,325,325
+"GRC","Greece",2017,"Q106","national",10,70,73.180090938
+"RUS","Russia",2017,"Q106","national",10,427,428.818470178
+"SRB","Serbia",2017,"Q106","national",10,248,248
+"USA","United States",2017,"Q106","national",10,248,263.232992516
+"AND","Andorra",2018,"Q106","national",10,132,132
+"AUS","Australia",2018,"Q106","national",10,301,353.476171169
+"BGD","Bangladesh",2018,"Q106","national",10,46,46
+"BRA","Brazil",2018,"Q106","national",10,371,364.232906514
+"CHL","Chile",2018,"Q106","national",10,32,29.892507371
+"CHN","China",2018,"Q106","national",10,235,234.254036941
+"COL","Colombia",2018,"Q106","national",10,419,419
+"ECU","Ecuador",2018,"Q106","national",10,273,273
+"EGY","Egypt",2018,"Q106","national",10,345,345
+"DEU","Germany",2018,"Q106","national",10,122,122
+"HKG","Hong Kong",2018,"Q106","national",10,119,147.959285555
+"IDN","Indonesia",2018,"Q106","national",10,814,788.532327441999
+"IRQ","Iraq",2018,"Q106","national",10,123,123
+"JOR","Jordan",2018,"Q106","national",10,594,594
+"KAZ","Kazakhstan",2018,"Q106","national",10,379,379
+"LBN","Lebanon",2018,"Q106","national",10,91,91
+"MYS","Malaysia",2018,"Q106","national",10,124,124
+"MEX","Mexico",2018,"Q106","national",10,339,338.638431147
+"NGA","Nigeria",2018,"Q106","national",10,525,515.6561226
+"PAK","Pakistan",2018,"Q106","national",10,854,854
+"PER","Peru",2018,"Q106","national",10,151,150.520389332
+"PRI","Puerto Rico",2018,"Q106","national",10,499,499
+"ROU","Romania",2018,"Q106","national",10,560,544.665144775
+"KOR","South Korea",2018,"Q106","national",10,22,22
+"THA","Thailand",2018,"Q106","national",10,119,120.582835045
+"TUR","Turkey",2018,"Q106","national",10,161,161
+"CYP","Cyprus",2019,"Q106","national",10,93,90.601033865
+"JPN","Japan",2019,"Q106","national",10,38,38
+"MAC","Macau",2019,"Q106","national",10,72,72
+"PHL","Philippines",2019,"Q106","national",10,226,236.055288754001
+"TWN","Taiwan",2019,"Q106","national",10,214,214.764538384
+"TUN","Tunisia",2019,"Q106","national",10,340,340
+"CAN","Canada",2020,"Q106","national",10,335,328.396075093
+"ETH","Ethiopia",2020,"Q106","national",10,510,510
+"GTM","Guatemala",2020,"Q106","national",10,409,409
+"IRN","Iran",2020,"Q106","national",10,446,446
+"KGZ","Kyrgyzstan",2020,"Q106","national",10,859,857.23937022
+"MNG","Mongolia",2020,"Q106","national",10,286,343.262722092999
+"MMR","Myanmar",2020,"Q106","national",10,362,362
+"NZL","New Zealand",2020,"Q106","national",10,117,117
+"NIC","Nicaragua",2020,"Q106","national",10,417,417
+"SGP","Singapore",2020,"Q106","national",10,348,342.05988435
+"TJK","Tajikistan",2020,"Q106","national",10,450,450
+"UKR","Ukraine",2020,"Q106","national",10,224,223.112026285
+"VNM","Vietnam",2020,"Q106","national",10,568,568
+"ZWE","Zimbabwe",2020,"Q106","national",10,500,500
+"ARM","Armenia",2021,"Q106","national",10,927,921.890994790005
+"KEN","Kenya",2021,"Q106","national",10,331,331
+"MDV","Maldives",2021,"Q106","national",10,120,120
+"MAR","Morocco",2021,"Q106","national",10,383,383
+"VEN","Venezuela",2021,"Q106","national",10,295,295
+"CZE","Czechia",2022,"Q106","national",10,156,153.523416492
+"GBR","Great Britain",2022,"Q106","national",10,295,299.186061825
+"LBY","Libya",2022,"Q106","national",10,348,348
+"NLD","Netherlands",2022,"Q106","national",10,111,111
+"NIR","Northern Ireland",2022,"Q106","national",10,60,62.42697855
+"SVK","Slovakia",2022,"Q106","national",10,175,176.65203988
+"URY","Uruguay",2022,"Q106","national",10,262,259.397447657
+"UZB","Uzbekistan",2022,"Q106","national",10,463,463
+"IND","India",2023,"Q106","national",10,525,521.414632724999
+"ARG","Argentina",2017,"Q106","low",1,49,55.60485421
+"BOL","Bolivia",2017,"Q106","low",1,74,74
+"GRC","Greece",2017,"Q106","low",1,32,32.899954269
+"RUS","Russia",2017,"Q106","low",1,78,79.628279671
+"SRB","Serbia",2017,"Q106","low",1,57,57
+"USA","United States",2017,"Q106","low",1,232,224.63724247
+"AND","Andorra",2018,"Q106","low",1,35,35
+"AUS","Australia",2018,"Q106","low",1,121,119.335745172
+"BGD","Bangladesh",2018,"Q106","low",1,98,98
+"BRA","Brazil",2018,"Q106","low",1,289,288.191171924
+"CHL","Chile",2018,"Q106","low",1,115,141.310989031
+"CHN","China",2018,"Q106","low",1,178,175.952918669
+"COL","Colombia",2018,"Q106","low",1,138,138
+"ECU","Ecuador",2018,"Q106","low",1,103,103
+"EGY","Egypt",2018,"Q106","low",1,32,32
+"DEU","Germany",2018,"Q106","low",1,50,50
+"HKG","Hong Kong",2018,"Q106","low",1,26,35.380148609
+"IDN","Indonesia",2018,"Q106","low",1,242,224.402519461
+"IRQ","Iraq",2018,"Q106","low",1,152,152
+"JOR","Jordan",2018,"Q106","low",1,50,50
+"KAZ","Kazakhstan",2018,"Q106","low",1,9,9
+"LBN","Lebanon",2018,"Q106","low",1,17,17
+"MYS","Malaysia",2018,"Q106","low",1,40,40
+"MEX","Mexico",2018,"Q106","low",1,209,209.979682655
+"NGA","Nigeria",2018,"Q106","low",1,52,52.9521575
+"PAK","Pakistan",2018,"Q106","low",1,143,143
+"PER","Peru",2018,"Q106","low",1,46,34.618560689
+"PRI","Puerto Rico",2018,"Q106","low",1,66,66
+"ROU","Romania",2018,"Q106","low",1,48,55.14840204
+"KOR","South Korea",2018,"Q106","low",1,6,6
+"THA","Thailand",2018,"Q106","low",1,80,80.149773765
+"TUR","Turkey",2018,"Q106","low",1,124,124
+"CYP","Cyprus",2019,"Q106","low",1,58,66.636278086
+"JPN","Japan",2019,"Q106","low",1,53,53
+"MAC","Macau",2019,"Q106","low",1,24,24
+"PHL","Philippines",2019,"Q106","low",1,69,79.1793588549999
+"TWN","Taiwan",2019,"Q106","low",1,26,27.523445248
+"TUN","Tunisia",2019,"Q106","low",1,93,93
+"CAN","Canada",2020,"Q106","low",1,161,184.188888066
+"ETH","Ethiopia",2020,"Q106","low",1,140,140
+"GTM","Guatemala",2020,"Q106","low",1,24,24
+"IRN","Iran",2020,"Q106","low",1,131,131
+"KGZ","Kyrgyzstan",2020,"Q106","low",1,24,24.28605214
+"MNG","Mongolia",2020,"Q106","low",1,36,41.922458803
+"MMR","Myanmar",2020,"Q106","low",1,113,113
+"NZL","New Zealand",2020,"Q106","low",1,42,42
+"NIC","Nicaragua",2020,"Q106","low",1,85,85
+"SGP","Singapore",2020,"Q106","low",1,29,29.65519811
+"TJK","Tajikistan",2020,"Q106","low",1,5,5
+"UKR","Ukraine",2020,"Q106","low",1,69,67.128763287
+"VNM","Vietnam",2020,"Q106","low",1,13,13
+"ZWE","Zimbabwe",2020,"Q106","low",1,189,189
+"ARM","Armenia",2021,"Q106","low",1,14,15.24109423
+"KEN","Kenya",2021,"Q106","low",1,80,80
+"MDV","Maldives",2021,"Q106","low",1,52,52
+"MAR","Morocco",2021,"Q106","low",1,35,35
+"VEN","Venezuela",2021,"Q106","low",1,37,37
+"CZE","Czechia",2022,"Q106","low",1,40,47.122627025
+"GBR","Great Britain",2022,"Q106","low",1,142,112.207282432
+"LBY","Libya",2022,"Q106","low",1,13,13
+"NLD","Netherlands",2022,"Q106","low",1,91,91
+"NIR","Northern Ireland",2022,"Q106","low",1,30,22.451657758
+"SVK","Slovakia",2022,"Q106","low",1,75,71.019661554
+"URY","Uruguay",2022,"Q106","low",1,77,70.35370401
+"UZB","Uzbekistan",2022,"Q106","low",1,29,29
+"IND","India",2023,"Q106","low",1,61,60.744316359
+"ARG","Argentina",2017,"Q106","low",2,28,28.389134472
+"BOL","Bolivia",2017,"Q106","low",2,49,49
+"GRC","Greece",2017,"Q106","low",2,57,59.939968419
+"RUS","Russia",2017,"Q106","low",2,30,30.028134668
+"SRB","Serbia",2017,"Q106","low",2,23,23
+"USA","United States",2017,"Q106","low",2,43,46.253599848
+"AND","Andorra",2018,"Q106","low",2,39,39
+"AUS","Australia",2018,"Q106","low",2,29,26.670740883
+"BGD","Bangladesh",2018,"Q106","low",2,44,44
+"BRA","Brazil",2018,"Q106","low",2,32,32.1393676
+"CHL","Chile",2018,"Q106","low",2,57,52.252747024
+"CHN","China",2018,"Q106","low",2,114,106.626101392
+"COL","Colombia",2018,"Q106","low",2,22,22
+"ECU","Ecuador",2018,"Q106","low",2,12,12
+"EGY","Egypt",2018,"Q106","low",2,15,15
+"DEU","Germany",2018,"Q106","low",2,27,27
+"HKG","Hong Kong",2018,"Q106","low",2,21,24.475630601
+"IDN","Indonesia",2018,"Q106","low",2,85,80.77964346
+"IRQ","Iraq",2018,"Q106","low",2,78,78
+"JOR","Jordan",2018,"Q106","low",2,4,4
+"KAZ","Kazakhstan",2018,"Q106","low",2,1,1
+"LBN","Lebanon",2018,"Q106","low",2,45,45
+"MYS","Malaysia",2018,"Q106","low",2,25,25
+"MEX","Mexico",2018,"Q106","low",2,48,46.557998982
+"NGA","Nigeria",2018,"Q106","low",2,22,22.9533273
+"PAK","Pakistan",2018,"Q106","low",2,20,20
+"PER","Peru",2018,"Q106","low",2,47,45.909313812
+"PRI","Puerto Rico",2018,"Q106","low",2,7,7
+"ROU","Romania",2018,"Q106","low",2,16,20.587824284
+"KOR","South Korea",2018,"Q106","low",2,4,4
+"THA","Thailand",2018,"Q106","low",2,31,31.303767677
+"TUR","Turkey",2018,"Q106","low",2,56,56
+"CYP","Cyprus",2019,"Q106","low",2,24,28.79793227
+"JPN","Japan",2019,"Q106","low",2,19,19
+"MAC","Macau",2019,"Q106","low",2,11,11
+"PHL","Philippines",2019,"Q106","low",2,38,39.545860995
+"TWN","Taiwan",2019,"Q106","low",2,12,9.144835081
+"TUN","Tunisia",2019,"Q106","low",2,49,49
+"CAN","Canada",2020,"Q106","low",2,95,103.467779378
+"ETH","Ethiopia",2020,"Q106","low",2,23,23
+"GTM","Guatemala",2020,"Q106","low",2,7,7
+"IRN","Iran",2020,"Q106","low",2,22,22
+"KGZ","Kyrgyzstan",2020,"Q106","low",2,6,8.13459974
+"MNG","Mongolia",2020,"Q106","low",2,9,11.334952757
+"MMR","Myanmar",2020,"Q106","low",2,21,21
+"NZL","New Zealand",2020,"Q106","low",2,22,22
+"NIC","Nicaragua",2020,"Q106","low",2,10,10
+"SGP","Singapore",2020,"Q106","low",2,12,12.5506655
+"TJK","Tajikistan",2020,"Q106","low",2,9,9
+"UKR","Ukraine",2020,"Q106","low",2,13,12.477798299
+"VNM","Vietnam",2020,"Q106","low",2,5,5
+"ZWE","Zimbabwe",2020,"Q106","low",2,23,23
+"ARM","Armenia",2021,"Q106","low",2,3,4.18360345
+"KEN","Kenya",2021,"Q106","low",2,24,24
+"MDV","Maldives",2021,"Q106","low",2,34,34
+"MAR","Morocco",2021,"Q106","low",2,12,12
+"VEN","Venezuela",2021,"Q106","low",2,18,18
+"CZE","Czechia",2022,"Q106","low",2,21,25.688359494
+"GBR","Great Britain",2022,"Q106","low",2,38,24.309079985
+"LBY","Libya",2022,"Q106","low",2,44,44
+"NLD","Netherlands",2022,"Q106","low",2,29,29
+"NIR","Northern Ireland",2022,"Q106","low",2,7,3.558826256
+"SVK","Slovakia",2022,"Q106","low",2,38,35.644463192
+"URY","Uruguay",2022,"Q106","low",2,13,12.002918116
+"UZB","Uzbekistan",2022,"Q106","low",2,12,12
+"IND","India",2023,"Q106","low",2,35,35.70785105
+"ARG","Argentina",2017,"Q106","low",3,32,26.091311611
+"BOL","Bolivia",2017,"Q106","low",3,53,53
+"GRC","Greece",2017,"Q106","low",3,85,84.928681061
+"RUS","Russia",2017,"Q106","low",3,50,50.844664992
+"SRB","Serbia",2017,"Q106","low",3,23,23
+"USA","United States",2017,"Q106","low",3,67,48.803104824
+"AND","Andorra",2018,"Q106","low",3,27,27
+"AUS","Australia",2018,"Q106","low",3,34,35.143323335
+"BGD","Bangladesh",2018,"Q106","low",3,36,36
+"BRA","Brazil",2018,"Q106","low",3,45,45.987259539
+"CHL","Chile",2018,"Q106","low",3,59,58.991408674
+"CHN","China",2018,"Q106","low",3,165,173.194641739
+"COL","Colombia",2018,"Q106","low",3,39,39
+"ECU","Ecuador",2018,"Q106","low",3,16,16
+"EGY","Egypt",2018,"Q106","low",3,32,32
+"DEU","Germany",2018,"Q106","low",3,46,46
+"HKG","Hong Kong",2018,"Q106","low",3,54,64.882276148
+"IDN","Indonesia",2018,"Q106","low",3,76,82.477895463
+"IRQ","Iraq",2018,"Q106","low",3,58,58
+"JOR","Jordan",2018,"Q106","low",3,10,10
+"KAZ","Kazakhstan",2018,"Q106","low",3,15,15
+"LBN","Lebanon",2018,"Q106","low",3,51,51
+"MYS","Malaysia",2018,"Q106","low",3,38,38
+"MEX","Mexico",2018,"Q106","low",3,54,53.341299727
+"NGA","Nigeria",2018,"Q106","low",3,40,41.1131668
+"PAK","Pakistan",2018,"Q106","low",3,31,31
+"PER","Peru",2018,"Q106","low",3,44,42.416178096
+"PRI","Puerto Rico",2018,"Q106","low",3,8,8
+"ROU","Romania",2018,"Q106","low",3,10,10.883199136
+"KOR","South Korea",2018,"Q106","low",3,24,24
+"THA","Thailand",2018,"Q106","low",3,44,44.498832779
+"TUR","Turkey",2018,"Q106","low",3,89,89
+"CYP","Cyprus",2019,"Q106","low",3,38,46.636278086
+"JPN","Japan",2019,"Q106","low",3,82,82
+"MAC","Macau",2019,"Q106","low",3,39,39
+"PHL","Philippines",2019,"Q106","low",3,24,22.999633484
+"TWN","Taiwan",2019,"Q106","low",3,22,16.914508807
+"TUN","Tunisia",2019,"Q106","low",3,45,45
+"CAN","Canada",2020,"Q106","low",3,114,133.061984878
+"ETH","Ethiopia",2020,"Q106","low",3,17,17
+"GTM","Guatemala",2020,"Q106","low",3,6,6
+"IRN","Iran",2020,"Q106","low",3,11,11
+"KGZ","Kyrgyzstan",2020,"Q106","low",3,1,0.77641247
+"MNG","Mongolia",2020,"Q106","low",3,14,15.167924787
+"MMR","Myanmar",2020,"Q106","low",3,32,32
+"NZL","New Zealand",2020,"Q106","low",3,23,23
+"NIC","Nicaragua",2020,"Q106","low",3,8,8
+"SGP","Singapore",2020,"Q106","low",3,18,18.21277387
+"TJK","Tajikistan",2020,"Q106","low",3,9,9
+"UKR","Ukraine",2020,"Q106","low",3,39,38.340499588
+"VNM","Vietnam",2020,"Q106","low",3,4,4
+"ZWE","Zimbabwe",2020,"Q106","low",3,15,15
+"ARM","Armenia",2021,"Q106","low",3,2,1.53513509
+"KEN","Kenya",2021,"Q106","low",3,30,30
+"MDV","Maldives",2021,"Q106","low",3,19,19
+"MAR","Morocco",2021,"Q106","low",3,11,11
+"VEN","Venezuela",2021,"Q106","low",3,24,24
+"CZE","Czechia",2022,"Q106","low",3,35,38.381396721
+"GBR","Great Britain",2022,"Q106","low",3,42,39.042272678
+"LBY","Libya",2022,"Q106","low",3,17,17
+"NLD","Netherlands",2022,"Q106","low",3,79,79
+"NIR","Northern Ireland",2022,"Q106","low",3,11,9.364142352
+"SVK","Slovakia",2022,"Q106","low",3,47,48.981284645
+"URY","Uruguay",2022,"Q106","low",3,14,14.378543398
+"UZB","Uzbekistan",2022,"Q106","low",3,13,13
+"IND","India",2023,"Q106","low",3,42,44.98790726
+"ARG","Argentina",2017,"Q106","low",4,26,26.311326355
+"BOL","Bolivia",2017,"Q106","low",4,47,47
+"GRC","Greece",2017,"Q106","low",4,64,62.803533255
+"RUS","Russia",2017,"Q106","low",4,45,44.665609897
+"SRB","Serbia",2017,"Q106","low",4,24,24
+"USA","United States",2017,"Q106","low",4,86,71.900331603
+"AND","Andorra",2018,"Q106","low",4,14,14
+"AUS","Australia",2018,"Q106","low",4,23,23.014912777
+"BGD","Bangladesh",2018,"Q106","low",4,35,35
+"BRA","Brazil",2018,"Q106","low",4,35,35.456433227
+"CHL","Chile",2018,"Q106","low",4,55,56.170829294
+"CHN","China",2018,"Q106","low",4,95,97.631564329
+"COL","Colombia",2018,"Q106","low",4,33,33
+"ECU","Ecuador",2018,"Q106","low",4,17,17
+"EGY","Egypt",2018,"Q106","low",4,15,15
+"DEU","Germany",2018,"Q106","low",4,41,41
+"HKG","Hong Kong",2018,"Q106","low",4,47,53.138941478
+"IDN","Indonesia",2018,"Q106","low",4,64,68.846606358
+"IRQ","Iraq",2018,"Q106","low",4,40,40
+"JOR","Jordan",2018,"Q106","low",4,14,14
+"KAZ","Kazakhstan",2018,"Q106","low",4,16,16
+"LBN","Lebanon",2018,"Q106","low",4,49,49
+"MYS","Malaysia",2018,"Q106","low",4,46,46
+"MEX","Mexico",2018,"Q106","low",4,46,48.131388755
+"NGA","Nigeria",2018,"Q106","low",4,33,33.7980789
+"PAK","Pakistan",2018,"Q106","low",4,38,38
+"PER","Peru",2018,"Q106","low",4,32,31.271887824
+"PRI","Puerto Rico",2018,"Q106","low",4,10,10
+"ROU","Romania",2018,"Q106","low",4,13,12.677571217
+"KOR","South Korea",2018,"Q106","low",4,43,43
+"THA","Thailand",2018,"Q106","low",4,52,48.374428468
+"TUR","Turkey",2018,"Q106","low",4,83,83
+"CYP","Cyprus",2019,"Q106","low",4,32,32.959586454
+"JPN","Japan",2019,"Q106","low",4,75,75
+"MAC","Macau",2019,"Q106","low",4,20,20
+"PHL","Philippines",2019,"Q106","low",4,28,26.923924189
+"TWN","Taiwan",2019,"Q106","low",4,13,13.405860011
+"TUN","Tunisia",2019,"Q106","low",4,29,29
+"CAN","Canada",2020,"Q106","low",4,102,118.681828046
+"ETH","Ethiopia",2020,"Q106","low",4,6,6
+"GTM","Guatemala",2020,"Q106","low",4,14,14
+"IRN","Iran",2020,"Q106","low",4,20,20
+"MNG","Mongolia",2020,"Q106","low",4,16,15.017181789
+"MMR","Myanmar",2020,"Q106","low",4,17,17
+"NZL","New Zealand",2020,"Q106","low",4,23,23
+"NIC","Nicaragua",2020,"Q106","low",4,21,21
+"SGP","Singapore",2020,"Q106","low",4,24,23.8874643
+"TJK","Tajikistan",2020,"Q106","low",4,15,15
+"UKR","Ukraine",2020,"Q106","low",4,48,46.994026845
+"VNM","Vietnam",2020,"Q106","low",4,3,3
+"ZWE","Zimbabwe",2020,"Q106","low",4,15,15
+"ARM","Armenia",2021,"Q106","low",4,8,8.35165866
+"KEN","Kenya",2021,"Q106","low",4,20,20
+"MDV","Maldives",2021,"Q106","low",4,18,18
+"MAR","Morocco",2021,"Q106","low",4,25,25
+"VEN","Venezuela",2021,"Q106","low",4,42,42
+"CZE","Czechia",2022,"Q106","low",4,33,34.90095256
+"GBR","Great Britain",2022,"Q106","low",4,50,43.590143885
+"LBY","Libya",2022,"Q106","low",4,15,15
+"NLD","Netherlands",2022,"Q106","low",4,60,60
+"NIR","Northern Ireland",2022,"Q106","low",4,5,3.930224821
+"SVK","Slovakia",2022,"Q106","low",4,31,32.703887392
+"URY","Uruguay",2022,"Q106","low",4,13,9.711454446
+"UZB","Uzbekistan",2022,"Q106","low",4,7,7
+"IND","India",2023,"Q106","low",4,32,32.848510123
+"ARG","Argentina",2017,"Q106","low",5,30,35.451815867
+"BOL","Bolivia",2017,"Q106","low",5,76,76
+"GRC","Greece",2017,"Q106","low",5,88,95.057484713
+"RUS","Russia",2017,"Q106","low",5,73,71.006379216
+"SRB","Serbia",2017,"Q106","low",5,50,50
+"USA","United States",2017,"Q106","low",5,145,151.32327713
+"AND","Andorra",2018,"Q106","low",5,37,37
+"AUS","Australia",2018,"Q106","low",5,64,76.469155498
+"BGD","Bangladesh",2018,"Q106","low",5,47,47
+"BRA","Brazil",2018,"Q106","low",5,120,119.397168805
+"CHL","Chile",2018,"Q106","low",5,61,63.187312956
+"CHN","China",2018,"Q106","low",5,219,222.606697967
+"COL","Colombia",2018,"Q106","low",5,99,99
+"ECU","Ecuador",2018,"Q106","low",5,70,70
+"EGY","Egypt",2018,"Q106","low",5,26,26
+"DEU","Germany",2018,"Q106","low",5,87,87
+"HKG","Hong Kong",2018,"Q106","low",5,143,163.86906059
+"IDN","Indonesia",2018,"Q106","low",5,149,149.252570014
+"IRQ","Iraq",2018,"Q106","low",5,68,68
+"JOR","Jordan",2018,"Q106","low",5,42,42
+"KAZ","Kazakhstan",2018,"Q106","low",5,47,47
+"LBN","Lebanon",2018,"Q106","low",5,53,53
+"MYS","Malaysia",2018,"Q106","low",5,155,155
+"MEX","Mexico",2018,"Q106","low",5,121,121.804867187
+"NGA","Nigeria",2018,"Q106","low",5,27,25.7927748
+"PAK","Pakistan",2018,"Q106","low",5,64,64
+"PER","Peru",2018,"Q106","low",5,61,60.175293106
+"PRI","Puerto Rico",2018,"Q106","low",5,33,33
+"ROU","Romania",2018,"Q106","low",5,26,25.200882951
+"KOR","South Korea",2018,"Q106","low",5,49,49
+"THA","Thailand",2018,"Q106","low",5,125,122.509630055
+"TUR","Turkey",2018,"Q106","low",5,89,89
+"CYP","Cyprus",2019,"Q106","low",5,38,48.555450994
+"JPN","Japan",2019,"Q106","low",5,185,185
+"MAC","Macau",2019,"Q106","low",5,77,77
+"PHL","Philippines",2019,"Q106","low",5,78,81.3816151489999
+"TWN","Taiwan",2019,"Q106","low",5,77,85.945793962
+"TUN","Tunisia",2019,"Q106","low",5,27,27
+"CAN","Canada",2020,"Q106","low",5,121,137.454830153
+"ETH","Ethiopia",2020,"Q106","low",5,41,41
+"GTM","Guatemala",2020,"Q106","low",5,22,22
+"IRN","Iran",2020,"Q106","low",5,117,117
+"KGZ","Kyrgyzstan",2020,"Q106","low",5,29,28.77572404
+"MNG","Mongolia",2020,"Q106","low",5,69,69.018832767
+"MMR","Myanmar",2020,"Q106","low",5,22,22
+"NZL","New Zealand",2020,"Q106","low",5,29,29
+"NIC","Nicaragua",2020,"Q106","low",5,61,61
+"SGP","Singapore",2020,"Q106","low",5,87,85.49855022
+"TJK","Tajikistan",2020,"Q106","low",5,16,16
+"UKR","Ukraine",2020,"Q106","low",5,102,105.683669382
+"VNM","Vietnam",2020,"Q106","low",5,15,15
+"ZWE","Zimbabwe",2020,"Q106","low",5,59,59
+"ARM","Armenia",2021,"Q106","low",5,23,18.96399315
+"KEN","Kenya",2021,"Q106","low",5,59,59
+"MDV","Maldives",2021,"Q106","low",5,20,20
+"MAR","Morocco",2021,"Q106","low",5,35,35
+"VEN","Venezuela",2021,"Q106","low",5,70,70
+"CZE","Czechia",2022,"Q106","low",5,42,43.737783349
+"GBR","Great Britain",2022,"Q106","low",5,144,140.841743477
+"LBY","Libya",2022,"Q106","low",5,44,44
+"NLD","Netherlands",2022,"Q106","low",5,85,85
+"NIR","Northern Ireland",2022,"Q106","low",5,25,19.794710905
+"SVK","Slovakia",2022,"Q106","low",5,37,38.138892492
+"URY","Uruguay",2022,"Q106","low",5,40,58.510954851
+"UZB","Uzbekistan",2022,"Q106","low",5,31,31
+"IND","India",2023,"Q106","low",5,46,39.57242056
+"ARG","Argentina",2017,"Q106","low",6,30,31.741590252
+"BOL","Bolivia",2017,"Q106","low",6,43,43
+"GRC","Greece",2017,"Q106","low",6,40,44.630398269
+"RUS","Russia",2017,"Q106","low",6,66,66.589586606
+"SRB","Serbia",2017,"Q106","low",6,18,18
+"USA","United States",2017,"Q106","low",6,84,84.827741558
+"AND","Andorra",2018,"Q106","low",6,5,5
+"AUS","Australia",2018,"Q106","low",6,41,37.550507734
+"BGD","Bangladesh",2018,"Q106","low",6,6,6
+"BRA","Brazil",2018,"Q106","low",6,37,38.102803392
+"CHL","Chile",2018,"Q106","low",6,26,83.310590936
+"CHN","China",2018,"Q106","low",6,151,157.332270726
+"COL","Colombia",2018,"Q106","low",6,35,35
+"ECU","Ecuador",2018,"Q106","low",6,28,28
+"EGY","Egypt",2018,"Q106","low",6,19,19
+"DEU","Germany",2018,"Q106","low",6,41,41
+"HKG","Hong Kong",2018,"Q106","low",6,134,136.196443247
+"IDN","Indonesia",2018,"Q106","low",6,113,97.0849233129999
+"IRQ","Iraq",2018,"Q106","low",6,50,50
+"JOR","Jordan",2018,"Q106","low",6,26,26
+"KAZ","Kazakhstan",2018,"Q106","low",6,26,26
+"LBN","Lebanon",2018,"Q106","low",6,22,22
+"MYS","Malaysia",2018,"Q106","low",6,97,97
+"MEX","Mexico",2018,"Q106","low",6,56,55.833249514
+"NGA","Nigeria",2018,"Q106","low",6,37,36.7373247
+"PAK","Pakistan",2018,"Q106","low",6,57,57
+"PER","Peru",2018,"Q106","low",6,55,53.45074064
+"PRI","Puerto Rico",2018,"Q106","low",6,13,13
+"ROU","Romania",2018,"Q106","low",6,13,11.282646018
+"KOR","South Korea",2018,"Q106","low",6,69,69
+"THA","Thailand",2018,"Q106","low",6,83,84.743290055
+"TUR","Turkey",2018,"Q106","low",6,88,88
+"CYP","Cyprus",2019,"Q106","low",6,13,12.520206773
+"JPN","Japan",2019,"Q106","low",6,95,95
+"MAC","Macau",2019,"Q106","low",6,46,46
+"PHL","Philippines",2019,"Q106","low",6,39,43.706676196
+"TWN","Taiwan",2019,"Q106","low",6,48,47.40520536
+"TUN","Tunisia",2019,"Q106","low",6,42,42
+"CAN","Canada",2020,"Q106","low",6,87,92.897106759
+"ETH","Ethiopia",2020,"Q106","low",6,11,11
+"GTM","Guatemala",2020,"Q106","low",6,29,29
+"IRN","Iran",2020,"Q106","low",6,48,48
+"KGZ","Kyrgyzstan",2020,"Q106","low",6,5,4.68567724
+"MNG","Mongolia",2020,"Q106","low",6,51,52.53186035
+"MMR","Myanmar",2020,"Q106","low",6,16,16
+"NZL","New Zealand",2020,"Q106","low",6,38,38
+"NIC","Nicaragua",2020,"Q106","low",6,34,34
+"SGP","Singapore",2020,"Q106","low",6,61,61.0968347
+"TJK","Tajikistan",2020,"Q106","low",6,18,18
+"UKR","Ukraine",2020,"Q106","low",6,51,55.132939943
+"VNM","Vietnam",2020,"Q106","low",6,13,13
+"ZWE","Zimbabwe",2020,"Q106","low",6,28,28
+"ARM","Armenia",2021,"Q106","low",6,14,15.71890339
+"KEN","Kenya",2021,"Q106","low",6,62,62
+"MDV","Maldives",2021,"Q106","low",6,12,12
+"MAR","Morocco",2021,"Q106","low",6,75,75
+"VEN","Venezuela",2021,"Q106","low",6,25,25
+"CZE","Czechia",2022,"Q106","low",6,39,41.426344707
+"GBR","Great Britain",2022,"Q106","low",6,70,60.595608495
+"LBY","Libya",2022,"Q106","low",6,23,23
+"NLD","Netherlands",2022,"Q106","low",6,65,65
+"NIR","Northern Ireland",2022,"Q106","low",6,10,11.232041227
+"SVK","Slovakia",2022,"Q106","low",6,32,30.865890426
+"URY","Uruguay",2022,"Q106","low",6,18,15.03521497
+"UZB","Uzbekistan",2022,"Q106","low",6,25,25
+"IND","India",2023,"Q106","low",6,41,37.119702177
+"ARG","Argentina",2017,"Q106","low",7,37,35.693990191
+"BOL","Bolivia",2017,"Q106","low",7,64,64
+"GRC","Greece",2017,"Q106","low",7,57,60.983248426
+"RUS","Russia",2017,"Q106","low",7,79,76.559147066
+"SRB","Serbia",2017,"Q106","low",7,42,42
+"USA","United States",2017,"Q106","low",7,80,79.102909747
+"AND","Andorra",2018,"Q106","low",7,29,29
+"AUS","Australia",2018,"Q106","low",7,59,62.92531982
+"BGD","Bangladesh",2018,"Q106","low",7,18,18
+"BRA","Brazil",2018,"Q106","low",7,57,57.265762493
+"CHL","Chile",2018,"Q106","low",7,16,12.833366564
+"CHN","China",2018,"Q106","low",7,162,157.590317609
+"COL","Colombia",2018,"Q106","low",7,37,37
+"ECU","Ecuador",2018,"Q106","low",7,29,29
+"EGY","Egypt",2018,"Q106","low",7,42,42
+"DEU","Germany",2018,"Q106","low",7,57,57
+"HKG","Hong Kong",2018,"Q106","low",7,145,152.570687804
+"IDN","Indonesia",2018,"Q106","low",7,106,95.519847689
+"IRQ","Iraq",2018,"Q106","low",7,43,43
+"JOR","Jordan",2018,"Q106","low",7,50,50
+"KAZ","Kazakhstan",2018,"Q106","low",7,29,29
+"LBN","Lebanon",2018,"Q106","low",7,32,32
+"MYS","Malaysia",2018,"Q106","low",7,117,117
+"MEX","Mexico",2018,"Q106","low",7,64,61.442792006
+"NGA","Nigeria",2018,"Q106","low",7,56,58.7557927
+"PAK","Pakistan",2018,"Q106","low",7,57,57
+"PER","Peru",2018,"Q106","low",7,80,84.017592488
+"PRI","Puerto Rico",2018,"Q106","low",7,19,19
+"ROU","Romania",2018,"Q106","low",7,26,33.835389072
+"KOR","South Korea",2018,"Q106","low",7,126,126
+"THA","Thailand",2018,"Q106","low",7,80,79.590310267
+"TUR","Turkey",2018,"Q106","low",7,72,72
+"CYP","Cyprus",2019,"Q106","low",7,34,27.282894822
+"JPN","Japan",2019,"Q106","low",7,93,93
+"MAC","Macau",2019,"Q106","low",7,46,46
+"PHL","Philippines",2019,"Q106","low",7,38,35.067153875
+"TWN","Taiwan",2019,"Q106","low",7,96,104.217648021
+"TUN","Tunisia",2019,"Q106","low",7,52,52
+"CAN","Canada",2020,"Q106","low",7,112,137.318283031
+"ETH","Ethiopia",2020,"Q106","low",7,12,12
+"GTM","Guatemala",2020,"Q106","low",7,16,16
+"IRN","Iran",2020,"Q106","low",7,67,67
+"KGZ","Kyrgyzstan",2020,"Q106","low",7,12,11.50904069
+"MNG","Mongolia",2020,"Q106","low",7,69,59.004519282
+"MMR","Myanmar",2020,"Q106","low",7,27,27
+"NZL","New Zealand",2020,"Q106","low",7,32,32
+"NIC","Nicaragua",2020,"Q106","low",7,39,39
+"SGP","Singapore",2020,"Q106","low",7,104,101.71724492
+"TJK","Tajikistan",2020,"Q106","low",7,20,20
+"UKR","Ukraine",2020,"Q106","low",7,69,68.206967365
+"VNM","Vietnam",2020,"Q106","low",7,37,37
+"ZWE","Zimbabwe",2020,"Q106","low",7,25,25
+"ARM","Armenia",2021,"Q106","low",7,14,13.45540309
+"KEN","Kenya",2021,"Q106","low",7,55,55
+"MDV","Maldives",2021,"Q106","low",7,7,7
+"MAR","Morocco",2021,"Q106","low",7,22,22
+"VEN","Venezuela",2021,"Q106","low",7,48,48
+"CZE","Czechia",2022,"Q106","low",7,60,64.742291788
+"GBR","Great Britain",2022,"Q106","low",7,102,89.103997975
+"LBY","Libya",2022,"Q106","low",7,15,15
+"NLD","Netherlands",2022,"Q106","low",7,82,82
+"NIR","Northern Ireland",2022,"Q106","low",7,15,14.475403556
+"SVK","Slovakia",2022,"Q106","low",7,37,36.366123909
+"URY","Uruguay",2022,"Q106","low",7,16,17.638435263
+"UZB","Uzbekistan",2022,"Q106","low",7,20,20
+"IND","India",2023,"Q106","low",7,43,35.140410148
+"ARG","Argentina",2017,"Q106","low",8,32,36.922790714
+"BOL","Bolivia",2017,"Q106","low",8,108,108
+"GRC","Greece",2017,"Q106","low",8,58,57.799584133
+"RUS","Russia",2017,"Q106","low",8,84,82.2704796449999
+"SRB","Serbia",2017,"Q106","low",8,44,44
+"USA","United States",2017,"Q106","low",8,46,47.375870061
+"AND","Andorra",2018,"Q106","low",8,34,34
+"AUS","Australia",2018,"Q106","low",8,75,64.715604504
+"BGD","Bangladesh",2018,"Q106","low",8,18,18
+"BRA","Brazil",2018,"Q106","low",8,45,44.177110478
+"CHL","Chile",2018,"Q106","low",8,13,16.140559636
+"CHN","China",2018,"Q106","low",8,235,243.988776766
+"COL","Colombia",2018,"Q106","low",8,62,62
+"ECU","Ecuador",2018,"Q106","low",8,37,37
+"EGY","Egypt",2018,"Q106","low",8,45,45
+"DEU","Germany",2018,"Q106","low",8,65,65
+"HKG","Hong Kong",2018,"Q106","low",8,150,181.003156969
+"IDN","Indonesia",2018,"Q106","low",8,195,195.843595399
+"IRQ","Iraq",2018,"Q106","low",8,50,50
+"JOR","Jordan",2018,"Q106","low",8,68,68
+"KAZ","Kazakhstan",2018,"Q106","low",8,33,33
+"LBN","Lebanon",2018,"Q106","low",8,25,25
+"MYS","Malaysia",2018,"Q106","low",8,121,121
+"MEX","Mexico",2018,"Q106","low",8,108,101.450382725
+"NGA","Nigeria",2018,"Q106","low",8,75,78.1225999
+"PAK","Pakistan",2018,"Q106","low",8,56,56
+"PER","Peru",2018,"Q106","low",8,65,64.037689722
+"PRI","Puerto Rico",2018,"Q106","low",8,33,33
+"ROU","Romania",2018,"Q106","low",8,32,32.221944463
+"KOR","South Korea",2018,"Q106","low",8,118,118
+"THA","Thailand",2018,"Q106","low",8,83,77.504045921
+"TUR","Turkey",2018,"Q106","low",8,64,64
+"CYP","Cyprus",2019,"Q106","low",8,25,31.237311951
+"JPN","Japan",2019,"Q106","low",8,45,45
+"MAC","Macau",2019,"Q106","low",8,36,36
+"PHL","Philippines",2019,"Q106","low",8,61,57.766220829
+"TWN","Taiwan",2019,"Q106","low",8,124,120.171380539
+"TUN","Tunisia",2019,"Q106","low",8,39,39
+"CAN","Canada",2020,"Q106","low",8,101,118.343411443
+"ETH","Ethiopia",2020,"Q106","low",8,37,37
+"GTM","Guatemala",2020,"Q106","low",8,15,15
+"IRN","Iran",2020,"Q106","low",8,123,123
+"KGZ","Kyrgyzstan",2020,"Q106","low",8,11,8.86195743
+"MNG","Mongolia",2020,"Q106","low",8,51,49.924774938
+"MMR","Myanmar",2020,"Q106","low",8,56,56
+"NZL","New Zealand",2020,"Q106","low",8,57,57
+"NIC","Nicaragua",2020,"Q106","low",8,48,48
+"SGP","Singapore",2020,"Q106","low",8,131,129.51098864
+"TJK","Tajikistan",2020,"Q106","low",8,45,45
+"UKR","Ukraine",2020,"Q106","low",8,42,40.253323914
+"VNM","Vietnam",2020,"Q106","low",8,42,42
+"ZWE","Zimbabwe",2020,"Q106","low",8,44,44
+"ARM","Armenia",2021,"Q106","low",8,12,12.2820444
+"KEN","Kenya",2021,"Q106","low",8,55,55
+"MDV","Maldives",2021,"Q106","low",8,9,9
+"MAR","Morocco",2021,"Q106","low",8,30,30
+"VEN","Venezuela",2021,"Q106","low",8,85,85
+"CZE","Czechia",2022,"Q106","low",8,52,54.881760224
+"GBR","Great Britain",2022,"Q106","low",8,93,79.049470572
+"LBY","Libya",2022,"Q106","low",8,19,19
+"NLD","Netherlands",2022,"Q106","low",8,42,42
+"NIR","Northern Ireland",2022,"Q106","low",8,16,14.929271479
+"SVK","Slovakia",2022,"Q106","low",8,37,38.230233466
+"URY","Uruguay",2022,"Q106","low",8,36,34.527348579
+"UZB","Uzbekistan",2022,"Q106","low",8,39,39
+"IND","India",2023,"Q106","low",8,57,59.318382856
+"ARG","Argentina",2017,"Q106","low",9,11,11.627868935
+"BOL","Bolivia",2017,"Q106","low",9,71,71
+"GRC","Greece",2017,"Q106","low",9,17,16.348347474
+"RUS","Russia",2017,"Q106","low",9,63,64.152641894
+"SRB","Serbia",2017,"Q106","low",9,41,41
+"USA","United States",2017,"Q106","low",9,16,17.758201391
+"AND","Andorra",2018,"Q106","low",9,18,18
+"AUS","Australia",2018,"Q106","low",9,29,29.653312505
+"BGD","Bangladesh",2018,"Q106","low",9,12,12
+"BRA","Brazil",2018,"Q106","low",9,28,28.333773621
+"CHL","Chile",2018,"Q106","low",9,5,10.396303771
+"CHN","China",2018,"Q106","low",9,92,87.134845298
+"COL","Colombia",2018,"Q106","low",9,51,51
+"ECU","Ecuador",2018,"Q106","low",9,24,24
+"EGY","Egypt",2018,"Q106","low",9,27,27
+"DEU","Germany",2018,"Q106","low",9,10,10
+"HKG","Hong Kong",2018,"Q106","low",9,27,31.674419179
+"IDN","Indonesia",2018,"Q106","low",9,139,171.780546276
+"IRQ","Iraq",2018,"Q106","low",9,56,56
+"JOR","Jordan",2018,"Q106","low",9,51,51
+"KAZ","Kazakhstan",2018,"Q106","low",9,20,20
+"LBN","Lebanon",2018,"Q106","low",9,16,16
+"MYS","Malaysia",2018,"Q106","low",9,61,61
+"MEX","Mexico",2018,"Q106","low",9,44,43.197870118
+"NGA","Nigeria",2018,"Q106","low",9,46,43.8599929
+"PAK","Pakistan",2018,"Q106","low",9,47,47
+"PER","Peru",2018,"Q106","low",9,31,25.081969213
+"PRI","Puerto Rico",2018,"Q106","low",9,16,16
+"ROU","Romania",2018,"Q106","low",9,14,19.370646209
+"KOR","South Korea",2018,"Q106","low",9,32,32
+"THA","Thailand",2018,"Q106","low",9,45,46.029765134
+"TUR","Turkey",2018,"Q106","low",9,21,21
+"CYP","Cyprus",2019,"Q106","low",9,4,5.919172908
+"JPN","Japan",2019,"Q106","low",9,7,7
+"MAC","Macau",2019,"Q106","low",9,6,6
+"PHL","Philippines",2019,"Q106","low",9,40,39.523046725
+"TWN","Taiwan",2019,"Q106","low",9,35,35.852067891
+"TUN","Tunisia",2019,"Q106","low",9,34,34
+"CAN","Canada",2020,"Q106","low",9,42,48.347851975
+"ETH","Ethiopia",2020,"Q106","low",9,27,27
+"GTM","Guatemala",2020,"Q106","low",9,16,16
+"IRN","Iran",2020,"Q106","low",9,40,40
+"KGZ","Kyrgyzstan",2020,"Q106","low",9,10,7.57739966
+"MNG","Mongolia",2020,"Q106","low",9,32,36.613535325
+"MMR","Myanmar",2020,"Q106","low",9,29,29
+"NZL","New Zealand",2020,"Q106","low",9,24,24
+"NIC","Nicaragua",2020,"Q106","low",9,25,25
+"SGP","Singapore",2020,"Q106","low",9,28,27.82076676
+"TJK","Tajikistan",2020,"Q106","low",9,30,30
+"UKR","Ukraine",2020,"Q106","low",9,17,16.406213166
+"VNM","Vietnam",2020,"Q106","low",9,38,38
+"ZWE","Zimbabwe",2020,"Q106","low",9,41,41
+"ARM","Armenia",2021,"Q106","low",9,17,18.57532316
+"KEN","Kenya",2021,"Q106","low",9,26,26
+"MDV","Maldives",2021,"Q106","low",9,18,18
+"MAR","Morocco",2021,"Q106","low",9,35,35
+"VEN","Venezuela",2021,"Q106","low",9,69,69
+"CZE","Czechia",2022,"Q106","low",9,21,22.595229929
+"GBR","Great Britain",2022,"Q106","low",9,33,49.033404362
+"LBY","Libya",2022,"Q106","low",9,21,21
+"NLD","Netherlands",2022,"Q106","low",9,18,18
+"NIR","Northern Ireland",2022,"Q106","low",9,5,2.447904395
+"SVK","Slovakia",2022,"Q106","low",9,17,14.750561934
+"URY","Uruguay",2022,"Q106","low",9,17,14.074593334
+"UZB","Uzbekistan",2022,"Q106","low",9,21,21
+"IND","India",2023,"Q106","low",9,35,35.969265399
+"ARG","Argentina",2017,"Q106","low",10,27,28.087015984
+"BOL","Bolivia",2017,"Q106","low",10,107,107
+"GRC","Greece",2017,"Q106","low",10,34,37.336699727
+"RUS","Russia",2017,"Q106","low",10,169,165.869689073
+"SRB","Serbia",2017,"Q106","low",10,80,80
+"USA","United States",2017,"Q106","low",10,90,105.268237423
+"AND","Andorra",2018,"Q106","low",10,23,23
+"AUS","Australia",2018,"Q106","low",10,98,114.763287702
+"BGD","Bangladesh",2018,"Q106","low",10,16,16
+"BRA","Brazil",2018,"Q106","low",10,189,184.311123679
+"CHL","Chile",2018,"Q106","low",10,13,11.963636309
+"CHN","China",2018,"Q106","low",10,128,127.184575566
+"COL","Colombia",2018,"Q106","low",10,186,186
+"ECU","Ecuador",2018,"Q106","low",10,117,117
+"EGY","Egypt",2018,"Q106","low",10,90,90
+"DEU","Germany",2018,"Q106","low",10,27,27
+"HKG","Hong Kong",2018,"Q106","low",10,56,77.559449991
+"IDN","Indonesia",2018,"Q106","low",10,404,362.070601223001
+"IRQ","Iraq",2018,"Q106","low",10,62,62
+"JOR","Jordan",2018,"Q106","low",10,309,309
+"KAZ","Kazakhstan",2018,"Q106","low",10,68,68
+"LBN","Lebanon",2018,"Q106","low",10,34,34
+"MYS","Malaysia",2018,"Q106","low",10,66,66
+"MEX","Mexico",2018,"Q106","low",10,177,174.525635741
+"NGA","Nigeria",2018,"Q106","low",10,263,258.9282471
+"PAK","Pakistan",2018,"Q106","low",10,407,407
+"PER","Peru",2018,"Q106","low",10,51,45.988888092
+"PRI","Puerto Rico",2018,"Q106","low",10,160,160
+"ROU","Romania",2018,"Q106","low",10,112,113.85964948
+"KOR","South Korea",2018,"Q106","low",10,8,8
+"THA","Thailand",2018,"Q106","low",10,54,56.940559665
+"TUR","Turkey",2018,"Q106","low",10,33,33
+"CYP","Cyprus",2019,"Q106","low",10,18,20.878759362
+"JPN","Japan",2019,"Q106","low",10,22,22
+"MAC","Macau",2019,"Q106","low",10,17,17
+"PHL","Philippines",2019,"Q106","low",10,117,132.947709505
+"TWN","Taiwan",2019,"Q106","low",10,83,90.027984078
+"TUN","Tunisia",2019,"Q106","low",10,115,115
+"CAN","Canada",2020,"Q106","low",10,69,83.406783702
+"ETH","Ethiopia",2020,"Q106","low",10,218,218
+"GTM","Guatemala",2020,"Q106","low",10,69,69
+"IRN","Iran",2020,"Q106","low",10,247,247
+"KGZ","Kyrgyzstan",2020,"Q106","low",10,223,211.75251677
+"MNG","Mongolia",2020,"Q106","low",10,72,89.023509404
+"MMR","Myanmar",2020,"Q106","low",10,129,129
+"NZL","New Zealand",2020,"Q106","low",10,35,35
+"NIC","Nicaragua",2020,"Q106","low",10,186,186
+"SGP","Singapore",2020,"Q106","low",10,122,121.08197743
+"TJK","Tajikistan",2020,"Q106","low",10,68,68
+"UKR","Ukraine",2020,"Q106","low",10,102,104.860414454
+"VNM","Vietnam",2020,"Q106","low",10,165,165
+"ZWE","Zimbabwe",2020,"Q106","low",10,316,316
+"ARM","Armenia",2021,"Q106","low",10,303,290.90684599
+"KEN","Kenya",2021,"Q106","low",10,140,140
+"MDV","Maldives",2021,"Q106","low",10,20,20
+"MAR","Morocco",2021,"Q106","low",10,106,106
+"VEN","Venezuela",2021,"Q106","low",10,137,137
+"CZE","Czechia",2022,"Q106","low",10,36,38.573700987
+"GBR","Great Britain",2022,"Q106","low",10,87,67.518981342
+"LBY","Libya",2022,"Q106","low",10,65,65
+"NLD","Netherlands",2022,"Q106","low",10,28,28
+"NIR","Northern Ireland",2022,"Q106","low",10,25,25.430802662
+"SVK","Slovakia",2022,"Q106","low",10,45,44.159087466
+"URY","Uruguay",2022,"Q106","low",10,85,78.630841494
+"UZB","Uzbekistan",2022,"Q106","low",10,98,98
+"IND","India",2023,"Q106","low",10,188,182.439351906
+"ARG","Argentina",2017,"Q106","high",1,19,21.093775588
+"BOL","Bolivia",2017,"Q106","high",1,33,33
+"GRC","Greece",2017,"Q106","high",1,5,5.433561223
+"RUS","Russia",2017,"Q106","high",1,16,14.834990305
+"SRB","Serbia",2017,"Q106","high",1,12,12
+"USA","United States",2017,"Q106","high",1,87,103.603344189
+"AND","Andorra",2018,"Q106","high",1,14,14
+"AUS","Australia",2018,"Q106","high",1,39,28.914123226
+"BGD","Bangladesh",2018,"Q106","high",1,113,113
+"BRA","Brazil",2018,"Q106","high",1,47,47.965659259
+"CHL","Chile",2018,"Q106","high",1,18,14.027672156
+"CHN","China",2018,"Q106","high",1,15,16.367525603
+"COL","Colombia",2018,"Q106","high",1,42,42
+"ECU","Ecuador",2018,"Q106","high",1,36,36
+"EGY","Egypt",2018,"Q106","high",1,4,4
+"DEU","Germany",2018,"Q106","high",1,17,17
+"HKG","Hong Kong",2018,"Q106","high",1,5,4.282347504
+"IDN","Indonesia",2018,"Q106","high",1,46,47.445519623
+"IRQ","Iraq",2018,"Q106","high",1,48,48
+"JOR","Jordan",2018,"Q106","high",1,7,7
+"KAZ","Kazakhstan",2018,"Q106","high",1,3,3
+"LBN","Lebanon",2018,"Q106","high",1,12,12
+"MYS","Malaysia",2018,"Q106","high",1,11,11
+"MEX","Mexico",2018,"Q106","high",1,42,40.814423568
+"NGA","Nigeria",2018,"Q106","high",1,7,6.9383142
+"PAK","Pakistan",2018,"Q106","high",1,26,26
+"PER","Peru",2018,"Q106","high",1,32,33.235568704
+"PRI","Puerto Rico",2018,"Q106","high",1,31,31
+"ROU","Romania",2018,"Q106","high",1,21,24.239471782
+"THA","Thailand",2018,"Q106","high",1,29,28.298463466
+"TUR","Turkey",2018,"Q106","high",1,45,45
+"CYP","Cyprus",2019,"Q106","high",1,34,27.282894822
+"JPN","Japan",2019,"Q106","high",1,8,8
+"MAC","Macau",2019,"Q106","high",1,6,6
+"PHL","Philippines",2019,"Q106","high",1,20,22.93559145
+"TWN","Taiwan",2019,"Q106","high",1,4,3.923022107
+"TUN","Tunisia",2019,"Q106","high",1,23,23
+"CAN","Canada",2020,"Q106","high",1,115,103.940822118
+"ETH","Ethiopia",2020,"Q106","high",1,39,39
+"GTM","Guatemala",2020,"Q106","high",1,42,42
+"IRN","Iran",2020,"Q106","high",1,20,20
+"KGZ","Kyrgyzstan",2020,"Q106","high",1,9,9.89525201
+"MNG","Mongolia",2020,"Q106","high",1,12,14.508400972
+"MMR","Myanmar",2020,"Q106","high",1,37,37
+"NZL","New Zealand",2020,"Q106","high",1,38,38
+"NIC","Nicaragua",2020,"Q106","high",1,27,27
+"SGP","Singapore",2020,"Q106","high",1,7,7.73516992
+"TJK","Tajikistan",2020,"Q106","high",1,2,2
+"UKR","Ukraine",2020,"Q106","high",1,5,5.312815881
+"VNM","Vietnam",2020,"Q106","high",1,6,6
+"ZWE","Zimbabwe",2020,"Q106","high",1,24,24
+"ARM","Armenia",2021,"Q106","high",1,7,8.03265154
+"KEN","Kenya",2021,"Q106","high",1,18,18
+"MDV","Maldives",2021,"Q106","high",1,64,64
+"MAR","Morocco",2021,"Q106","high",1,61,61
+"VEN","Venezuela",2021,"Q106","high",1,6,6
+"CZE","Czechia",2022,"Q106","high",1,2,1.417302848
+"GBR","Great Britain",2022,"Q106","high",1,59,61.023210214
+"LBY","Libya",2022,"Q106","high",1,4,4
+"NLD","Netherlands",2022,"Q106","high",1,38,38
+"NIR","Northern Ireland",2022,"Q106","high",1,11,17.265571839
+"SVK","Slovakia",2022,"Q106","high",1,17,18.348538548
+"URY","Uruguay",2022,"Q106","high",1,43,41.834587149
+"UZB","Uzbekistan",2022,"Q106","high",1,31,31
+"IND","India",2023,"Q106","high",1,32,26.702704633
+"ARG","Argentina",2017,"Q106","high",2,6,5.921226616
+"BOL","Bolivia",2017,"Q106","high",2,8,8
+"GRC","Greece",2017,"Q106","high",2,14,12.964433779
+"RUS","Russia",2017,"Q106","high",2,3,2.346102991
+"SRB","Serbia",2017,"Q106","high",2,6,6
+"USA","United States",2017,"Q106","high",2,25,21.357400296
+"AND","Andorra",2018,"Q106","high",2,18,18
+"AUS","Australia",2018,"Q106","high",2,26,19.419088765
+"BGD","Bangladesh",2018,"Q106","high",2,77,77
+"BRA","Brazil",2018,"Q106","high",2,7,6.833606357
+"CHL","Chile",2018,"Q106","high",2,12,11.519180847
+"CHN","China",2018,"Q106","high",2,18,15.531680571
+"COL","Colombia",2018,"Q106","high",2,14,14
+"ECU","Ecuador",2018,"Q106","high",2,5,5
+"EGY","Egypt",2018,"Q106","high",2,4,4
+"DEU","Germany",2018,"Q106","high",2,14,14
+"HKG","Hong Kong",2018,"Q106","high",2,5,5.84013473
+"IDN","Indonesia",2018,"Q106","high",2,10,10.049446826
+"IRQ","Iraq",2018,"Q106","high",2,23,23
+"JOR","Jordan",2018,"Q106","high",2,1,1
+"LBN","Lebanon",2018,"Q106","high",2,13,13
+"MYS","Malaysia",2018,"Q106","high",2,3,3
+"MEX","Mexico",2018,"Q106","high",2,17,18.184921034
+"NGA","Nigeria",2018,"Q106","high",2,5,5.4539133
+"PAK","Pakistan",2018,"Q106","high",2,8,8
+"PER","Peru",2018,"Q106","high",2,19,22.885124417
+"PRI","Puerto Rico",2018,"Q106","high",2,10,10
+"ROU","Romania",2018,"Q106","high",2,1,0.957958823
+"KOR","South Korea",2018,"Q106","high",2,1,1
+"THA","Thailand",2018,"Q106","high",2,16,18.460838485
+"TUR","Turkey",2018,"Q106","high",2,29,29
+"CYP","Cyprus",2019,"Q106","high",2,6,4.080827092
+"JPN","Japan",2019,"Q106","high",2,2,2
+"MAC","Macau",2019,"Q106","high",2,4,4
+"PHL","Philippines",2019,"Q106","high",2,6,6.899215428
+"TWN","Taiwan",2019,"Q106","high",2,1,1.436249493
+"TUN","Tunisia",2019,"Q106","high",2,13,13
+"CAN","Canada",2020,"Q106","high",2,83,75.460687351
+"ETH","Ethiopia",2020,"Q106","high",2,5,5
+"GTM","Guatemala",2020,"Q106","high",2,11,11
+"IRN","Iran",2020,"Q106","high",2,3,3
+"MNG","Mongolia",2020,"Q106","high",2,13,11.588200871
+"MMR","Myanmar",2020,"Q106","high",2,9,9
+"NZL","New Zealand",2020,"Q106","high",2,17,17
+"NIC","Nicaragua",2020,"Q106","high",2,3,3
+"SGP","Singapore",2020,"Q106","high",2,2,2.05444294
+"TJK","Tajikistan",2020,"Q106","high",2,3,3
+"VNM","Vietnam",2020,"Q106","high",2,3,3
+"KEN","Kenya",2021,"Q106","high",2,5,5
+"MDV","Maldives",2021,"Q106","high",2,30,30
+"MAR","Morocco",2021,"Q106","high",2,7,7
+"VEN","Venezuela",2021,"Q106","high",2,2,2
+"CZE","Czechia",2022,"Q106","high",2,3,2.269352702
+"GBR","Great Britain",2022,"Q106","high",2,24,23.93753043
+"LBY","Libya",2022,"Q106","high",2,25,25
+"NLD","Netherlands",2022,"Q106","high",2,20,20
+"NIR","Northern Ireland",2022,"Q106","high",2,5,8.712928544
+"SVK","Slovakia",2022,"Q106","high",2,6,4.178130671
+"URY","Uruguay",2022,"Q106","high",2,5,8.338686529
+"UZB","Uzbekistan",2022,"Q106","high",2,5,5
+"IND","India",2023,"Q106","high",2,4,4.332556642
+"ARG","Argentina",2017,"Q106","high",3,7,7.190689909
+"BOL","Bolivia",2017,"Q106","high",3,19,19
+"GRC","Greece",2017,"Q106","high",3,20,21.116423129
+"RUS","Russia",2017,"Q106","high",3,16,16.504923719
+"SRB","Serbia",2017,"Q106","high",3,9,9
+"USA","United States",2017,"Q106","high",3,54,48.672339817
+"AND","Andorra",2018,"Q106","high",3,10,10
+"AUS","Australia",2018,"Q106","high",3,42,31.589596759
+"BGD","Bangladesh",2018,"Q106","high",3,40,40
+"BRA","Brazil",2018,"Q106","high",3,2,1.953957963
+"CHL","Chile",2018,"Q106","high",3,14,12.501398584
+"CHN","China",2018,"Q106","high",3,28,29.287154898
+"COL","Colombia",2018,"Q106","high",3,7,7
+"ECU","Ecuador",2018,"Q106","high",3,5,5
+"EGY","Egypt",2018,"Q106","high",3,11,11
+"DEU","Germany",2018,"Q106","high",3,21,21
+"HKG","Hong Kong",2018,"Q106","high",3,13,9.57135642
+"IDN","Indonesia",2018,"Q106","high",3,8,8.698959696
+"IRQ","Iraq",2018,"Q106","high",3,13,13
+"JOR","Jordan",2018,"Q106","high",3,3,3
+"KAZ","Kazakhstan",2018,"Q106","high",3,6,6
+"LBN","Lebanon",2018,"Q106","high",3,15,15
+"MYS","Malaysia",2018,"Q106","high",3,9,9
+"MEX","Mexico",2018,"Q106","high",3,17,17.407030483
+"NGA","Nigeria",2018,"Q106","high",3,7,6.5839623
+"PAK","Pakistan",2018,"Q106","high",3,6,6
+"PER","Peru",2018,"Q106","high",3,14,15.999840917
+"PRI","Puerto Rico",2018,"Q106","high",3,7,7
+"ROU","Romania",2018,"Q106","high",3,5,3.899443862
+"KOR","South Korea",2018,"Q106","high",3,3,3
+"THA","Thailand",2018,"Q106","high",3,11,10.083248737
+"TUR","Turkey",2018,"Q106","high",3,41,41
+"CYP","Cyprus",2019,"Q106","high",3,10,8.080827092
+"JPN","Japan",2019,"Q106","high",3,14,14
+"MAC","Macau",2019,"Q106","high",3,6,6
+"PHL","Philippines",2019,"Q106","high",3,7,6.349770174
+"TWN","Taiwan",2019,"Q106","high",3,3,2.2281108
+"TUN","Tunisia",2019,"Q106","high",3,13,13
+"CAN","Canada",2020,"Q106","high",3,102,82.02514401
+"ETH","Ethiopia",2020,"Q106","high",3,4,4
+"GTM","Guatemala",2020,"Q106","high",3,6,6
+"IRN","Iran",2020,"Q106","high",3,5,5
+"KGZ","Kyrgyzstan",2020,"Q106","high",3,1,0.75005056
+"MNG","Mongolia",2020,"Q106","high",3,14,12.323096185
+"MMR","Myanmar",2020,"Q106","high",3,9,9
+"NZL","New Zealand",2020,"Q106","high",3,28,28
+"NIC","Nicaragua",2020,"Q106","high",3,6,6
+"SGP","Singapore",2020,"Q106","high",3,11,11.55554873
+"TJK","Tajikistan",2020,"Q106","high",3,5,5
+"UKR","Ukraine",2020,"Q106","high",3,8,8.079427636
+"VNM","Vietnam",2020,"Q106","high",3,3,3
+"ZWE","Zimbabwe",2020,"Q106","high",3,4,4
+"ARM","Armenia",2021,"Q106","high",3,1,1.0868664
+"KEN","Kenya",2021,"Q106","high",3,15,15
+"MDV","Maldives",2021,"Q106","high",3,34,34
+"MAR","Morocco",2021,"Q106","high",3,16,16
+"VEN","Venezuela",2021,"Q106","high",3,6,6
+"CZE","Czechia",2022,"Q106","high",3,5,5.512215205
+"GBR","Great Britain",2022,"Q106","high",3,72,77.6903522179999
+"LBY","Libya",2022,"Q106","high",3,9,9
+"NLD","Netherlands",2022,"Q106","high",3,60,60
+"NIR","Northern Ireland",2022,"Q106","high",3,7,6.17595122
+"SVK","Slovakia",2022,"Q106","high",3,13,12.882874504
+"URY","Uruguay",2022,"Q106","high",3,7,6.443941921
+"UZB","Uzbekistan",2022,"Q106","high",3,15,15
+"IND","India",2023,"Q106","high",3,14,11.897225674
+"ARG","Argentina",2017,"Q106","high",4,10,7.11915389
+"BOL","Bolivia",2017,"Q106","high",4,29,29
+"GRC","Greece",2017,"Q106","high",4,15,12.552623974
+"RUS","Russia",2017,"Q106","high",4,24,23.708049713
+"SRB","Serbia",2017,"Q106","high",4,11,11
+"USA","United States",2017,"Q106","high",4,58,50.6685411
+"AND","Andorra",2018,"Q106","high",4,12,12
+"AUS","Australia",2018,"Q106","high",4,32,20.262466089
+"BGD","Bangladesh",2018,"Q106","high",4,23,23
+"BRA","Brazil",2018,"Q106","high",4,8,8.298206685
+"CHL","Chile",2018,"Q106","high",4,13,7.961338458
+"CHN","China",2018,"Q106","high",4,20,21.597388031
+"COL","Colombia",2018,"Q106","high",4,15,15
+"ECU","Ecuador",2018,"Q106","high",4,7,7
+"EGY","Egypt",2018,"Q106","high",4,6,6
+"DEU","Germany",2018,"Q106","high",4,26,26
+"HKG","Hong Kong",2018,"Q106","high",4,17,14.282643361
+"IDN","Indonesia",2018,"Q106","high",4,18,19.998530742
+"IRQ","Iraq",2018,"Q106","high",4,10,10
+"JOR","Jordan",2018,"Q106","high",4,3,3
+"KAZ","Kazakhstan",2018,"Q106","high",4,9,9
+"LBN","Lebanon",2018,"Q106","high",4,30,30
+"MYS","Malaysia",2018,"Q106","high",4,6,6
+"MEX","Mexico",2018,"Q106","high",4,9,10.419595357
+"PAK","Pakistan",2018,"Q106","high",4,9,9
+"PER","Peru",2018,"Q106","high",4,10,11.351099511
+"PRI","Puerto Rico",2018,"Q106","high",4,7,7
+"ROU","Romania",2018,"Q106","high",4,12,11.076875458
+"KOR","South Korea",2018,"Q106","high",4,7,7
+"THA","Thailand",2018,"Q106","high",4,16,15.637330511
+"TUR","Turkey",2018,"Q106","high",4,51,51
+"CYP","Cyprus",2019,"Q106","high",4,14,13.040413546
+"JPN","Japan",2019,"Q106","high",4,15,15
+"MAC","Macau",2019,"Q106","high",4,7,7
+"PHL","Philippines",2019,"Q106","high",4,6,4.562746636
+"TWN","Taiwan",2019,"Q106","high",4,2,2.173923718
+"TUN","Tunisia",2019,"Q106","high",4,13,13
+"CAN","Canada",2020,"Q106","high",4,115,100.813863664
+"ETH","Ethiopia",2020,"Q106","high",4,5,5
+"GTM","Guatemala",2020,"Q106","high",4,11,11
+"IRN","Iran",2020,"Q106","high",4,2,2
+"KGZ","Kyrgyzstan",2020,"Q106","high",4,1,0.76074275
+"MNG","Mongolia",2020,"Q106","high",4,21,17.467363383
+"MMR","Myanmar",2020,"Q106","high",4,3,3
+"NZL","New Zealand",2020,"Q106","high",4,28,28
+"NIC","Nicaragua",2020,"Q106","high",4,5,5
+"SGP","Singapore",2020,"Q106","high",4,16,18.02328272
+"TJK","Tajikistan",2020,"Q106","high",4,4,4
+"UKR","Ukraine",2020,"Q106","high",4,12,11.327450233
+"VNM","Vietnam",2020,"Q106","high",4,2,2
+"ARM","Armenia",2021,"Q106","high",4,1,0.91314709
+"KEN","Kenya",2021,"Q106","high",4,13,13
+"MDV","Maldives",2021,"Q106","high",4,18,18
+"MAR","Morocco",2021,"Q106","high",4,10,10
+"VEN","Venezuela",2021,"Q106","high",4,3,3
+"CZE","Czechia",2022,"Q106","high",4,8,7.859984047
+"GBR","Great Britain",2022,"Q106","high",4,58,57.280650348
+"LBY","Libya",2022,"Q106","high",4,7,7
+"NLD","Netherlands",2022,"Q106","high",4,81,81
+"NIR","Northern Ireland",2022,"Q106","high",4,4,6.804592833
+"SVK","Slovakia",2022,"Q106","high",4,30,32.490664231
+"URY","Uruguay",2022,"Q106","high",4,8,8.117326698
+"UZB","Uzbekistan",2022,"Q106","high",4,10,10
+"IND","India",2023,"Q106","high",4,20,19.445420991
+"ARG","Argentina",2017,"Q106","high",5,19,17.936839318
+"BOL","Bolivia",2017,"Q106","high",5,54,54
+"GRC","Greece",2017,"Q106","high",5,22,19.158396857
+"RUS","Russia",2017,"Q106","high",5,37,37.472912074
+"SRB","Serbia",2017,"Q106","high",5,28,28
+"USA","United States",2017,"Q106","high",5,78,82.243026827
+"AND","Andorra",2018,"Q106","high",5,27,27
+"AUS","Australia",2018,"Q106","high",5,45,29.6130991
+"BGD","Bangladesh",2018,"Q106","high",5,51,51
+"BRA","Brazil",2018,"Q106","high",5,28,28.472589416
+"CHL","Chile",2018,"Q106","high",5,25,24.373126733
+"CHN","China",2018,"Q106","high",5,35,36.599143415
+"COL","Colombia",2018,"Q106","high",5,34,34
+"ECU","Ecuador",2018,"Q106","high",5,35,35
+"EGY","Egypt",2018,"Q106","high",5,4,4
+"DEU","Germany",2018,"Q106","high",5,48,48
+"HKG","Hong Kong",2018,"Q106","high",5,35,27.631659475
+"IDN","Indonesia",2018,"Q106","high",5,50,55.576033629
+"IRQ","Iraq",2018,"Q106","high",5,4,4
+"JOR","Jordan",2018,"Q106","high",5,7,7
+"KAZ","Kazakhstan",2018,"Q106","high",5,32,32
+"LBN","Lebanon",2018,"Q106","high",5,55,55
+"MYS","Malaysia",2018,"Q106","high",5,19,19
+"MEX","Mexico",2018,"Q106","high",5,40,43.067799915
+"NGA","Nigeria",2018,"Q106","high",5,6,6.6761355
+"PAK","Pakistan",2018,"Q106","high",5,16,16
+"PER","Peru",2018,"Q106","high",5,34,36.011067356
+"PRI","Puerto Rico",2018,"Q106","high",5,21,21
+"ROU","Romania",2018,"Q106","high",5,18,17.298735103
+"KOR","South Korea",2018,"Q106","high",5,8,8
+"THA","Thailand",2018,"Q106","high",5,53,55.38573032
+"TUR","Turkey",2018,"Q106","high",5,56,56
+"CYP","Cyprus",2019,"Q106","high",5,24,27.838345816
+"JPN","Japan",2019,"Q106","high",5,56,56
+"MAC","Macau",2019,"Q106","high",5,28,28
+"PHL","Philippines",2019,"Q106","high",5,24,21.678156696
+"TWN","Taiwan",2019,"Q106","high",5,3,2.469304427
+"TUN","Tunisia",2019,"Q106","high",5,8,8
+"CAN","Canada",2020,"Q106","high",5,137,118.397790799
+"ETH","Ethiopia",2020,"Q106","high",5,8,8
+"GTM","Guatemala",2020,"Q106","high",5,34,34
+"IRN","Iran",2020,"Q106","high",5,23,23
+"KGZ","Kyrgyzstan",2020,"Q106","high",5,13,10.35170427
+"MNG","Mongolia",2020,"Q106","high",5,53,51.077574646
+"MMR","Myanmar",2020,"Q106","high",5,7,7
+"NZL","New Zealand",2020,"Q106","high",5,32,32
+"NIC","Nicaragua",2020,"Q106","high",5,34,34
+"SGP","Singapore",2020,"Q106","high",5,40,42.07577925
+"TJK","Tajikistan",2020,"Q106","high",5,13,13
+"UKR","Ukraine",2020,"Q106","high",5,20,20.293342388
+"VNM","Vietnam",2020,"Q106","high",5,10,10
+"ZWE","Zimbabwe",2020,"Q106","high",5,6,6
+"ARM","Armenia",2021,"Q106","high",5,11,12.82125001
+"KEN","Kenya",2021,"Q106","high",5,22,22
+"MDV","Maldives",2021,"Q106","high",5,51,51
+"MAR","Morocco",2021,"Q106","high",5,25,25
+"VEN","Venezuela",2021,"Q106","high",5,8,8
+"CZE","Czechia",2022,"Q106","high",5,18,17.358854369
+"GBR","Great Britain",2022,"Q106","high",5,84,84.547139091
+"LBY","Libya",2022,"Q106","high",5,27,27
+"NLD","Netherlands",2022,"Q106","high",5,102,102
+"NIR","Northern Ireland",2022,"Q106","high",5,12,9.656176517
+"SVK","Slovakia",2022,"Q106","high",5,29,34.588704654
+"URY","Uruguay",2022,"Q106","high",5,22,21.182157262
+"UZB","Uzbekistan",2022,"Q106","high",5,25,25
+"IND","India",2023,"Q106","high",5,24,21.301205388
+"ARG","Argentina",2017,"Q106","high",6,15,12.768895738
+"BOL","Bolivia",2017,"Q106","high",6,34,34
+"GRC","Greece",2017,"Q106","high",6,9,6.666938347
+"RUS","Russia",2017,"Q106","high",6,42,44.289569419
+"SRB","Serbia",2017,"Q106","high",6,6,6
+"USA","United States",2017,"Q106","high",6,62,66.291641747
+"AND","Andorra",2018,"Q106","high",6,9,9
+"AUS","Australia",2018,"Q106","high",6,44,46.526267684
+"BGD","Bangladesh",2018,"Q106","high",6,30,30
+"BRA","Brazil",2018,"Q106","high",6,20,20.402925572
+"CHL","Chile",2018,"Q106","high",6,22,19.015084678
+"CHN","China",2018,"Q106","high",6,41,39.658751526
+"COL","Colombia",2018,"Q106","high",6,10,10
+"ECU","Ecuador",2018,"Q106","high",6,20,20
+"EGY","Egypt",2018,"Q106","high",6,4,4
+"DEU","Germany",2018,"Q106","high",6,32,32
+"HKG","Hong Kong",2018,"Q106","high",6,50,37.834027244
+"IDN","Indonesia",2018,"Q106","high",6,36,42.873083942
+"IRQ","Iraq",2018,"Q106","high",6,11,11
+"JOR","Jordan",2018,"Q106","high",6,9,9
+"KAZ","Kazakhstan",2018,"Q106","high",6,37,37
+"LBN","Lebanon",2018,"Q106","high",6,37,37
+"MYS","Malaysia",2018,"Q106","high",6,33,33
+"MEX","Mexico",2018,"Q106","high",6,36,37.75484975
+"NGA","Nigeria",2018,"Q106","high",6,11,11.4656934
+"PAK","Pakistan",2018,"Q106","high",6,22,22
+"PER","Peru",2018,"Q106","high",6,32,36.920404866
+"PRI","Puerto Rico",2018,"Q106","high",6,13,13
+"ROU","Romania",2018,"Q106","high",6,25,19.522867327
+"KOR","South Korea",2018,"Q106","high",6,20,20
+"THA","Thailand",2018,"Q106","high",6,23,21.692090178
+"TUR","Turkey",2018,"Q106","high",6,66,66
+"CYP","Cyprus",2019,"Q106","high",6,20,16.161654184
+"JPN","Japan",2019,"Q106","high",6,44,44
+"MAC","Macau",2019,"Q106","high",6,31,31
+"PHL","Philippines",2019,"Q106","high",6,13,12.899689066
+"TWN","Taiwan",2019,"Q106","high",6,7,6.851678428
+"TUN","Tunisia",2019,"Q106","high",6,19,19
+"CAN","Canada",2020,"Q106","high",6,143,130.748656705
+"ETH","Ethiopia",2020,"Q106","high",6,3,3
+"GTM","Guatemala",2020,"Q106","high",6,34,34
+"IRN","Iran",2020,"Q106","high",6,14,14
+"KGZ","Kyrgyzstan",2020,"Q106","high",6,13,16.41248155
+"MNG","Mongolia",2020,"Q106","high",6,55,47.33319445
+"MMR","Myanmar",2020,"Q106","high",6,9,9
+"NZL","New Zealand",2020,"Q106","high",6,21,21
+"NIC","Nicaragua",2020,"Q106","high",6,20,20
+"SGP","Singapore",2020,"Q106","high",6,46,49.28627785
+"TJK","Tajikistan",2020,"Q106","high",6,17,17
+"UKR","Ukraine",2020,"Q106","high",6,23,23.507863414
+"VNM","Vietnam",2020,"Q106","high",6,4,4
+"ZWE","Zimbabwe",2020,"Q106","high",6,4,4
+"ARM","Armenia",2021,"Q106","high",6,6,6.70437985
+"KEN","Kenya",2021,"Q106","high",6,23,23
+"MDV","Maldives",2021,"Q106","high",6,37,37
+"MAR","Morocco",2021,"Q106","high",6,22,22
+"VEN","Venezuela",2021,"Q106","high",6,6,6
+"CZE","Czechia",2022,"Q106","high",6,31,29.283040314
+"GBR","Great Britain",2022,"Q106","high",6,83,103.316451986
+"LBY","Libya",2022,"Q106","high",6,21,21
+"NLD","Netherlands",2022,"Q106","high",6,101,101
+"NIR","Northern Ireland",2022,"Q106","high",6,10,9.030489974
+"SVK","Slovakia",2022,"Q106","high",6,23,18.446909384
+"URY","Uruguay",2022,"Q106","high",6,16,17.560525166
+"UZB","Uzbekistan",2022,"Q106","high",6,21,21
+"IND","India",2023,"Q106","high",6,44,42.036519531
+"ARG","Argentina",2017,"Q106","high",7,28,21.900359557
+"BOL","Bolivia",2017,"Q106","high",7,49,49
+"GRC","Greece",2017,"Q106","high",7,36,36.386943932
+"RUS","Russia",2017,"Q106","high",7,35,35.805940735
+"SRB","Serbia",2017,"Q106","high",7,27,27
+"USA","United States",2017,"Q106","high",7,60,48.572574755
+"AND","Andorra",2018,"Q106","high",7,19,19
+"AUS","Australia",2018,"Q106","high",7,54,54.919338394
+"BGD","Bangladesh",2018,"Q106","high",7,18,18
+"BRA","Brazil",2018,"Q106","high",7,14,14.636599847
+"CHL","Chile",2018,"Q106","high",7,15,14.328071884
+"CHN","China",2018,"Q106","high",7,33,31.507005362
+"COL","Colombia",2018,"Q106","high",7,24,24
+"ECU","Ecuador",2018,"Q106","high",7,30,30
+"EGY","Egypt",2018,"Q106","high",7,12,12
+"DEU","Germany",2018,"Q106","high",7,64,64
+"HKG","Hong Kong",2018,"Q106","high",7,96,77.914779725
+"IDN","Indonesia",2018,"Q106","high",7,60,69.278260565
+"IRQ","Iraq",2018,"Q106","high",7,10,10
+"JOR","Jordan",2018,"Q106","high",7,10,10
+"KAZ","Kazakhstan",2018,"Q106","high",7,35,35
+"LBN","Lebanon",2018,"Q106","high",7,36,36
+"MYS","Malaysia",2018,"Q106","high",7,46,46
+"MEX","Mexico",2018,"Q106","high",7,24,23.809531809
+"NGA","Nigeria",2018,"Q106","high",7,17,17.5208967
+"PAK","Pakistan",2018,"Q106","high",7,28,28
+"PER","Peru",2018,"Q106","high",7,45,42.44151454
+"PRI","Puerto Rico",2018,"Q106","high",7,25,25
+"ROU","Romania",2018,"Q106","high",7,18,17.049977895
+"KOR","South Korea",2018,"Q106","high",7,68,68
+"THA","Thailand",2018,"Q106","high",7,38,38.311636279
+"TUR","Turkey",2018,"Q106","high",7,97,97
+"CYP","Cyprus",2019,"Q106","high",7,34,27.282894822
+"JPN","Japan",2019,"Q106","high",7,49,49
+"MAC","Macau",2019,"Q106","high",7,33,33
+"PHL","Philippines",2019,"Q106","high",7,18,19.550285957
+"TWN","Taiwan",2019,"Q106","high",7,15,12.024022805
+"TUN","Tunisia",2019,"Q106","high",7,20,20
+"CAN","Canada",2020,"Q106","high",7,199,182.595328036
+"ETH","Ethiopia",2020,"Q106","high",7,1,1
+"GTM","Guatemala",2020,"Q106","high",7,40,40
+"IRN","Iran",2020,"Q106","high",7,24,24
+"KGZ","Kyrgyzstan",2020,"Q106","high",7,15,12.59456518
+"MNG","Mongolia",2020,"Q106","high",7,75,59.996538941
+"MMR","Myanmar",2020,"Q106","high",7,10,10
+"NZL","New Zealand",2020,"Q106","high",7,48,48
+"NIC","Nicaragua",2020,"Q106","high",7,18,18
+"SGP","Singapore",2020,"Q106","high",7,63,66.1407494
+"TJK","Tajikistan",2020,"Q106","high",7,29,29
+"UKR","Ukraine",2020,"Q106","high",7,31,30.640555466
+"VNM","Vietnam",2020,"Q106","high",7,9,9
+"ZWE","Zimbabwe",2020,"Q106","high",7,9,9
+"ARM","Armenia",2021,"Q106","high",7,7,7.11487058
+"KEN","Kenya",2021,"Q106","high",7,33,33
+"MDV","Maldives",2021,"Q106","high",7,40,40
+"MAR","Morocco",2021,"Q106","high",7,9,9
+"VEN","Venezuela",2021,"Q106","high",7,11,11
+"CZE","Czechia",2022,"Q106","high",7,31,31.215033285
+"GBR","Great Britain",2022,"Q106","high",7,99,100.530547974
+"LBY","Libya",2022,"Q106","high",7,14,14
+"NLD","Netherlands",2022,"Q106","high",7,120,120
+"NIR","Northern Ireland",2022,"Q106","high",7,18,16.460555213
+"SVK","Slovakia",2022,"Q106","high",7,35,34.977430738
+"URY","Uruguay",2022,"Q106","high",7,22,26.009515085
+"UZB","Uzbekistan",2022,"Q106","high",7,24,24
+"IND","India",2023,"Q106","high",7,71,70.387084882
+"ARG","Argentina",2017,"Q106","high",8,37,30.39451592
+"BOL","Bolivia",2017,"Q106","high",8,94,94
+"GRC","Greece",2017,"Q106","high",8,33,30.868178978
+"RUS","Russia",2017,"Q106","high",8,48,48.02660456
+"SRB","Serbia",2017,"Q106","high",8,23,23
+"USA","United States",2017,"Q106","high",8,59,58.372446544
+"AND","Andorra",2018,"Q106","high",8,53,53
+"AUS","Australia",2018,"Q106","high",8,96,78.992734666
+"BGD","Bangladesh",2018,"Q106","high",8,22,22
+"BRA","Brazil",2018,"Q106","high",8,14,14.581834868
+"CHL","Chile",2018,"Q106","high",8,7,4.865134812
+"CHN","China",2018,"Q106","high",8,39,37.125151468
+"COL","Colombia",2018,"Q106","high",8,40,40
+"ECU","Ecuador",2018,"Q106","high",8,40,40
+"EGY","Egypt",2018,"Q106","high",8,24,24
+"DEU","Germany",2018,"Q106","high",8,70,70
+"HKG","Hong Kong",2018,"Q106","high",8,90,68.319125988
+"IDN","Indonesia",2018,"Q106","high",8,106,115.116252252
+"IRQ","Iraq",2018,"Q106","high",8,9,9
+"JOR","Jordan",2018,"Q106","high",8,19,19
+"KAZ","Kazakhstan",2018,"Q106","high",8,51,51
+"LBN","Lebanon",2018,"Q106","high",8,112,112
+"MYS","Malaysia",2018,"Q106","high",8,60,60
+"MEX","Mexico",2018,"Q106","high",8,42,43.87362171
+"NGA","Nigeria",2018,"Q106","high",8,20,18.4557464
+"PAK","Pakistan",2018,"Q106","high",8,33,33
+"PER","Peru",2018,"Q106","high",8,60,60.469509404
+"PRI","Puerto Rico",2018,"Q106","high",8,32,32
+"ROU","Romania",2018,"Q106","high",8,47,41.081629261
+"KOR","South Korea",2018,"Q106","high",8,32,32
+"THA","Thailand",2018,"Q106","high",8,37,33.410400172
+"TUR","Turkey",2018,"Q106","high",8,118,118
+"CYP","Cyprus",2019,"Q106","high",8,23,18.681860957
+"JPN","Japan",2019,"Q106","high",8,34,34
+"MAC","Macau",2019,"Q106","high",8,19,19
+"PHL","Philippines",2019,"Q106","high",8,31,26.918953028
+"TWN","Taiwan",2019,"Q106","high",8,43,37.653544247
+"TUN","Tunisia",2019,"Q106","high",8,23,23
+"CAN","Canada",2020,"Q106","high",8,243,230.058266159
+"ETH","Ethiopia",2020,"Q106","high",8,9,9
+"GTM","Guatemala",2020,"Q106","high",8,56,56
+"IRN","Iran",2020,"Q106","high",8,28,28
+"KGZ","Kyrgyzstan",2020,"Q106","high",8,3,4.41626632
+"MNG","Mongolia",2020,"Q106","high",8,72,65.119833342
+"MMR","Myanmar",2020,"Q106","high",8,20,20
+"NZL","New Zealand",2020,"Q106","high",8,96,96
+"NIC","Nicaragua",2020,"Q106","high",8,44,44
+"SGP","Singapore",2020,"Q106","high",8,76,80.80622008
+"TJK","Tajikistan",2020,"Q106","high",8,49,49
+"UKR","Ukraine",2020,"Q106","high",8,29,28.256094015
+"VNM","Vietnam",2020,"Q106","high",8,31,31
+"ZWE","Zimbabwe",2020,"Q106","high",8,7,7
+"ARM","Armenia",2021,"Q106","high",8,7,6.59034277
+"KEN","Kenya",2021,"Q106","high",8,19,19
+"MDV","Maldives",2021,"Q106","high",8,63,63
+"MAR","Morocco",2021,"Q106","high",8,12,12
+"VEN","Venezuela",2021,"Q106","high",8,22,22
+"CZE","Czechia",2022,"Q106","high",8,83,75.815735544
+"GBR","Great Britain",2022,"Q106","high",8,127,168.613148298
+"LBY","Libya",2022,"Q106","high",8,24,24
+"NLD","Netherlands",2022,"Q106","high",8,79,79
+"NIR","Northern Ireland",2022,"Q106","high",8,17,23.794717115
+"SVK","Slovakia",2022,"Q106","high",8,60,60.534957398
+"URY","Uruguay",2022,"Q106","high",8,39,38.329145366
+"UZB","Uzbekistan",2022,"Q106","high",8,49,49
+"IND","India",2023,"Q106","high",8,118,121.371224389
+"ARG","Argentina",2017,"Q106","high",9,19,18.440044484
+"BOL","Bolivia",2017,"Q106","high",9,44,44
+"GRC","Greece",2017,"Q106","high",9,10,11.185927488
+"RUS","Russia",2017,"Q106","high",9,24,23.618595167
+"SRB","Serbia",2017,"Q106","high",9,14,14
+"USA","United States",2017,"Q106","high",9,25,23.153498533
+"AND","Andorra",2018,"Q106","high",9,29,29
+"AUS","Australia",2018,"Q106","high",9,50,50.135253754
+"BGD","Bangladesh",2018,"Q106","high",9,18,18
+"BRA","Brazil",2018,"Q106","high",9,8,8.052607076
+"CHL","Chile",2018,"Q106","high",9,4,2.201898056
+"CHN","China",2018,"Q106","high",9,17,14.596729787
+"COL","Colombia",2018,"Q106","high",9,33,33
+"ECU","Ecuador",2018,"Q106","high",9,20,20
+"EGY","Egypt",2018,"Q106","high",9,8,8
+"DEU","Germany",2018,"Q106","high",9,23,23
+"HKG","Hong Kong",2018,"Q106","high",9,23,18.23646945
+"IDN","Indonesia",2018,"Q106","high",9,76,91.099057416
+"IRQ","Iraq",2018,"Q106","high",9,15,15
+"JOR","Jordan",2018,"Q106","high",9,11,11
+"KAZ","Kazakhstan",2018,"Q106","high",9,33,33
+"LBN","Lebanon",2018,"Q106","high",9,58,58
+"MYS","Malaysia",2018,"Q106","high",9,33,33
+"MEX","Mexico",2018,"Q106","high",9,23,25.245072934
+"NGA","Nigeria",2018,"Q106","high",9,20,19.6957465
+"PAK","Pakistan",2018,"Q106","high",9,35,35
+"PER","Peru",2018,"Q106","high",9,34,36.290967789
+"PRI","Puerto Rico",2018,"Q106","high",9,26,26
+"ROU","Romania",2018,"Q106","high",9,23,20.196659185
+"KOR","South Korea",2018,"Q106","high",9,5,5
+"THA","Thailand",2018,"Q106","high",9,19,20.148754951
+"TUR","Turkey",2018,"Q106","high",9,53,53
+"CYP","Cyprus",2019,"Q106","high",9,11,6.681860957
+"JPN","Japan",2019,"Q106","high",9,10,10
+"MAC","Macau",2019,"Q106","high",9,5,5
+"PHL","Philippines",2019,"Q106","high",9,18,13.876981491
+"TWN","Taiwan",2019,"Q106","high",9,25,21.801268552
+"TUN","Tunisia",2019,"Q106","high",9,28,28
+"CAN","Canada",2020,"Q106","high",9,120,111.467948108
+"ETH","Ethiopia",2020,"Q106","high",9,15,15
+"GTM","Guatemala",2020,"Q106","high",9,58,58
+"IRN","Iran",2020,"Q106","high",9,18,18
+"KGZ","Kyrgyzstan",2020,"Q106","high",9,11,9.9988647
+"MNG","Mongolia",2020,"Q106","high",9,56,52.137213342
+"MMR","Myanmar",2020,"Q106","high",9,19,19
+"NZL","New Zealand",2020,"Q106","high",9,39,39
+"NIC","Nicaragua",2020,"Q106","high",9,21,21
+"SGP","Singapore",2020,"Q106","high",9,23,22.83498351
+"TJK","Tajikistan",2020,"Q106","high",9,43,43
+"UKR","Ukraine",2020,"Q106","high",9,9,9.365066001
+"VNM","Vietnam",2020,"Q106","high",9,34,34
+"ZWE","Zimbabwe",2020,"Q106","high",9,5,5
+"ARM","Armenia",2021,"Q106","high",9,5,5.45944505
+"KEN","Kenya",2021,"Q106","high",9,6,6
+"MDV","Maldives",2021,"Q106","high",9,27,27
+"MAR","Morocco",2021,"Q106","high",9,11,11
+"VEN","Venezuela",2021,"Q106","high",9,39,39
+"CZE","Czechia",2022,"Q106","high",9,51,46.801571565
+"GBR","Great Britain",2022,"Q106","high",9,43,44.463258209
+"LBY","Libya",2022,"Q106","high",9,26,26
+"NLD","Netherlands",2022,"Q106","high",9,10,10
+"NIR","Northern Ireland",2022,"Q106","high",9,7,5.320317552
+"SVK","Slovakia",2022,"Q106","high",9,22,22.603242506
+"URY","Uruguay",2022,"Q106","high",9,20,16.872424262
+"UZB","Uzbekistan",2022,"Q106","high",9,23,23
+"IND","India",2023,"Q106","high",9,107,111.805899647
+"ARG","Argentina",2017,"Q106","high",10,17,13.867519273
+"BOL","Bolivia",2017,"Q106","high",10,77,77
+"GRC","Greece",2017,"Q106","high",10,10,9.265559359
+"RUS","Russia",2017,"Q106","high",10,80,81.210377323
+"SRB","Serbia",2017,"Q106","high",10,53,53
+"USA","United States",2017,"Q106","high",10,69,66.131647643
+"AND","Andorra",2018,"Q106","high",10,32,32
+"AUS","Australia",2018,"Q106","high",10,83,82.790816974
+"BGD","Bangladesh",2018,"Q106","high",10,18,18
+"BRA","Brazil",2018,"Q106","high",10,49,48.568489131
+"CHL","Chile",2018,"Q106","high",10,4,3.417182696
+"CHN","China",2018,"Q106","high",10,12,12.787189118
+"COL","Colombia",2018,"Q106","high",10,91,91
+"ECU","Ecuador",2018,"Q106","high",10,62,62
+"EGY","Egypt",2018,"Q106","high",10,34,34
+"DEU","Germany",2018,"Q106","high",10,33,33
+"HKG","Hong Kong",2018,"Q106","high",10,13,12.573938263
+"IDN","Indonesia",2018,"Q106","high",10,164,169.583870472
+"IRQ","Iraq",2018,"Q106","high",10,17,17
+"JOR","Jordan",2018,"Q106","high",10,64,64
+"KAZ","Kazakhstan",2018,"Q106","high",10,111,111
+"LBN","Lebanon",2018,"Q106","high",10,33,33
+"MYS","Malaysia",2018,"Q106","high",10,28,28
+"MEX","Mexico",2018,"Q106","high",10,79,82.0747182810001
+"NGA","Nigeria",2018,"Q106","high",10,87,87.4792395
+"PAK","Pakistan",2018,"Q106","high",10,136,136
+"PER","Peru",2018,"Q106","high",10,35,36.166183233
+"PRI","Puerto Rico",2018,"Q106","high",10,129,129
+"ROU","Romania",2018,"Q106","high",10,197,186.992011137
+"KOR","South Korea",2018,"Q106","high",10,1,1
+"THA","Thailand",2018,"Q106","high",10,16,15.009162108
+"TUR","Turkey",2018,"Q106","high",10,54,54
+"CYP","Cyprus",2019,"Q106","high",10,35,27.803101595
+"JPN","Japan",2019,"Q106","high",10,10,10
+"MAC","Macau",2019,"Q106","high",10,16,16
+"PHL","Philippines",2019,"Q106","high",10,28,23.242217246
+"TWN","Taiwan",2019,"Q106","high",10,33,29.484186059
+"TUN","Tunisia",2019,"Q106","high",10,86,86
+"CAN","Canada",2020,"Q106","high",10,147,123.507320357
+"ETH","Ethiopia",2020,"Q106","high",10,104,104
+"GTM","Guatemala",2020,"Q106","high",10,194,194
+"IRN","Iran",2020,"Q106","high",10,58,58
+"KGZ","Kyrgyzstan",2020,"Q106","high",10,162,161.32502809
+"MNG","Mongolia",2020,"Q106","high",10,85,97.370643023
+"MMR","Myanmar",2020,"Q106","high",10,71,71
+"NZL","New Zealand",2020,"Q106","high",10,47,47
+"NIC","Nicaragua",2020,"Q106","high",10,82,82
+"SGP","Singapore",2020,"Q106","high",10,54,53.38755469
+"TJK","Tajikistan",2020,"Q106","high",10,144,144
+"UKR","Ukraine",2020,"Q106","high",10,38,35.967354274
+"VNM","Vietnam",2020,"Q106","high",10,93,93
+"ZWE","Zimbabwe",2020,"Q106","high",10,39,39
+"ARM","Armenia",2021,"Q106","high",10,168,183.55932645
+"KEN","Kenya",2021,"Q106","high",10,52,52
+"MDV","Maldives",2021,"Q106","high",10,56,56
+"MAR","Morocco",2021,"Q106","high",10,82,82
+"VEN","Venezuela",2021,"Q106","high",10,40,40
+"CZE","Czechia",2022,"Q106","high",10,45,41.56563648
+"GBR","Great Britain",2022,"Q106","high",10,84,99.641611351
+"LBY","Libya",2022,"Q106","high",10,104,104
+"NLD","Netherlands",2022,"Q106","high",10,33,33
+"NIR","Northern Ireland",2022,"Q106","high",10,13,12.445242845
+"SVK","Slovakia",2022,"Q106","high",10,60,61.280361475
+"URY","Uruguay",2022,"Q106","high",10,61,60.997223284
+"UZB","Uzbekistan",2022,"Q106","high",10,161,161
+"IND","India",2023,"Q106","high",10,183,186.403010012
+"ARG","Argentina",2017,"Q107","national",1,39,45.840990937
+"BOL","Bolivia",2017,"Q107","national",1,134,134
+"GRC","Greece",2017,"Q107","national",1,110,105.632383011
+"RUS","Russia",2017,"Q107","national",1,88,87.609742842
+"SRB","Serbia",2017,"Q107","national",1,88,88
+"USA","United States",2017,"Q107","national",1,661,676.438021329
+"AND","Andorra",2018,"Q107","national",1,89,89
+"AUS","Australia",2018,"Q107","national",1,194,217.796412898
+"BGD","Bangladesh",2018,"Q107","national",1,173,173
+"BRA","Brazil",2018,"Q107","national",1,491,491.139029015
+"CHL","Chile",2018,"Q107","national",1,39,39.14935046
+"CHN","China",2018,"Q107","national",1,197,210.788197965
+"COL","Colombia",2018,"Q107","national",1,197,197
+"ECU","Ecuador",2018,"Q107","national",1,175,175
+"EGY","Egypt",2018,"Q107","national",1,73,73
+"DEU","Germany",2018,"Q107","national",1,66,66
+"HKG","Hong Kong",2018,"Q107","national",1,47,50.537007586
+"IDN","Indonesia",2018,"Q107","national",1,365,323.951141828001
+"IRQ","Iraq",2018,"Q107","national",1,314,314
+"JOR","Jordan",2018,"Q107","national",1,226,226
+"KAZ","Kazakhstan",2018,"Q107","national",1,92,92
+"LBN","Lebanon",2018,"Q107","national",1,32,32
+"MYS","Malaysia",2018,"Q107","national",1,89,89
+"MEX","Mexico",2018,"Q107","national",1,220,216.450604619
+"NGA","Nigeria",2018,"Q107","national",1,161,158.7852987
+"PAK","Pakistan",2018,"Q107","national",1,392,392
+"PER","Peru",2018,"Q107","national",1,93,93.926020892
+"PRI","Puerto Rico",2018,"Q107","national",1,223,223
+"ROU","Romania",2018,"Q107","national",1,240,243.341484592
+"KOR","South Korea",2018,"Q107","national",1,7,7
+"THA","Thailand",2018,"Q107","national",1,80,81.206435443
+"TUR","Turkey",2018,"Q107","national",1,136,136
+"CYP","Cyprus",2019,"Q107","national",1,163,152.924342233001
+"JPN","Japan",2019,"Q107","national",1,101,101
+"MAC","Macau",2019,"Q107","national",1,53,53
+"PHL","Philippines",2019,"Q107","national",1,85,90.7708724539999
+"TWN","Taiwan",2019,"Q107","national",1,81,74.936610134
+"TUN","Tunisia",2019,"Q107","national",1,109,109
+"CAN","Canada",2020,"Q107","national",1,307,311.509186717
+"ETH","Ethiopia",2020,"Q107","national",1,323,323
+"GTM","Guatemala",2020,"Q107","national",1,140,140
+"IRN","Iran",2020,"Q107","national",1,277,277
+"KGZ","Kyrgyzstan",2020,"Q107","national",1,261,264.73443068
+"MNG","Mongolia",2020,"Q107","national",1,146,171.017902656
+"MMR","Myanmar",2020,"Q107","national",1,164,164
+"NZL","New Zealand",2020,"Q107","national",1,107,107
+"NIC","Nicaragua",2020,"Q107","national",1,161,161
+"SGP","Singapore",2020,"Q107","national",1,120,121.30499935
+"TJK","Tajikistan",2020,"Q107","national",1,24,24
+"UKR","Ukraine",2020,"Q107","national",1,53,51.07331676
+"VNM","Vietnam",2020,"Q107","national",1,276,276
+"ZWE","Zimbabwe",2020,"Q107","national",1,363,363
+"ARM","Armenia",2021,"Q107","national",1,245,249.81711813
+"KEN","Kenya",2021,"Q107","national",1,245,245
+"MDV","Maldives",2021,"Q107","national",1,150,150
+"MAR","Morocco",2021,"Q107","national",1,259,259
+"VEN","Venezuela",2021,"Q107","national",1,163,163
+"CZE","Czechia",2022,"Q107","national",1,55,51.71484036
+"GBR","Great Britain",2022,"Q107","national",1,183,179.191725614
+"LBY","Libya",2022,"Q107","national",1,29,29
+"NLD","Netherlands",2022,"Q107","national",1,56,56
+"NIR","Northern Ireland",2022,"Q107","national",1,53,46.269615868
+"SVK","Slovakia",2022,"Q107","national",1,69,66.741047893
+"URY","Uruguay",2022,"Q107","national",1,138,146.300293041
+"UZB","Uzbekistan",2022,"Q107","national",1,260,260
+"IND","India",2023,"Q107","national",1,187,188.513277167
+"ARG","Argentina",2017,"Q107","national",2,34,41.145610139
+"BOL","Bolivia",2017,"Q107","national",2,89,89
+"GRC","Greece",2017,"Q107","national",2,93,95.862993075
+"RUS","Russia",2017,"Q107","national",2,35,35.060211423
+"SRB","Serbia",2017,"Q107","national",2,49,49
+"USA","United States",2017,"Q107","national",2,242,226.945724331
+"AND","Andorra",2018,"Q107","national",2,90,90
+"AUS","Australia",2018,"Q107","national",2,113,108.91767693
+"BGD","Bangladesh",2018,"Q107","national",2,146,146
+"BRA","Brazil",2018,"Q107","national",2,51,50.378838835
+"CHL","Chile",2018,"Q107","national",2,43,42.228571304
+"CHN","China",2018,"Q107","national",2,179,183.859313336
+"COL","Colombia",2018,"Q107","national",2,54,54
+"ECU","Ecuador",2018,"Q107","national",2,37,37
+"EGY","Egypt",2018,"Q107","national",2,95,95
+"DEU","Germany",2018,"Q107","national",2,42,42
+"HKG","Hong Kong",2018,"Q107","national",2,62,61.254571407
+"IDN","Indonesia",2018,"Q107","national",2,129,141.639804869
+"IRQ","Iraq",2018,"Q107","national",2,115,115
+"JOR","Jordan",2018,"Q107","national",2,51,51
+"KAZ","Kazakhstan",2018,"Q107","national",2,12,12
+"LBN","Lebanon",2018,"Q107","national",2,122,122
+"MYS","Malaysia",2018,"Q107","national",2,86,86
+"MEX","Mexico",2018,"Q107","national",2,68,68.646092688
+"NGA","Nigeria",2018,"Q107","national",2,46,45.3536409
+"PAK","Pakistan",2018,"Q107","national",2,56,56
+"PER","Peru",2018,"Q107","national",2,73,81.685721519
+"PRI","Puerto Rico",2018,"Q107","national",2,44,44
+"ROU","Romania",2018,"Q107","national",2,37,39.817993094
+"KOR","South Korea",2018,"Q107","national",2,29,29
+"THA","Thailand",2018,"Q107","national",2,31,32.767461737
+"TUR","Turkey",2018,"Q107","national",2,46,46
+"CYP","Cyprus",2019,"Q107","national",2,51,49.560620319
+"JPN","Japan",2019,"Q107","national",2,88,88
+"MAC","Macau",2019,"Q107","national",2,37,37
+"PHL","Philippines",2019,"Q107","national",2,51,46.800432225
+"TWN","Taiwan",2019,"Q107","national",2,69,64.147577991
+"TUN","Tunisia",2019,"Q107","national",2,77,77
+"CAN","Canada",2020,"Q107","national",2,226,250.272062307
+"ETH","Ethiopia",2020,"Q107","national",2,60,60
+"GTM","Guatemala",2020,"Q107","national",2,33,33
+"IRN","Iran",2020,"Q107","national",2,47,47
+"KGZ","Kyrgyzstan",2020,"Q107","national",2,18,18.10506355
+"MNG","Mongolia",2020,"Q107","national",2,57,60.851860352
+"MMR","Myanmar",2020,"Q107","national",2,49,49
+"NZL","New Zealand",2020,"Q107","national",2,73,73
+"NIC","Nicaragua",2020,"Q107","national",2,32,32
+"SGP","Singapore",2020,"Q107","national",2,85,85.26603593
+"TJK","Tajikistan",2020,"Q107","national",2,42,42
+"UKR","Ukraine",2020,"Q107","national",2,25,25.801687926
+"VNM","Vietnam",2020,"Q107","national",2,130,130
+"ZWE","Zimbabwe",2020,"Q107","national",2,53,53
+"ARM","Armenia",2021,"Q107","national",2,10,12.46123602
+"KEN","Kenya",2021,"Q107","national",2,128,128
+"MDV","Maldives",2021,"Q107","national",2,94,94
+"MAR","Morocco",2021,"Q107","national",2,60,60
+"VEN","Venezuela",2021,"Q107","national",2,88,88
+"CZE","Czechia",2022,"Q107","national",2,49,47.222155487
+"GBR","Great Britain",2022,"Q107","national",2,83,91.116901013
+"LBY","Libya",2022,"Q107","national",2,99,99
+"NLD","Netherlands",2022,"Q107","national",2,41,41
+"NIR","Northern Ireland",2022,"Q107","national",2,16,20.516955852
+"SVK","Slovakia",2022,"Q107","national",2,46,48.391251305
+"URY","Uruguay",2022,"Q107","national",2,42,43.722206308
+"UZB","Uzbekistan",2022,"Q107","national",2,69,69
+"IND","India",2023,"Q107","national",2,72,69.030306801
+"ARG","Argentina",2017,"Q107","national",3,60,59.469235473
+"BOL","Bolivia",2017,"Q107","national",3,112,112
+"GRC","Greece",2017,"Q107","national",3,166,158.897406691
+"RUS","Russia",2017,"Q107","national",3,66,68.784264514
+"SRB","Serbia",2017,"Q107","national",3,63,63
+"USA","United States",2017,"Q107","national",3,360,370.214632378
+"AND","Andorra",2018,"Q107","national",3,101,101
+"AUS","Australia",2018,"Q107","national",3,190,188.222791361
+"BGD","Bangladesh",2018,"Q107","national",3,114,114
+"BRA","Brazil",2018,"Q107","national",3,64,64.348293972
+"CHL","Chile",2018,"Q107","national",3,62,54.191308666
+"CHN","China",2018,"Q107","national",3,291,306.16752559
+"COL","Colombia",2018,"Q107","national",3,92,92
+"ECU","Ecuador",2018,"Q107","national",3,39,39
+"EGY","Egypt",2018,"Q107","national",3,122,122
+"DEU","Germany",2018,"Q107","national",3,133,133
+"HKG","Hong Kong",2018,"Q107","national",3,201,176.144145349
+"IDN","Indonesia",2018,"Q107","national",3,146,164.736178221
+"IRQ","Iraq",2018,"Q107","national",3,100,100
+"JOR","Jordan",2018,"Q107","national",3,60,60
+"KAZ","Kazakhstan",2018,"Q107","national",3,80,80
+"LBN","Lebanon",2018,"Q107","national",3,154,154
+"MYS","Malaysia",2018,"Q107","national",3,100,100
+"MEX","Mexico",2018,"Q107","national",3,98,95.6785074800001
+"NGA","Nigeria",2018,"Q107","national",3,83,87.4268102
+"PAK","Pakistan",2018,"Q107","national",3,77,77
+"PER","Peru",2018,"Q107","national",3,97,97.324352242
+"PRI","Puerto Rico",2018,"Q107","national",3,59,59
+"ROU","Romania",2018,"Q107","national",3,77,67.395491564
+"KOR","South Korea",2018,"Q107","national",3,122,122
+"THA","Thailand",2018,"Q107","national",3,60,58.994058529
+"TUR","Turkey",2018,"Q107","national",3,144,144
+"CYP","Cyprus",2019,"Q107","national",3,115,125.075657767
+"JPN","Japan",2019,"Q107","national",3,267,267
+"MAC","Macau",2019,"Q107","national",3,91,91
+"PHL","Philippines",2019,"Q107","national",3,65,65.060244812
+"TWN","Taiwan",2019,"Q107","national",3,137,128.438587207
+"TUN","Tunisia",2019,"Q107","national",3,66,66
+"CAN","Canada",2020,"Q107","national",3,435,445.819802823
+"ETH","Ethiopia",2020,"Q107","national",3,22,22
+"GTM","Guatemala",2020,"Q107","national",3,44,44
+"IRN","Iran",2020,"Q107","national",3,46,46
+"KGZ","Kyrgyzstan",2020,"Q107","national",3,12,10.62071808
+"MNG","Mongolia",2020,"Q107","national",3,62,62.07774697
+"MMR","Myanmar",2020,"Q107","national",3,104,104
+"NZL","New Zealand",2020,"Q107","national",3,162,162
+"NIC","Nicaragua",2020,"Q107","national",3,41,41
+"SGP","Singapore",2020,"Q107","national",3,207,205.50957192
+"TJK","Tajikistan",2020,"Q107","national",3,33,33
+"UKR","Ukraine",2020,"Q107","national",3,73,70.723338236
+"VNM","Vietnam",2020,"Q107","national",3,118,118
+"ZWE","Zimbabwe",2020,"Q107","national",3,34,34
+"ARM","Armenia",2021,"Q107","national",3,18,17.5804062
+"KEN","Kenya",2021,"Q107","national",3,119,119
+"MDV","Maldives",2021,"Q107","national",3,105,105
+"MAR","Morocco",2021,"Q107","national",3,73,73
+"VEN","Venezuela",2021,"Q107","national",3,80,80
+"CZE","Czechia",2022,"Q107","national",3,103,106.231311137
+"GBR","Great Britain",2022,"Q107","national",3,223,264.817410186
+"LBY","Libya",2022,"Q107","national",3,50,50
+"NLD","Netherlands",2022,"Q107","national",3,146,146
+"NIR","Northern Ireland",2022,"Q107","national",3,55,58.274378372
+"SVK","Slovakia",2022,"Q107","national",3,71,82.651518192
+"URY","Uruguay",2022,"Q107","national",3,46,48.851766582
+"UZB","Uzbekistan",2022,"Q107","national",3,84,84
+"IND","India",2023,"Q107","national",3,70,74.46329596
+"ARG","Argentina",2017,"Q107","national",4,61,55.47059328
+"BOL","Bolivia",2017,"Q107","national",4,115,115
+"GRC","Greece",2017,"Q107","national",4,166,167.246165982
+"RUS","Russia",2017,"Q107","national",4,97,95.671074226
+"SRB","Serbia",2017,"Q107","national",4,49,49
+"USA","United States",2017,"Q107","national",4,301,282.320201437
+"AND","Andorra",2018,"Q107","national",4,93,93
+"AUS","Australia",2018,"Q107","national",4,140,145.314940846
+"BGD","Bangladesh",2018,"Q107","national",4,100,100
+"BRA","Brazil",2018,"Q107","national",4,87,87.234946079
+"CHL","Chile",2018,"Q107","national",4,77,124.735066586
+"CHN","China",2018,"Q107","national",4,219,232.052635781
+"COL","Colombia",2018,"Q107","national",4,82,82
+"ECU","Ecuador",2018,"Q107","national",4,65,65
+"EGY","Egypt",2018,"Q107","national",4,54,54
+"DEU","Germany",2018,"Q107","national",4,116,116
+"HKG","Hong Kong",2018,"Q107","national",4,220,197.779259818
+"IDN","Indonesia",2018,"Q107","national",4,111,110.240570585
+"IRQ","Iraq",2018,"Q107","national",4,75,75
+"JOR","Jordan",2018,"Q107","national",4,56,56
+"KAZ","Kazakhstan",2018,"Q107","national",4,110,110
+"LBN","Lebanon",2018,"Q107","national",4,154,154
+"MYS","Malaysia",2018,"Q107","national",4,110,110
+"MEX","Mexico",2018,"Q107","national",4,90,88.440616634
+"NGA","Nigeria",2018,"Q107","national",4,51,52.6523068
+"PAK","Pakistan",2018,"Q107","national",4,114,114
+"PER","Peru",2018,"Q107","national",4,106,105.094134973
+"PRI","Puerto Rico",2018,"Q107","national",4,33,33
+"ROU","Romania",2018,"Q107","national",4,48,48.244959807
+"KOR","South Korea",2018,"Q107","national",4,170,170
+"THA","Thailand",2018,"Q107","national",4,86,87.408408357
+"TUR","Turkey",2018,"Q107","national",4,208,208
+"CYP","Cyprus",2019,"Q107","national",4,91,80.924342233
+"JPN","Japan",2019,"Q107","national",4,171,171
+"MAC","Macau",2019,"Q107","national",4,68,68
+"PHL","Philippines",2019,"Q107","national",4,67,67.671247877
+"TWN","Taiwan",2019,"Q107","national",4,105,108.501935688
+"TUN","Tunisia",2019,"Q107","national",4,62,62
+"CAN","Canada",2020,"Q107","national",4,479,470.962769589
+"ETH","Ethiopia",2020,"Q107","national",4,20,20
+"GTM","Guatemala",2020,"Q107","national",4,70,70
+"IRN","Iran",2020,"Q107","national",4,68,68
+"KGZ","Kyrgyzstan",2020,"Q107","national",4,21,20.11288819
+"MNG","Mongolia",2020,"Q107","national",4,98,95.544967697
+"MMR","Myanmar",2020,"Q107","national",4,56,56
+"NZL","New Zealand",2020,"Q107","national",4,117,117
+"NIC","Nicaragua",2020,"Q107","national",4,71,71
+"SGP","Singapore",2020,"Q107","national",4,185,191.47482057
+"TJK","Tajikistan",2020,"Q107","national",4,43,43
+"UKR","Ukraine",2020,"Q107","national",4,95,93.8310370740002
+"VNM","Vietnam",2020,"Q107","national",4,74,74
+"ZWE","Zimbabwe",2020,"Q107","national",4,23,23
+"ARM","Armenia",2021,"Q107","national",4,18,18.6431302
+"KEN","Kenya",2021,"Q107","national",4,103,103
+"MDV","Maldives",2021,"Q107","national",4,129,129
+"MAR","Morocco",2021,"Q107","national",4,43,43
+"VEN","Venezuela",2021,"Q107","national",4,110,110
+"CZE","Czechia",2022,"Q107","national",4,117,108.619262764
+"GBR","Great Britain",2022,"Q107","national",4,230,249.190215857
+"LBY","Libya",2022,"Q107","national",4,42,42
+"NLD","Netherlands",2022,"Q107","national",4,207,207
+"NIR","Northern Ireland",2022,"Q107","national",4,47,46.723255156
+"SVK","Slovakia",2022,"Q107","national",4,123,128.455408454
+"URY","Uruguay",2022,"Q107","national",4,59,63.812003789
+"UZB","Uzbekistan",2022,"Q107","national",4,86,86
+"IND","India",2023,"Q107","national",4,102,98.092737074
+"ARG","Argentina",2017,"Q107","national",5,181,171.2340207
+"BOL","Bolivia",2017,"Q107","national",5,268,268
+"GRC","Greece",2017,"Q107","national",5,253,255.29013753
+"RUS","Russia",2017,"Q107","national",5,352,354.056142588
+"SRB","Serbia",2017,"Q107","national",5,234,234
+"USA","United States",2017,"Q107","national",5,578,546.316117125
+"AND","Andorra",2018,"Q107","national",5,263,263
+"AUS","Australia",2018,"Q107","national",5,471,451.083367814
+"BGD","Bangladesh",2018,"Q107","national",5,167,167
+"BRA","Brazil",2018,"Q107","national",5,362,364.772656334
+"CHL","Chile",2018,"Q107","national",5,270,265.261636827
+"CHN","China",2018,"Q107","national",5,593,604.616810818
+"COL","Colombia",2018,"Q107","national",5,283,283
+"ECU","Ecuador",2018,"Q107","national",5,250,250
+"EGY","Egypt",2018,"Q107","national",5,114,114
+"DEU","Germany",2018,"Q107","national",5,566,566
+"HKG","Hong Kong",2018,"Q107","national",5,469,474.089346517001
+"IDN","Indonesia",2018,"Q107","national",5,402,384.338060981001
+"IRQ","Iraq",2018,"Q107","national",5,139,139
+"JOR","Jordan",2018,"Q107","national",5,255,255
+"KAZ","Kazakhstan",2018,"Q107","national",5,323,323
+"LBN","Lebanon",2018,"Q107","national",5,206,206
+"MYS","Malaysia",2018,"Q107","national",5,330,330
+"MEX","Mexico",2018,"Q107","national",5,337,335.394222284
+"NGA","Nigeria",2018,"Q107","national",5,111,111.5649667
+"PAK","Pakistan",2018,"Q107","national",5,218,218
+"PER","Peru",2018,"Q107","national",5,202,208.775789808
+"PRI","Puerto Rico",2018,"Q107","national",5,223,223
+"ROU","Romania",2018,"Q107","national",5,199,182.828241091
+"KOR","South Korea",2018,"Q107","national",5,214,214
+"THA","Thailand",2018,"Q107","national",5,395,394.715475966
+"TUR","Turkey",2018,"Q107","national",5,362,362
+"CYP","Cyprus",2019,"Q107","national",5,181,215.065319117
+"JPN","Japan",2019,"Q107","national",5,381,381
+"MAC","Macau",2019,"Q107","national",5,349,349
+"PHL","Philippines",2019,"Q107","national",5,205,207.009032718001
+"TWN","Taiwan",2019,"Q107","national",5,347,351.196797014
+"TUN","Tunisia",2019,"Q107","national",5,88,88
+"CAN","Canada",2020,"Q107","national",5,1272,1266.239296504
+"ETH","Ethiopia",2020,"Q107","national",5,116,116
+"GTM","Guatemala",2020,"Q107","national",5,254,254
+"IRN","Iran",2020,"Q107","national",5,260,260
+"KGZ","Kyrgyzstan",2020,"Q107","national",5,160,166.39849855
+"MNG","Mongolia",2020,"Q107","national",5,356,370.027030223999
+"MMR","Myanmar",2020,"Q107","national",5,138,138
+"NZL","New Zealand",2020,"Q107","national",5,233,233
+"NIC","Nicaragua",2020,"Q107","national",5,272,272
+"SGP","Singapore",2020,"Q107","national",5,651,648.117695290002
+"TJK","Tajikistan",2020,"Q107","national",5,121,121
+"UKR","Ukraine",2020,"Q107","national",5,252,259.637506645
+"VNM","Vietnam",2020,"Q107","national",5,220,220
+"ZWE","Zimbabwe",2020,"Q107","national",5,209,209
+"ARM","Armenia",2021,"Q107","national",5,198,203.8873326
+"KEN","Kenya",2021,"Q107","national",5,184,184
+"MDV","Maldives",2021,"Q107","national",5,219,219
+"MAR","Morocco",2021,"Q107","national",5,141,141
+"VEN","Venezuela",2021,"Q107","national",5,264,264
+"CZE","Czechia",2022,"Q107","national",5,285,278.190085842
+"GBR","Great Britain",2022,"Q107","national",5,762,737.018770797005
+"LBY","Libya",2022,"Q107","national",5,118,118
+"NLD","Netherlands",2022,"Q107","national",5,548,548
+"NIR","Northern Ireland",2022,"Q107","national",5,129,137.071153555
+"SVK","Slovakia",2022,"Q107","national",5,244,242.927549181
+"URY","Uruguay",2022,"Q107","national",5,193,194.39548792
+"UZB","Uzbekistan",2022,"Q107","national",5,195,195
+"IND","India",2023,"Q107","national",5,188,183.007172668
+"ARG","Argentina",2017,"Q107","national",6,128,132.583995565
+"BOL","Bolivia",2017,"Q107","national",6,159,159
+"GRC","Greece",2017,"Q107","national",6,107,104.483986153
+"RUS","Russia",2017,"Q107","national",6,196,188.899093853
+"SRB","Serbia",2017,"Q107","national",6,76,76
+"USA","United States",2017,"Q107","national",6,163,161.883298711
+"AND","Andorra",2018,"Q107","national",6,86,86
+"AUS","Australia",2018,"Q107","national",6,200,180.695630039
+"BGD","Bangladesh",2018,"Q107","national",6,107,107
+"BRA","Brazil",2018,"Q107","national",6,80,80.300219454
+"CHL","Chile",2018,"Q107","national",6,157,152.095603436
+"CHN","China",2018,"Q107","national",6,371,361.308710085
+"COL","Colombia",2018,"Q107","national",6,137,137
+"ECU","Ecuador",2018,"Q107","national",6,103,103
+"EGY","Egypt",2018,"Q107","national",6,68,68
+"DEU","Germany",2018,"Q107","national",6,136,136
+"HKG","Hong Kong",2018,"Q107","national",6,391,370.623001591
+"IDN","Indonesia",2018,"Q107","national",6,195,210.153603623
+"IRQ","Iraq",2018,"Q107","national",6,116,116
+"JOR","Jordan",2018,"Q107","national",6,75,75
+"KAZ","Kazakhstan",2018,"Q107","national",6,177,177
+"LBN","Lebanon",2018,"Q107","national",6,89,89
+"MYS","Malaysia",2018,"Q107","national",6,175,175
+"MEX","Mexico",2018,"Q107","national",6,151,154.447591386
+"NGA","Nigeria",2018,"Q107","national",6,62,60.9713032999999
+"PAK","Pakistan",2018,"Q107","national",6,156,156
+"PER","Peru",2018,"Q107","national",6,140,145.549766739
+"PRI","Puerto Rico",2018,"Q107","national",6,71,71
+"ROU","Romania",2018,"Q107","national",6,60,63.955542475
+"KOR","South Korea",2018,"Q107","national",6,262,262
+"THA","Thailand",2018,"Q107","national",6,197,193.922121293
+"TUR","Turkey",2018,"Q107","national",6,378,378
+"CYP","Cyprus",2019,"Q107","national",6,110,97.5253760979999
+"JPN","Japan",2019,"Q107","national",6,66,66
+"MAC","Macau",2019,"Q107","national",6,124,124
+"PHL","Philippines",2019,"Q107","national",6,114,108.155325252
+"TWN","Taiwan",2019,"Q107","national",6,181,184.459837259
+"TUN","Tunisia",2019,"Q107","national",6,89,89
+"CAN","Canada",2020,"Q107","national",6,482,480.029223786
+"ETH","Ethiopia",2020,"Q107","national",6,43,43
+"GTM","Guatemala",2020,"Q107","national",6,171,171
+"IRN","Iran",2020,"Q107","national",6,44,44
+"KGZ","Kyrgyzstan",2020,"Q107","national",6,46,41.46187017
+"MNG","Mongolia",2020,"Q107","national",6,268,244.301599409
+"MMR","Myanmar",2020,"Q107","national",6,105,105
+"NZL","New Zealand",2020,"Q107","national",6,75,75
+"NIC","Nicaragua",2020,"Q107","national",6,87,87
+"SGP","Singapore",2020,"Q107","national",6,336,337.01639034
+"TJK","Tajikistan",2020,"Q107","national",6,117,117
+"UKR","Ukraine",2020,"Q107","national",6,152,152.643222748
+"VNM","Vietnam",2020,"Q107","national",6,77,77
+"ZWE","Zimbabwe",2020,"Q107","national",6,34,34
+"ARM","Armenia",2021,"Q107","national",6,37,35.19883167
+"KEN","Kenya",2021,"Q107","national",6,98,98
+"MDV","Maldives",2021,"Q107","national",6,98,98
+"MAR","Morocco",2021,"Q107","national",6,156,156
+"VEN","Venezuela",2021,"Q107","national",6,95,95
+"CZE","Czechia",2022,"Q107","national",6,197,202.670122836
+"GBR","Great Britain",2022,"Q107","national",6,275,261.966537561
+"LBY","Libya",2022,"Q107","national",6,62,62
+"NLD","Netherlands",2022,"Q107","national",6,291,291
+"NIR","Northern Ireland",2022,"Q107","national",6,37,33.878738175
+"SVK","Slovakia",2022,"Q107","national",6,163,157.41840852
+"URY","Uruguay",2022,"Q107","national",6,67,64.044560248
+"UZB","Uzbekistan",2022,"Q107","national",6,117,117
+"IND","India",2023,"Q107","national",6,152,150.288416552
+"ARG","Argentina",2017,"Q107","national",7,137,128.311012192
+"BOL","Bolivia",2017,"Q107","national",7,205,205
+"GRC","Greece",2017,"Q107","national",7,120,116.661456554
+"RUS","Russia",2017,"Q107","national",7,204,206.878774088
+"SRB","Serbia",2017,"Q107","national",7,75,75
+"USA","United States",2017,"Q107","national",7,118,125.098951712
+"AND","Andorra",2018,"Q107","national",7,81,81
+"AUS","Australia",2018,"Q107","national",7,153,158.410000539
+"BGD","Bangladesh",2018,"Q107","national",7,117,117
+"BRA","Brazil",2018,"Q107","national",7,76,76.695335946
+"CHL","Chile",2018,"Q107","national",7,78,70.747752238
+"CHN","China",2018,"Q107","national",7,277,260.251268786
+"COL","Colombia",2018,"Q107","national",7,108,108
+"ECU","Ecuador",2018,"Q107","national",7,121,121
+"EGY","Egypt",2018,"Q107","national",7,114,114
+"DEU","Germany",2018,"Q107","national",7,148,148
+"HKG","Hong Kong",2018,"Q107","national",7,330,321.465196198
+"IDN","Indonesia",2018,"Q107","national",7,250,234.659401498
+"IRQ","Iraq",2018,"Q107","national",7,71,71
+"JOR","Jordan",2018,"Q107","national",7,81,81
+"KAZ","Kazakhstan",2018,"Q107","national",7,125,125
+"LBN","Lebanon",2018,"Q107","national",7,129,129
+"MYS","Malaysia",2018,"Q107","national",7,143,143
+"MEX","Mexico",2018,"Q107","national",7,163,167.478670411
+"NGA","Nigeria",2018,"Q107","national",7,87,86.705649
+"PAK","Pakistan",2018,"Q107","national",7,122,122
+"PER","Peru",2018,"Q107","national",7,173,172.05989478
+"PRI","Puerto Rico",2018,"Q107","national",7,62,62
+"ROU","Romania",2018,"Q107","national",7,58,48.965444355
+"KOR","South Korea",2018,"Q107","national",7,256,256
+"THA","Thailand",2018,"Q107","national",7,146,141.037376062
+"TUR","Turkey",2018,"Q107","national",7,333,333
+"CYP","Cyprus",2019,"Q107","national",7,81,69.964755779
+"JPN","Japan",2019,"Q107","national",7,27,27
+"MAC","Macau",2019,"Q107","national",7,113,113
+"PHL","Philippines",2019,"Q107","national",7,124,111.884579412
+"TWN","Taiwan",2019,"Q107","national",7,91,95.447111008
+"TUN","Tunisia",2019,"Q107","national",7,119,119
+"CAN","Canada",2020,"Q107","national",7,342,340.307537364
+"ETH","Ethiopia",2020,"Q107","national",7,34,34
+"GTM","Guatemala",2020,"Q107","national",7,114,114
+"IRN","Iran",2020,"Q107","national",7,107,107
+"KGZ","Kyrgyzstan",2020,"Q107","national",7,43,44.36975774
+"MNG","Mongolia",2020,"Q107","national",7,192,164.68658543
+"MMR","Myanmar",2020,"Q107","national",7,68,68
+"NZL","New Zealand",2020,"Q107","national",7,64,64
+"NIC","Nicaragua",2020,"Q107","national",7,97,97
+"SGP","Singapore",2020,"Q107","national",7,168,171.02988087
+"TJK","Tajikistan",2020,"Q107","national",7,101,101
+"UKR","Ukraine",2020,"Q107","national",7,152,150.839420744
+"VNM","Vietnam",2020,"Q107","national",7,62,62
+"ZWE","Zimbabwe",2020,"Q107","national",7,21,21
+"ARM","Armenia",2021,"Q107","national",7,50,50.73463034
+"KEN","Kenya",2021,"Q107","national",7,84,84
+"MDV","Maldives",2021,"Q107","national",7,69,69
+"MAR","Morocco",2021,"Q107","national",7,65,65
+"VEN","Venezuela",2021,"Q107","national",7,93,93
+"CZE","Czechia",2022,"Q107","national",7,131,133.658720081
+"GBR","Great Britain",2022,"Q107","national",7,269,292.741022835
+"LBY","Libya",2022,"Q107","national",7,50,50
+"NLD","Netherlands",2022,"Q107","national",7,209,209
+"NIR","Northern Ireland",2022,"Q107","national",7,40,37.886790935
+"SVK","Slovakia",2022,"Q107","national",7,153,153.45112308
+"URY","Uruguay",2022,"Q107","national",7,58,56.161990101
+"UZB","Uzbekistan",2022,"Q107","national",7,83,83
+"IND","India",2023,"Q107","national",7,151,137.804479716
+"ARG","Argentina",2017,"Q107","national",8,129,113.383376656
+"BOL","Bolivia",2017,"Q107","national",8,329,329
+"GRC","Greece",2017,"Q107","national",8,75,74.334871204
+"RUS","Russia",2017,"Q107","national",8,208,205.191614523
+"SRB","Serbia",2017,"Q107","national",8,113,113
+"USA","United States",2017,"Q107","national",8,63,74.340148484
+"AND","Andorra",2018,"Q107","national",8,100,100
+"AUS","Australia",2018,"Q107","national",8,147,152.826224729
+"BGD","Bangladesh",2018,"Q107","national",8,96,96
+"BRA","Brazil",2018,"Q107","national",8,72,70.513745694
+"CHL","Chile",2018,"Q107","national",8,82,71.147352252
+"CHN","China",2018,"Q107","national",8,395,380.308920778
+"COL","Colombia",2018,"Q107","national",8,162,162
+"ECU","Ecuador",2018,"Q107","national",8,101,101
+"EGY","Egypt",2018,"Q107","national",8,119,119
+"DEU","Germany",2018,"Q107","national",8,108,108
+"HKG","Hong Kong",2018,"Q107","national",8,203,228.064312986
+"IDN","Indonesia",2018,"Q107","national",8,466,482.930746994001
+"IRQ","Iraq",2018,"Q107","national",8,92,92
+"JOR","Jordan",2018,"Q107","national",8,74,74
+"KAZ","Kazakhstan",2018,"Q107","national",8,94,94
+"LBN","Lebanon",2018,"Q107","national",8,167,167
+"MYS","Malaysia",2018,"Q107","national",8,138,138
+"MEX","Mexico",2018,"Q107","national",8,183,182.351028073
+"NGA","Nigeria",2018,"Q107","national",8,128,128.7081453
+"PAK","Pakistan",2018,"Q107","national",8,128,128
+"PER","Peru",2018,"Q107","national",8,182,187.55111291
+"PRI","Puerto Rico",2018,"Q107","national",8,119,119
+"ROU","Romania",2018,"Q107","national",8,85,85.453248925
+"KOR","South Korea",2018,"Q107","national",8,149,149
+"THA","Thailand",2018,"Q107","national",8,187,192.946461386
+"TUR","Turkey",2018,"Q107","national",8,326,326
+"CYP","Cyprus",2019,"Q107","national",8,61,59.560620319
+"JPN","Japan",2019,"Q107","national",8,17,17
+"MAC","Macau",2019,"Q107","national",8,99,99
+"PHL","Philippines",2019,"Q107","national",8,170,162.025585672
+"TWN","Taiwan",2019,"Q107","national",8,112,104.957821217
+"TUN","Tunisia",2019,"Q107","national",8,123,123
+"CAN","Canada",2020,"Q107","national",8,258,241.281244622
+"ETH","Ethiopia",2020,"Q107","national",8,76,76
+"GTM","Guatemala",2020,"Q107","national",8,100,100
+"IRN","Iran",2020,"Q107","national",8,144,144
+"KGZ","Kyrgyzstan",2020,"Q107","national",8,36,30.34201841
+"MNG","Mongolia",2020,"Q107","national",8,172,153.168288185
+"MMR","Myanmar",2020,"Q107","national",8,126,126
+"NZL","New Zealand",2020,"Q107","national",8,48,48
+"NIC","Nicaragua",2020,"Q107","national",8,102,102
+"SGP","Singapore",2020,"Q107","national",8,142,136.45791399
+"TJK","Tajikistan",2020,"Q107","national",8,189,189
+"UKR","Ukraine",2020,"Q107","national",8,107,104.623150131
+"VNM","Vietnam",2020,"Q107","national",8,72,72
+"ZWE","Zimbabwe",2020,"Q107","national",8,40,40
+"ARM","Armenia",2021,"Q107","national",8,70,76.42937386
+"KEN","Kenya",2021,"Q107","national",8,54,54
+"MDV","Maldives",2021,"Q107","national",8,51,51
+"MAR","Morocco",2021,"Q107","national",8,80,80
+"VEN","Venezuela",2021,"Q107","national",8,89,89
+"CZE","Czechia",2022,"Q107","national",8,131,130.286648007
+"GBR","Great Britain",2022,"Q107","national",8,228,222.109643208
+"LBY","Libya",2022,"Q107","national",8,60,60
+"NLD","Netherlands",2022,"Q107","national",8,104,104
+"NIR","Northern Ireland",2022,"Q107","national",8,28,30.877945748
+"SVK","Slovakia",2022,"Q107","national",8,133,125.27189729
+"URY","Uruguay",2022,"Q107","national",8,79,77.459779898
+"UZB","Uzbekistan",2022,"Q107","national",8,69,69
+"IND","India",2023,"Q107","national",8,224,234.49835463
+"ARG","Argentina",2017,"Q107","national",9,57,56.89504705
+"BOL","Bolivia",2017,"Q107","national",9,209,209
+"GRC","Greece",2017,"Q107","national",9,20,21.860776677
+"RUS","Russia",2017,"Q107","national",9,116,115.651971159
+"SRB","Serbia",2017,"Q107","national",9,65,65
+"USA","United States",2017,"Q107","national",9,20,26.681970525
+"AND","Andorra",2018,"Q107","national",9,59,59
+"AUS","Australia",2018,"Q107","national",9,56,49.83305409
+"BGD","Bangladesh",2018,"Q107","national",9,94,94
+"BRA","Brazil",2018,"Q107","national",9,45,44.761943522
+"CHL","Chile",2018,"Q107","national",9,35,28.753446299
+"CHN","China",2018,"Q107","national",9,224,224.714410148
+"COL","Colombia",2018,"Q107","national",9,113,113
+"ECU","Ecuador",2018,"Q107","national",9,53,53
+"EGY","Egypt",2018,"Q107","national",9,82,82
+"DEU","Germany",2018,"Q107","national",9,46,46
+"HKG","Hong Kong",2018,"Q107","national",9,56,63.207024664
+"IDN","Indonesia",2018,"Q107","national",9,359,386.222715648
+"IRQ","Iraq",2018,"Q107","national",9,84,84
+"JOR","Jordan",2018,"Q107","national",9,50,50
+"KAZ","Kazakhstan",2018,"Q107","national",9,71,71
+"LBN","Lebanon",2018,"Q107","national",9,82,82
+"MYS","Malaysia",2018,"Q107","national",9,69,69
+"MEX","Mexico",2018,"Q107","national",9,115,116.836210005
+"NGA","Nigeria",2018,"Q107","national",9,89,88.2039075
+"PAK","Pakistan",2018,"Q107","national",9,99,99
+"PER","Peru",2018,"Q107","national",9,99,91.57496185
+"PRI","Puerto Rico",2018,"Q107","national",9,38,38
+"ROU","Romania",2018,"Q107","national",9,41,45.53595198
+"KOR","South Korea",2018,"Q107","national",9,22,22
+"THA","Thailand",2018,"Q107","national",9,111,108.452790226
+"TUR","Turkey",2018,"Q107","national",9,136,136
+"CYP","Cyprus",2019,"Q107","national",9,17,13.641447411
+"JPN","Japan",2019,"Q107","national",9,3,3
+"MAC","Macau",2019,"Q107","national",9,30,30
+"PHL","Philippines",2019,"Q107","national",9,104,106.048258076
+"TWN","Taiwan",2019,"Q107","national",9,32,37.021776267
+"TUN","Tunisia",2019,"Q107","national",9,115,115
+"CAN","Canada",2020,"Q107","national",9,118,103.179600922
+"ETH","Ethiopia",2020,"Q107","national",9,83,83
+"GTM","Guatemala",2020,"Q107","national",9,66,66
+"IRN","Iran",2020,"Q107","national",9,74,74
+"KGZ","Kyrgyzstan",2020,"Q107","national",9,32,29.73857532
+"MNG","Mongolia",2020,"Q107","national",9,120,111.853370552
+"MMR","Myanmar",2020,"Q107","national",9,79,79
+"NZL","New Zealand",2020,"Q107","national",9,18,18
+"NIC","Nicaragua",2020,"Q107","national",9,68,68
+"SGP","Singapore",2020,"Q107","national",9,37,36.07099088
+"TJK","Tajikistan",2020,"Q107","national",9,188,188
+"UKR","Ukraine",2020,"Q107","national",9,42,42.907090987
+"VNM","Vietnam",2020,"Q107","national",9,43,43
+"ZWE","Zimbabwe",2020,"Q107","national",9,39,39
+"ARM","Armenia",2021,"Q107","national",9,31,31.348261
+"KEN","Kenya",2021,"Q107","national",9,45,45
+"MDV","Maldives",2021,"Q107","national",9,41,41
+"MAR","Morocco",2021,"Q107","national",9,55,55
+"VEN","Venezuela",2021,"Q107","national",9,88,88
+"CZE","Czechia",2022,"Q107","national",9,51,55.181995338
+"GBR","Great Britain",2022,"Q107","national",9,64,63.62858276
+"LBY","Libya",2022,"Q107","national",9,82,82
+"NLD","Netherlands",2022,"Q107","national",9,25,25
+"NIR","Northern Ireland",2022,"Q107","national",9,9,7.608537212
+"SVK","Slovakia",2022,"Q107","national",9,41,40.03610784
+"URY","Uruguay",2022,"Q107","national",9,42,36.15557598
+"UZB","Uzbekistan",2022,"Q107","national",9,29,29
+"IND","India",2023,"Q107","national",9,113,118.388736114
+"ARG","Argentina",2017,"Q107","national",10,86,88.969333533
+"BOL","Bolivia",2017,"Q107","national",10,331,331
+"GRC","Greece",2017,"Q107","national",10,39,41.868087785
+"RUS","Russia",2017,"Q107","national",10,267,269.448977937
+"SRB","Serbia",2017,"Q107","national",10,147,147
+"USA","United States",2017,"Q107","national",10,67,75.085192728
+"AND","Andorra",2018,"Q107","national",10,40,40
+"AUS","Australia",2018,"Q107","national",10,121,129.888460125
+"BGD","Bangladesh",2018,"Q107","national",10,86,86
+"BRA","Brazil",2018,"Q107","national",10,316,315.905064218
+"CHL","Chile",2018,"Q107","national",10,71,68.685713534
+"CHN","China",2018,"Q107","national",10,257,245.991845531
+"COL","Colombia",2018,"Q107","national",10,292,292
+"ECU","Ecuador",2018,"Q107","national",10,223,223
+"EGY","Egypt",2018,"Q107","national",10,299,299
+"DEU","Germany",2018,"Q107","national",10,57,57
+"HKG","Hong Kong",2018,"Q107","national",10,76,101.338779954
+"IDN","Indonesia",2018,"Q107","national",10,761,744.160361785998
+"IRQ","Iraq",2018,"Q107","national",10,94,94
+"JOR","Jordan",2018,"Q107","national",10,239,239
+"KAZ","Kazakhstan",2018,"Q107","national",10,124,124
+"LBN","Lebanon",2018,"Q107","national",10,56,56
+"MYS","Malaysia",2018,"Q107","national",10,73,73
+"MEX","Mexico",2018,"Q107","national",10,245,247.37994514
+"NGA","Nigeria",2018,"Q107","national",10,415,413.1567851
+"PAK","Pakistan",2018,"Q107","national",10,572,572
+"PER","Peru",2018,"Q107","national",10,156,140.881786725
+"PRI","Puerto Rico",2018,"Q107","national",10,232,232
+"ROU","Romania",2018,"Q107","national",10,339,350.536956502
+"KOR","South Korea",2018,"Q107","national",10,14,14
+"THA","Thailand",2018,"Q107","national",10,180,182.9978667
+"TUR","Turkey",2018,"Q107","national",10,227,227
+"CYP","Cyprus",2019,"Q107","national",10,80,75.20206773
+"JPN","Japan",2019,"Q107","national",10,13,13
+"MAC","Macau",2019,"Q107","national",10,52,52
+"PHL","Philippines",2019,"Q107","national",10,215,234.574439802001
+"TWN","Taiwan",2019,"Q107","national",10,67,73.269825717
+"TUN","Tunisia",2019,"Q107","national",10,342,342
+"CAN","Canada",2020,"Q107","national",10,99,108.399482143
+"ETH","Ethiopia",2020,"Q107","national",10,411,411
+"GTM","Guatemala",2020,"Q107","national",10,211,211
+"IRN","Iran",2020,"Q107","national",10,407,407
+"KGZ","Kyrgyzstan",2020,"Q107","national",10,545,545.21719922
+"MNG","Mongolia",2020,"Q107","national",10,167,204.470648622
+"MMR","Myanmar",2020,"Q107","national",10,311,311
+"NZL","New Zealand",2020,"Q107","national",10,30,30
+"NIC","Nicaragua",2020,"Q107","national",10,269,269
+"SGP","Singapore",2020,"Q107","national",10,65,63.94356274
+"TJK","Tajikistan",2020,"Q107","national",10,342,342
+"UKR","Ukraine",2020,"Q107","national",10,178,179.76728129
+"VNM","Vietnam",2020,"Q107","national",10,128,128
+"ZWE","Zimbabwe",2020,"Q107","national",10,394,394
+"ARM","Armenia",2021,"Q107","national",10,509,491.61387959
+"KEN","Kenya",2021,"Q107","national",10,197,197
+"MDV","Maldives",2021,"Q107","national",10,80,80
+"MAR","Morocco",2021,"Q107","national",10,268,268
+"VEN","Venezuela",2021,"Q107","national",10,120,120
+"CZE","Czechia",2022,"Q107","national",10,64,69.303795578
+"GBR","Great Britain",2022,"Q107","national",10,186,155.504574546
+"LBY","Libya",2022,"Q107","national",10,414,414
+"NLD","Netherlands",2022,"Q107","national",10,62,62
+"NIR","Northern Ireland",2022,"Q107","national",10,23,20.60342494
+"SVK","Slovakia",2022,"Q107","national",10,124,120.757743847
+"URY","Uruguay",2022,"Q107","national",10,149,148.764775009
+"UZB","Uzbekistan",2022,"Q107","national",10,195,195
+"IND","India",2023,"Q107","national",10,390,392.838118753999
+"ARG","Argentina",2017,"Q107","low",1,10,13.723410532
+"BOL","Bolivia",2017,"Q107","low",1,55,55
+"GRC","Greece",2017,"Q107","low",1,59,58.799466153
+"RUS","Russia",2017,"Q107","low",1,29,28.094876438
+"SRB","Serbia",2017,"Q107","low",1,41,41
+"USA","United States",2017,"Q107","low",1,256,270.321243714
+"AND","Andorra",2018,"Q107","low",1,25,25
+"AUS","Australia",2018,"Q107","low",1,68,71.438310943
+"BGD","Bangladesh",2018,"Q107","low",1,58,58
+"BRA","Brazil",2018,"Q107","low",1,248,248.28610475
+"CHL","Chile",2018,"Q107","low",1,20,21.416783156
+"CHN","China",2018,"Q107","low",1,113,119.855706499
+"COL","Colombia",2018,"Q107","low",1,92,92
+"ECU","Ecuador",2018,"Q107","low",1,94,94
+"EGY","Egypt",2018,"Q107","low",1,19,19
+"DEU","Germany",2018,"Q107","low",1,21,21
+"HKG","Hong Kong",2018,"Q107","low",1,20,27.765591796
+"IDN","Indonesia",2018,"Q107","low",1,215,171.711746701
+"IRQ","Iraq",2018,"Q107","low",1,178,178
+"JOR","Jordan",2018,"Q107","low",1,110,110
+"KAZ","Kazakhstan",2018,"Q107","low",1,10,10
+"LBN","Lebanon",2018,"Q107","low",1,13,13
+"MYS","Malaysia",2018,"Q107","low",1,41,41
+"MEX","Mexico",2018,"Q107","low",1,134,130.902408535
+"NGA","Nigeria",2018,"Q107","low",1,84,83.7710567
+"PAK","Pakistan",2018,"Q107","low",1,211,211
+"PER","Peru",2018,"Q107","low",1,27,23.29548068
+"PRI","Puerto Rico",2018,"Q107","low",1,75,75
+"ROU","Romania",2018,"Q107","low",1,62,71.918757763
+"KOR","South Korea",2018,"Q107","low",1,4,4
+"THA","Thailand",2018,"Q107","low",1,29,28.958576153
+"TUR","Turkey",2018,"Q107","low",1,20,20
+"CYP","Cyprus",2019,"Q107","low",1,51,49.560620319
+"JPN","Japan",2019,"Q107","low",1,47,47
+"MAC","Macau",2019,"Q107","low",1,12,12
+"PHL","Philippines",2019,"Q107","low",1,46,53.280249817
+"TWN","Taiwan",2019,"Q107","low",1,31,33.413471792
+"TUN","Tunisia",2019,"Q107","low",1,63,63
+"CAN","Canada",2020,"Q107","low",1,68,82.9404090049999
+"ETH","Ethiopia",2020,"Q107","low",1,119,119
+"GTM","Guatemala",2020,"Q107","low",1,28,28
+"IRN","Iran",2020,"Q107","low",1,159,159
+"KGZ","Kyrgyzstan",2020,"Q107","low",1,65,65.27727886
+"MNG","Mongolia",2020,"Q107","low",1,33,37.031439719
+"MMR","Myanmar",2020,"Q107","low",1,65,65
+"NZL","New Zealand",2020,"Q107","low",1,39,39
+"NIC","Nicaragua",2020,"Q107","low",1,85,85
+"SGP","Singapore",2020,"Q107","low",1,43,41.76624505
+"TJK","Tajikistan",2020,"Q107","low",1,8,8
+"UKR","Ukraine",2020,"Q107","low",1,22,21.436923368
+"VNM","Vietnam",2020,"Q107","low",1,96,96
+"ZWE","Zimbabwe",2020,"Q107","low",1,222,222
+"ARM","Armenia",2021,"Q107","low",1,88,86.41927077
+"KEN","Kenya",2021,"Q107","low",1,118,118
+"MDV","Maldives",2021,"Q107","low",1,35,35
+"MAR","Morocco",2021,"Q107","low",1,77,77
+"VEN","Venezuela",2021,"Q107","low",1,97,97
+"CZE","Czechia",2022,"Q107","low",1,15,14.905014192
+"GBR","Great Britain",2022,"Q107","low",1,68,57.986552863
+"LBY","Libya",2022,"Q107","low",1,12,12
+"NLD","Netherlands",2022,"Q107","low",1,25,25
+"NIR","Northern Ireland",2022,"Q107","low",1,18,11.571319125
+"SVK","Slovakia",2022,"Q107","low",1,21,19.399274272
+"URY","Uruguay",2022,"Q107","low",1,52,52.872789697
+"UZB","Uzbekistan",2022,"Q107","low",1,54,54
+"IND","India",2023,"Q107","low",1,85,84.000319173
+"ARG","Argentina",2017,"Q107","low",2,4,4.755376255
+"BOL","Bolivia",2017,"Q107","low",2,36,36
+"GRC","Greece",2017,"Q107","low",2,38,42.655206486
+"RUS","Russia",2017,"Q107","low",2,10,10.168457904
+"SRB","Serbia",2017,"Q107","low",2,22,22
+"USA","United States",2017,"Q107","low",2,85,74.708089359
+"AND","Andorra",2018,"Q107","low",2,19,19
+"AUS","Australia",2018,"Q107","low",2,32,35.077437744
+"BGD","Bangladesh",2018,"Q107","low",2,33,33
+"BRA","Brazil",2018,"Q107","low",2,26,25.541628997
+"CHL","Chile",2018,"Q107","low",2,14,12.880819066
+"CHN","China",2018,"Q107","low",2,87,86.70023352
+"COL","Colombia",2018,"Q107","low",2,26,26
+"ECU","Ecuador",2018,"Q107","low",2,18,18
+"EGY","Egypt",2018,"Q107","low",2,37,37
+"DEU","Germany",2018,"Q107","low",2,13,13
+"HKG","Hong Kong",2018,"Q107","low",2,21,26.432747124
+"IDN","Indonesia",2018,"Q107","low",2,79,78.8718721789999
+"IRQ","Iraq",2018,"Q107","low",2,61,61
+"JOR","Jordan",2018,"Q107","low",2,27,27
+"KAZ","Kazakhstan",2018,"Q107","low",2,4,4
+"LBN","Lebanon",2018,"Q107","low",2,51,51
+"MYS","Malaysia",2018,"Q107","low",2,43,43
+"MEX","Mexico",2018,"Q107","low",2,44,43.255086014
+"NGA","Nigeria",2018,"Q107","low",2,22,21.6022086
+"PAK","Pakistan",2018,"Q107","low",2,26,26
+"PER","Peru",2018,"Q107","low",2,23,20.637799903
+"PRI","Puerto Rico",2018,"Q107","low",2,16,16
+"ROU","Romania",2018,"Q107","low",2,7,6.838747171
+"KOR","South Korea",2018,"Q107","low",2,11,11
+"THA","Thailand",2018,"Q107","low",2,19,19.507918828
+"TUR","Turkey",2018,"Q107","low",2,17,17
+"CYP","Cyprus",2019,"Q107","low",2,24,23.040413546
+"JPN","Japan",2019,"Q107","low",2,38,38
+"MAC","Macau",2019,"Q107","low",2,9,9
+"PHL","Philippines",2019,"Q107","low",2,23,21.972287252
+"TWN","Taiwan",2019,"Q107","low",2,21,17.835315157
+"TUN","Tunisia",2019,"Q107","low",2,45,45
+"CAN","Canada",2020,"Q107","low",2,50,57.802041306
+"ETH","Ethiopia",2020,"Q107","low",2,18,18
+"GTM","Guatemala",2020,"Q107","low",2,7,7
+"IRN","Iran",2020,"Q107","low",2,27,27
+"KGZ","Kyrgyzstan",2020,"Q107","low",2,12,13.18653359
+"MNG","Mongolia",2020,"Q107","low",2,13,16.467591262
+"MMR","Myanmar",2020,"Q107","low",2,20,20
+"NZL","New Zealand",2020,"Q107","low",2,19,19
+"NIC","Nicaragua",2020,"Q107","low",2,16,16
+"SGP","Singapore",2020,"Q107","low",2,33,33.30090699
+"TJK","Tajikistan",2020,"Q107","low",2,9,9
+"UKR","Ukraine",2020,"Q107","low",2,11,11.246924077
+"VNM","Vietnam",2020,"Q107","low",2,38,38
+"ZWE","Zimbabwe",2020,"Q107","low",2,26,26
+"ARM","Armenia",2021,"Q107","low",2,5,5.91952474
+"KEN","Kenya",2021,"Q107","low",2,68,68
+"MDV","Maldives",2021,"Q107","low",2,21,21
+"MAR","Morocco",2021,"Q107","low",2,28,28
+"VEN","Venezuela",2021,"Q107","low",2,44,44
+"CZE","Czechia",2022,"Q107","low",2,13,13.226528642
+"GBR","Great Britain",2022,"Q107","low",2,15,7.366674709
+"LBY","Libya",2022,"Q107","low",2,41,41
+"NLD","Netherlands",2022,"Q107","low",2,15,15
+"NIR","Northern Ireland",2022,"Q107","low",2,4,5.321261777
+"SVK","Slovakia",2022,"Q107","low",2,12,10.207545012
+"URY","Uruguay",2022,"Q107","low",2,8,5.830980735
+"UZB","Uzbekistan",2022,"Q107","low",2,26,26
+"IND","India",2023,"Q107","low",2,36,34.650747979
+"ARG","Argentina",2017,"Q107","low",3,22,24.137980946
+"BOL","Bolivia",2017,"Q107","low",3,47,47
+"GRC","Greece",2017,"Q107","low",3,62,58.376539134
+"RUS","Russia",2017,"Q107","low",3,27,27.797885602
+"SRB","Serbia",2017,"Q107","low",3,17,17
+"USA","United States",2017,"Q107","low",3,113,120.22026511
+"AND","Andorra",2018,"Q107","low",3,28,28
+"AUS","Australia",2018,"Q107","low",3,60,55.989805102
+"BGD","Bangladesh",2018,"Q107","low",3,31,31
+"BRA","Brazil",2018,"Q107","low",3,38,38.147112964
+"CHL","Chile",2018,"Q107","low",3,28,24.961438512
+"CHN","China",2018,"Q107","low",3,131,139.734396322
+"COL","Colombia",2018,"Q107","low",3,49,49
+"ECU","Ecuador",2018,"Q107","low",3,21,21
+"EGY","Egypt",2018,"Q107","low",3,38,38
+"DEU","Germany",2018,"Q107","low",3,36,36
+"HKG","Hong Kong",2018,"Q107","low",3,72,75.693289106
+"IDN","Indonesia",2018,"Q107","low",3,70,78.264543065
+"IRQ","Iraq",2018,"Q107","low",3,61,61
+"JOR","Jordan",2018,"Q107","low",3,32,32
+"KAZ","Kazakhstan",2018,"Q107","low",3,24,24
+"LBN","Lebanon",2018,"Q107","low",3,48,48
+"MYS","Malaysia",2018,"Q107","low",3,47,47
+"MEX","Mexico",2018,"Q107","low",3,52,51.011526275
+"NGA","Nigeria",2018,"Q107","low",3,51,54.9773266
+"PAK","Pakistan",2018,"Q107","low",3,47,47
+"PER","Peru",2018,"Q107","low",3,41,40.577718247
+"PRI","Puerto Rico",2018,"Q107","low",3,15,15
+"ROU","Romania",2018,"Q107","low",3,20,20.544851213
+"KOR","South Korea",2018,"Q107","low",3,38,38
+"THA","Thailand",2018,"Q107","low",3,33,30.454591733
+"TUR","Turkey",2018,"Q107","low",3,51,51
+"CYP","Cyprus",2019,"Q107","low",3,49,56.196898405
+"JPN","Japan",2019,"Q107","low",3,142,142
+"MAC","Macau",2019,"Q107","low",3,38,38
+"PHL","Philippines",2019,"Q107","low",3,36,37.047890157
+"TWN","Taiwan",2019,"Q107","low",3,46,46.225373447
+"TUN","Tunisia",2019,"Q107","low",3,30,30
+"CAN","Canada",2020,"Q107","low",3,120,142.84694241
+"ETH","Ethiopia",2020,"Q107","low",3,8,8
+"GTM","Guatemala",2020,"Q107","low",3,9,9
+"IRN","Iran",2020,"Q107","low",3,24,24
+"KGZ","Kyrgyzstan",2020,"Q107","low",3,3,1.5426107
+"MNG","Mongolia",2020,"Q107","low",3,18,17.949010583
+"MMR","Myanmar",2020,"Q107","low",3,50,50
+"NZL","New Zealand",2020,"Q107","low",3,46,46
+"NIC","Nicaragua",2020,"Q107","low",3,19,19
+"SGP","Singapore",2020,"Q107","low",3,65,63.93098193
+"TJK","Tajikistan",2020,"Q107","low",3,11,11
+"UKR","Ukraine",2020,"Q107","low",3,17,16.050371789
+"VNM","Vietnam",2020,"Q107","low",3,34,34
+"ZWE","Zimbabwe",2020,"Q107","low",3,19,19
+"ARM","Armenia",2021,"Q107","low",3,5,3.92588497
+"KEN","Kenya",2021,"Q107","low",3,64,64
+"MDV","Maldives",2021,"Q107","low",3,21,21
+"MAR","Morocco",2021,"Q107","low",3,18,18
+"VEN","Venezuela",2021,"Q107","low",3,41,41
+"CZE","Czechia",2022,"Q107","low",3,23,26.966408774
+"GBR","Great Britain",2022,"Q107","low",3,62,71.719783436
+"LBY","Libya",2022,"Q107","low",3,17,17
+"NLD","Netherlands",2022,"Q107","low",3,49,49
+"NIR","Northern Ireland",2022,"Q107","low",3,18,14.612060008
+"SVK","Slovakia",2022,"Q107","low",3,16,17.698017017
+"URY","Uruguay",2022,"Q107","low",3,15,15.308314366
+"UZB","Uzbekistan",2022,"Q107","low",3,23,23
+"IND","India",2023,"Q107","low",3,32,35.065468785
+"ARG","Argentina",2017,"Q107","low",4,12,11.939256842
+"BOL","Bolivia",2017,"Q107","low",4,41,41
+"GRC","Greece",2017,"Q107","low",4,71,77.346929373
+"RUS","Russia",2017,"Q107","low",4,36,36.040885422
+"SRB","Serbia",2017,"Q107","low",4,16,16
+"USA","United States",2017,"Q107","low",4,110,89.782798039
+"AND","Andorra",2018,"Q107","low",4,23,23
+"AUS","Australia",2018,"Q107","low",4,42,45.110157873
+"BGD","Bangladesh",2018,"Q107","low",4,33,33
+"BRA","Brazil",2018,"Q107","low",4,47,47.84820965
+"CHL","Chile",2018,"Q107","low",4,31,86.989712349
+"CHN","China",2018,"Q107","low",4,103,108.058954627
+"COL","Colombia",2018,"Q107","low",4,35,35
+"ECU","Ecuador",2018,"Q107","low",4,24,24
+"EGY","Egypt",2018,"Q107","low",4,14,14
+"DEU","Germany",2018,"Q107","low",4,30,30
+"HKG","Hong Kong",2018,"Q107","low",4,79,84.291159026
+"IDN","Indonesia",2018,"Q107","low",4,53,52.473829981
+"IRQ","Iraq",2018,"Q107","low",4,40,40
+"JOR","Jordan",2018,"Q107","low",4,19,19
+"KAZ","Kazakhstan",2018,"Q107","low",4,24,24
+"LBN","Lebanon",2018,"Q107","low",4,47,47
+"MYS","Malaysia",2018,"Q107","low",4,62,62
+"MEX","Mexico",2018,"Q107","low",4,46,44.357728025
+"NGA","Nigeria",2018,"Q107","low",4,38,39.0159166
+"PAK","Pakistan",2018,"Q107","low",4,59,59
+"PER","Peru",2018,"Q107","low",4,38,37.617728548
+"PRI","Puerto Rico",2018,"Q107","low",4,12,12
+"ROU","Romania",2018,"Q107","low",4,13,14.742736541
+"KOR","South Korea",2018,"Q107","low",4,65,65
+"THA","Thailand",2018,"Q107","low",4,40,40.569919616
+"TUR","Turkey",2018,"Q107","low",4,67,67
+"CYP","Cyprus",2019,"Q107","low",4,28,29.919172908
+"JPN","Japan",2019,"Q107","low",4,91,91
+"MAC","Macau",2019,"Q107","low",4,18,18
+"PHL","Philippines",2019,"Q107","low",4,26,25.322424247
+"TWN","Taiwan",2019,"Q107","low",4,48,51.960200792
+"TUN","Tunisia",2019,"Q107","low",4,20,20
+"CAN","Canada",2020,"Q107","low",4,127,139.140756671
+"ETH","Ethiopia",2020,"Q107","low",4,9,9
+"GTM","Guatemala",2020,"Q107","low",4,14,14
+"IRN","Iran",2020,"Q107","low",4,35,35
+"KGZ","Kyrgyzstan",2020,"Q107","low",4,3,1.82898291
+"MNG","Mongolia",2020,"Q107","low",4,18,21.287115078
+"MMR","Myanmar",2020,"Q107","low",4,25,25
+"NZL","New Zealand",2020,"Q107","low",4,32,32
+"NIC","Nicaragua",2020,"Q107","low",4,35,35
+"SGP","Singapore",2020,"Q107","low",4,59,59.10675836
+"TJK","Tajikistan",2020,"Q107","low",4,5,5
+"UKR","Ukraine",2020,"Q107","low",4,43,42.238412505
+"VNM","Vietnam",2020,"Q107","low",4,17,17
+"ZWE","Zimbabwe",2020,"Q107","low",4,17,17
+"ARM","Armenia",2021,"Q107","low",4,7,8.54888158
+"KEN","Kenya",2021,"Q107","low",4,44,44
+"MDV","Maldives",2021,"Q107","low",4,26,26
+"MAR","Morocco",2021,"Q107","low",4,12,12
+"VEN","Venezuela",2021,"Q107","low",4,48,48
+"CZE","Czechia",2022,"Q107","low",4,25,26.373512094
+"GBR","Great Britain",2022,"Q107","low",4,60,55.194927156
+"LBY","Libya",2022,"Q107","low",4,14,14
+"NLD","Netherlands",2022,"Q107","low",4,54,54
+"NIR","Northern Ireland",2022,"Q107","low",4,17,13.400574323
+"SVK","Slovakia",2022,"Q107","low",4,29,29.464565678
+"URY","Uruguay",2022,"Q107","low",4,27,31.069096539
+"UZB","Uzbekistan",2022,"Q107","low",4,35,35
+"IND","India",2023,"Q107","low",4,37,34.478129502
+"ARG","Argentina",2017,"Q107","low",5,54,51.39472306
+"BOL","Bolivia",2017,"Q107","low",5,84,84
+"GRC","Greece",2017,"Q107","low",5,132,141.059483811
+"RUS","Russia",2017,"Q107","low",5,118,115.223002765
+"SRB","Serbia",2017,"Q107","low",5,87,87
+"USA","United States",2017,"Q107","low",5,187,174.523802925
+"AND","Andorra",2018,"Q107","low",5,62,62
+"AUS","Australia",2018,"Q107","low",5,147,148.996494861
+"BGD","Bangladesh",2018,"Q107","low",5,48,48
+"BRA","Brazil",2018,"Q107","low",5,189,189.01027632
+"CHL","Chile",2018,"Q107","low",5,112,136.228571298
+"CHN","China",2018,"Q107","low",5,306,318.313703417
+"COL","Colombia",2018,"Q107","low",5,121,121
+"ECU","Ecuador",2018,"Q107","low",5,80,80
+"EGY","Egypt",2018,"Q107","low",5,16,16
+"DEU","Germany",2018,"Q107","low",5,152,152
+"HKG","Hong Kong",2018,"Q107","low",5,189,215.862721703
+"IDN","Indonesia",2018,"Q107","low",5,161,138.292767926
+"IRQ","Iraq",2018,"Q107","low",5,66,66
+"JOR","Jordan",2018,"Q107","low",5,134,134
+"KAZ","Kazakhstan",2018,"Q107","low",5,79,79
+"LBN","Lebanon",2018,"Q107","low",5,58,58
+"MYS","Malaysia",2018,"Q107","low",5,219,219
+"MEX","Mexico",2018,"Q107","low",5,185,181.46924175
+"NGA","Nigeria",2018,"Q107","low",5,56,54.9599906
+"PAK","Pakistan",2018,"Q107","low",5,105,105
+"PER","Peru",2018,"Q107","low",5,75,74.773065765
+"PRI","Puerto Rico",2018,"Q107","low",5,72,72
+"ROU","Romania",2018,"Q107","low",5,56,47.958360652
+"KOR","South Korea",2018,"Q107","low",5,92,92
+"THA","Thailand",2018,"Q107","low",5,146,145.534081809
+"TUR","Turkey",2018,"Q107","low",5,124,124
+"CYP","Cyprus",2019,"Q107","low",5,49,64.833176491
+"JPN","Japan",2019,"Q107","low",5,215,215
+"MAC","Macau",2019,"Q107","low",5,108,108
+"PHL","Philippines",2019,"Q107","low",5,84,89.2530108289999
+"TWN","Taiwan",2019,"Q107","low",5,164,174.012637529
+"TUN","Tunisia",2019,"Q107","low",5,25,25
+"CAN","Canada",2020,"Q107","low",5,349,406.127416046
+"ETH","Ethiopia",2020,"Q107","low",5,49,49
+"GTM","Guatemala",2020,"Q107","low",5,47,47
+"IRN","Iran",2020,"Q107","low",5,124,124
+"KGZ","Kyrgyzstan",2020,"Q107","low",5,41,40.98484407
+"MNG","Mongolia",2020,"Q107","low",5,95,103.75083389
+"MMR","Myanmar",2020,"Q107","low",5,39,39
+"NZL","New Zealand",2020,"Q107","low",5,78,78
+"NIC","Nicaragua",2020,"Q107","low",5,111,111
+"SGP","Singapore",2020,"Q107","low",5,186,185.2398995
+"TJK","Tajikistan",2020,"Q107","low",5,29,29
+"UKR","Ukraine",2020,"Q107","low",5,111,115.929115352
+"VNM","Vietnam",2020,"Q107","low",5,53,53
+"ZWE","Zimbabwe",2020,"Q107","low",5,127,127
+"ARM","Armenia",2021,"Q107","low",5,65,63.51787304
+"KEN","Kenya",2021,"Q107","low",5,67,67
+"MDV","Maldives",2021,"Q107","low",5,41,41
+"MAR","Morocco",2021,"Q107","low",5,45,45
+"VEN","Venezuela",2021,"Q107","low",5,99,99
+"CZE","Czechia",2022,"Q107","low",5,71,77.640286327
+"GBR","Great Britain",2022,"Q107","low",5,253,219.286495655
+"LBY","Libya",2022,"Q107","low",5,40,40
+"NLD","Netherlands",2022,"Q107","low",5,132,132
+"NIR","Northern Ireland",2022,"Q107","low",5,45,46.472953737
+"SVK","Slovakia",2022,"Q107","low",5,74,73.991020051
+"URY","Uruguay",2022,"Q107","low",5,57,69.820982866
+"UZB","Uzbekistan",2022,"Q107","low",5,34,34
+"IND","India",2023,"Q107","low",5,65,61.814726346
+"ARG","Argentina",2017,"Q107","low",6,30,30.398662825
+"BOL","Bolivia",2017,"Q107","low",6,51,51
+"GRC","Greece",2017,"Q107","low",6,59,55.623930302
+"RUS","Russia",2017,"Q107","low",6,68,65.071504121
+"SRB","Serbia",2017,"Q107","low",6,35,35
+"USA","United States",2017,"Q107","low",6,46,46.483385944
+"AND","Andorra",2018,"Q107","low",6,24,24
+"AUS","Australia",2018,"Q107","low",6,55,48.61926942
+"BGD","Bangladesh",2018,"Q107","low",6,14,14
+"BRA","Brazil",2018,"Q107","low",6,37,36.66187145
+"CHL","Chile",2018,"Q107","low",6,67,74.809890292
+"CHN","China",2018,"Q107","low",6,176,179.598581352
+"COL","Colombia",2018,"Q107","low",6,60,60
+"ECU","Ecuador",2018,"Q107","low",6,40,40
+"EGY","Egypt",2018,"Q107","low",6,14,14
+"DEU","Germany",2018,"Q107","low",6,42,42
+"HKG","Hong Kong",2018,"Q107","low",6,126,134.369922965
+"IDN","Indonesia",2018,"Q107","low",6,77,90.736087638
+"IRQ","Iraq",2018,"Q107","low",6,59,59
+"JOR","Jordan",2018,"Q107","low",6,35,35
+"KAZ","Kazakhstan",2018,"Q107","low",6,34,34
+"LBN","Lebanon",2018,"Q107","low",6,20,20
+"MYS","Malaysia",2018,"Q107","low",6,102,102
+"MEX","Mexico",2018,"Q107","low",6,66,66.569238002
+"NGA","Nigeria",2018,"Q107","low",6,35,35.0092231
+"PAK","Pakistan",2018,"Q107","low",6,55,55
+"PER","Peru",2018,"Q107","low",6,46,44.979448205
+"PRI","Puerto Rico",2018,"Q107","low",6,18,18
+"ROU","Romania",2018,"Q107","low",6,6,9.5516283
+"KOR","South Korea",2018,"Q107","low",6,107,107
+"THA","Thailand",2018,"Q107","low",6,113,110.070433351
+"TUR","Turkey",2018,"Q107","low",6,108,108
+"CYP","Cyprus",2019,"Q107","low",6,17,16.520206773
+"JPN","Japan",2019,"Q107","low",6,39,39
+"MAC","Macau",2019,"Q107","low",6,26,26
+"PHL","Philippines",2019,"Q107","low",6,41,42.372584993
+"TWN","Taiwan",2019,"Q107","low",6,81,83.206303319
+"TUN","Tunisia",2019,"Q107","low",6,29,29
+"CAN","Canada",2020,"Q107","low",6,114,126.460497105
+"ETH","Ethiopia",2020,"Q107","low",6,24,24
+"GTM","Guatemala",2020,"Q107","low",6,27,27
+"IRN","Iran",2020,"Q107","low",6,20,20
+"KGZ","Kyrgyzstan",2020,"Q107","low",6,11,10.39401853
+"MNG","Mongolia",2020,"Q107","low",6,85,83.04946277
+"MMR","Myanmar",2020,"Q107","low",6,34,34
+"NZL","New Zealand",2020,"Q107","low",6,33,33
+"NIC","Nicaragua",2020,"Q107","low",6,33,33
+"SGP","Singapore",2020,"Q107","low",6,84,84.44703156
+"TJK","Tajikistan",2020,"Q107","low",6,25,25
+"UKR","Ukraine",2020,"Q107","low",6,53,53.882440625
+"VNM","Vietnam",2020,"Q107","low",6,12,12
+"ZWE","Zimbabwe",2020,"Q107","low",6,18,18
+"ARM","Armenia",2021,"Q107","low",6,9,8.57185025
+"KEN","Kenya",2021,"Q107","low",6,25,25
+"MDV","Maldives",2021,"Q107","low",6,13,13
+"MAR","Morocco",2021,"Q107","low",6,84,84
+"VEN","Venezuela",2021,"Q107","low",6,49,49
+"CZE","Czechia",2022,"Q107","low",6,59,67.618403552
+"GBR","Great Britain",2022,"Q107","low",6,83,68.295082677
+"LBY","Libya",2022,"Q107","low",6,19,19
+"NLD","Netherlands",2022,"Q107","low",6,80,80
+"NIR","Northern Ireland",2022,"Q107","low",6,9,8.14785178
+"SVK","Slovakia",2022,"Q107","low",6,43,43.842322937
+"URY","Uruguay",2022,"Q107","low",6,20,15.968045192
+"UZB","Uzbekistan",2022,"Q107","low",6,31,31
+"IND","India",2023,"Q107","low",6,49,45.249148838
+"ARG","Argentina",2017,"Q107","low",7,39,36.944838592
+"BOL","Bolivia",2017,"Q107","low",7,47,47
+"GRC","Greece",2017,"Q107","low",7,51,51.542123698
+"RUS","Russia",2017,"Q107","low",7,70,70.931318342
+"SRB","Serbia",2017,"Q107","low",7,30,30
+"USA","United States",2017,"Q107","low",7,34,34.840101324
+"AND","Andorra",2018,"Q107","low",7,18,18
+"AUS","Australia",2018,"Q107","low",7,48,54.078437895
+"BGD","Bangladesh",2018,"Q107","low",7,27,27
+"BRA","Brazil",2018,"Q107","low",7,38,37.737343687
+"CHL","Chile",2018,"Q107","low",7,37,37.219680396
+"CHN","China",2018,"Q107","low",7,134,127.056693805
+"COL","Colombia",2018,"Q107","low",7,48,48
+"ECU","Ecuador",2018,"Q107","low",7,28,28
+"EGY","Egypt",2018,"Q107","low",7,30,30
+"DEU","Germany",2018,"Q107","low",7,45,45
+"HKG","Hong Kong",2018,"Q107","low",7,124,132.123732416
+"IDN","Indonesia",2018,"Q107","low",7,102,113.761417273
+"IRQ","Iraq",2018,"Q107","low",7,44,44
+"JOR","Jordan",2018,"Q107","low",7,45,45
+"KAZ","Kazakhstan",2018,"Q107","low",7,25,25
+"LBN","Lebanon",2018,"Q107","low",7,26,26
+"MYS","Malaysia",2018,"Q107","low",7,82,82
+"MEX","Mexico",2018,"Q107","low",7,74,74.963252162
+"NGA","Nigeria",2018,"Q107","low",7,43,43.2584467
+"PAK","Pakistan",2018,"Q107","low",7,39,39
+"PER","Peru",2018,"Q107","low",7,72,70.662316584
+"PRI","Puerto Rico",2018,"Q107","low",7,14,14
+"ROU","Romania",2018,"Q107","low",7,15,12.017641246
+"KOR","South Korea",2018,"Q107","low",7,96,96
+"THA","Thailand",2018,"Q107","low",7,83,79.439771978
+"TUR","Turkey",2018,"Q107","low",7,78,78
+"CYP","Cyprus",2019,"Q107","low",7,15,18.358552589
+"JPN","Japan",2019,"Q107","low",7,12,12
+"MAC","Macau",2019,"Q107","low",7,39,39
+"PHL","Philippines",2019,"Q107","low",7,50,48.03933431
+"TWN","Taiwan",2019,"Q107","low",7,39,37.318304388
+"TUN","Tunisia",2019,"Q107","low",7,54,54
+"CAN","Canada",2020,"Q107","low",7,71,86.6578140049999
+"ETH","Ethiopia",2020,"Q107","low",7,14,14
+"GTM","Guatemala",2020,"Q107","low",7,20,20
+"IRN","Iran",2020,"Q107","low",7,58,58
+"KGZ","Kyrgyzstan",2020,"Q107","low",7,14,11.04872107
+"MNG","Mongolia",2020,"Q107","low",7,48,40.885384546
+"MMR","Myanmar",2020,"Q107","low",7,34,34
+"NZL","New Zealand",2020,"Q107","low",7,22,22
+"NIC","Nicaragua",2020,"Q107","low",7,41,41
+"SGP","Singapore",2020,"Q107","low",7,41,41.67613724
+"TJK","Tajikistan",2020,"Q107","low",7,31,31
+"UKR","Ukraine",2020,"Q107","low",7,56,55.8371648
+"VNM","Vietnam",2020,"Q107","low",7,20,20
+"ZWE","Zimbabwe",2020,"Q107","low",7,15,15
+"ARM","Armenia",2021,"Q107","low",7,13,10.59826218
+"KEN","Kenya",2021,"Q107","low",7,42,42
+"MDV","Maldives",2021,"Q107","low",7,13,13
+"MAR","Morocco",2021,"Q107","low",7,15,15
+"VEN","Venezuela",2021,"Q107","low",7,44,44
+"CZE","Czechia",2022,"Q107","low",7,59,63.943959097
+"GBR","Great Britain",2022,"Q107","low",7,88,92.609607232
+"LBY","Libya",2022,"Q107","low",7,13,13
+"NLD","Netherlands",2022,"Q107","low",7,59,59
+"NIR","Northern Ireland",2022,"Q107","low",7,7,5.937003664
+"SVK","Slovakia",2022,"Q107","low",7,48,46.094366628
+"URY","Uruguay",2022,"Q107","low",7,17,11.532102384
+"UZB","Uzbekistan",2022,"Q107","low",7,16,16
+"IND","India",2023,"Q107","low",7,50,37.035419319
+"ARG","Argentina",2017,"Q107","low",8,46,46.555461357
+"BOL","Bolivia",2017,"Q107","low",8,112,112
+"GRC","Greece",2017,"Q107","low",8,26,26.859217138
+"RUS","Russia",2017,"Q107","low",8,89,87.42211253
+"SRB","Serbia",2017,"Q107","low",8,42,42
+"USA","United States",2017,"Q107","low",8,22,25.829383537
+"AND","Andorra",2018,"Q107","low",8,23,23
+"AUS","Australia",2018,"Q107","low",8,49,47.945638699
+"BGD","Bangladesh",2018,"Q107","low",8,25,25
+"BRA","Brazil",2018,"Q107","low",8,33,32.554142196
+"CHL","Chile",2018,"Q107","low",8,24,21.099800294
+"CHN","China",2018,"Q107","low",8,217,208.509809969
+"COL","Colombia",2018,"Q107","low",8,72,72
+"ECU","Ecuador",2018,"Q107","low",8,34,34
+"EGY","Egypt",2018,"Q107","low",8,32,32
+"DEU","Germany",2018,"Q107","low",8,44,44
+"HKG","Hong Kong",2018,"Q107","low",8,92,114.522186293
+"IDN","Indonesia",2018,"Q107","low",8,218,233.345628674
+"IRQ","Iraq",2018,"Q107","low",8,55,55
+"JOR","Jordan",2018,"Q107","low",8,39,39
+"KAZ","Kazakhstan",2018,"Q107","low",8,15,15
+"LBN","Lebanon",2018,"Q107","low",8,29,29
+"MYS","Malaysia",2018,"Q107","low",8,89,89
+"MEX","Mexico",2018,"Q107","low",8,86,84.367418868
+"NGA","Nigeria",2018,"Q107","low",8,60,59.6347346999999
+"PAK","Pakistan",2018,"Q107","low",8,39,39
+"PER","Peru",2018,"Q107","low",8,70,73.320311002
+"PRI","Puerto Rico",2018,"Q107","low",8,30,30
+"ROU","Romania",2018,"Q107","low",8,28,29.423553457
+"KOR","South Korea",2018,"Q107","low",8,49,49
+"THA","Thailand",2018,"Q107","low",8,98,102.998041985
+"TUR","Turkey",2018,"Q107","low",8,102,102
+"CYP","Cyprus",2019,"Q107","low",8,15,18.358552589
+"JPN","Japan",2019,"Q107","low",8,9,9
+"MAC","Macau",2019,"Q107","low",8,34,34
+"PHL","Philippines",2019,"Q107","low",8,66,64.015573191
+"TWN","Taiwan",2019,"Q107","low",8,57,49.852976228
+"TUN","Tunisia",2019,"Q107","low",8,50,50
+"CAN","Canada",2020,"Q107","low",8,47,48.949678971
+"ETH","Ethiopia",2020,"Q107","low",8,28,28
+"GTM","Guatemala",2020,"Q107","low",8,20,20
+"IRN","Iran",2020,"Q107","low",8,68,68
+"KGZ","Kyrgyzstan",2020,"Q107","low",8,11,9.92783815
+"MNG","Mongolia",2020,"Q107","low",8,37,36.139640587
+"MMR","Myanmar",2020,"Q107","low",8,54,54
+"NZL","New Zealand",2020,"Q107","low",8,15,15
+"NIC","Nicaragua",2020,"Q107","low",8,30,30
+"SGP","Singapore",2020,"Q107","low",8,63,60.2598804800001
+"TJK","Tajikistan",2020,"Q107","low",8,34,34
+"UKR","Ukraine",2020,"Q107","low",8,51,48.977735575
+"VNM","Vietnam",2020,"Q107","low",8,19,19
+"ZWE","Zimbabwe",2020,"Q107","low",8,27,27
+"ARM","Armenia",2021,"Q107","low",8,27,25.45930263
+"KEN","Kenya",2021,"Q107","low",8,26,26
+"MDV","Maldives",2021,"Q107","low",8,14,14
+"MAR","Morocco",2021,"Q107","low",8,28,28
+"VEN","Venezuela",2021,"Q107","low",8,55,55
+"CZE","Czechia",2022,"Q107","low",8,54,56.236963129
+"GBR","Great Britain",2022,"Q107","low",8,63,58.596096592
+"LBY","Libya",2022,"Q107","low",8,12,12
+"NLD","Netherlands",2022,"Q107","low",8,33,33
+"NIR","Northern Ireland",2022,"Q107","low",8,10,8.428049865
+"SVK","Slovakia",2022,"Q107","low",8,56,50.499561216
+"URY","Uruguay",2022,"Q107","low",8,21,24.273955825
+"UZB","Uzbekistan",2022,"Q107","low",8,10,10
+"IND","India",2023,"Q107","low",8,56,58.019080529
+"ARG","Argentina",2017,"Q107","low",9,18,22.206429885
+"BOL","Bolivia",2017,"Q107","low",9,72,72
+"GRC","Greece",2017,"Q107","low",9,9,8.910842876
+"RUS","Russia",2017,"Q107","low",9,62,61.786605454
+"SRB","Serbia",2017,"Q107","low",9,33,33
+"USA","United States",2017,"Q107","low",9,8,15.352848691
+"AND","Andorra",2018,"Q107","low",9,23,23
+"AUS","Australia",2018,"Q107","low",9,22,21.265024584
+"BGD","Bangladesh",2018,"Q107","low",9,30,30
+"BRA","Brazil",2018,"Q107","low",9,24,23.947915231
+"CHL","Chile",2018,"Q107","low",9,17,15.324375609
+"CHN","China",2018,"Q107","low",9,114,115.760864695
+"COL","Colombia",2018,"Q107","low",9,55,55
+"ECU","Ecuador",2018,"Q107","low",9,17,17
+"EGY","Egypt",2018,"Q107","low",9,27,27
+"DEU","Germany",2018,"Q107","low",9,17,17
+"HKG","Hong Kong",2018,"Q107","low",9,21,25.373311357
+"IDN","Indonesia",2018,"Q107","low",9,152,155.842211428
+"IRQ","Iraq",2018,"Q107","low",9,48,48
+"JOR","Jordan",2018,"Q107","low",9,30,30
+"KAZ","Kazakhstan",2018,"Q107","low",9,18,18
+"LBN","Lebanon",2018,"Q107","low",9,22,22
+"MYS","Malaysia",2018,"Q107","low",9,31,31
+"MEX","Mexico",2018,"Q107","low",9,62,61.2825847
+"NGA","Nigeria",2018,"Q107","low",9,50,48.7860628
+"PAK","Pakistan",2018,"Q107","low",9,32,32
+"PER","Peru",2018,"Q107","low",9,41,36.807815025
+"PRI","Puerto Rico",2018,"Q107","low",9,11,11
+"ROU","Romania",2018,"Q107","low",9,9,12.759049206
+"KOR","South Korea",2018,"Q107","low",9,9,9
+"THA","Thailand",2018,"Q107","low",9,52,49.007217297
+"TUR","Turkey",2018,"Q107","low",9,42,42
+"CYP","Cyprus",2019,"Q107","low",9,4,3.040413546
+"JPN","Japan",2019,"Q107","low",9,3,3
+"MAC","Macau",2019,"Q107","low",9,9,9
+"PHL","Philippines",2019,"Q107","low",9,55,61.557055106
+"TWN","Taiwan",2019,"Q107","low",9,12,16.393402722
+"TUN","Tunisia",2019,"Q107","low",9,53,53
+"CAN","Canada",2020,"Q107","low",9,22,22.349420755
+"ETH","Ethiopia",2020,"Q107","low",9,33,33
+"GTM","Guatemala",2020,"Q107","low",9,11,11
+"IRN","Iran",2020,"Q107","low",9,42,42
+"KGZ","Kyrgyzstan",2020,"Q107","low",9,10,9.40711274
+"MNG","Mongolia",2020,"Q107","low",9,24,22.596125657
+"MMR","Myanmar",2020,"Q107","low",9,31,31
+"NZL","New Zealand",2020,"Q107","low",9,5,5
+"NIC","Nicaragua",2020,"Q107","low",9,28,28
+"SGP","Singapore",2020,"Q107","low",9,13,12.35049588
+"TJK","Tajikistan",2020,"Q107","low",9,28,28
+"UKR","Ukraine",2020,"Q107","low",9,12,11.835118163
+"VNM","Vietnam",2020,"Q107","low",9,9,9
+"ZWE","Zimbabwe",2020,"Q107","low",9,26,26
+"ARM","Armenia",2021,"Q107","low",9,14,13.88933105
+"KEN","Kenya",2021,"Q107","low",9,19,19
+"MDV","Maldives",2021,"Q107","low",9,10,10
+"MAR","Morocco",2021,"Q107","low",9,20,20
+"VEN","Venezuela",2021,"Q107","low",9,38,38
+"CZE","Czechia",2022,"Q107","low",9,19,22.103519178
+"GBR","Great Britain",2022,"Q107","low",9,19,15.598130342
+"LBY","Libya",2022,"Q107","low",9,20,20
+"NLD","Netherlands",2022,"Q107","low",9,9,9
+"NIR","Northern Ireland",2022,"Q107","low",9,6,3.974649117
+"SVK","Slovakia",2022,"Q107","low",9,22,22.790512389
+"URY","Uruguay",2022,"Q107","low",9,9,5.926222773
+"UZB","Uzbekistan",2022,"Q107","low",9,7,7
+"IND","India",2023,"Q107","low",9,22,25.046347395
+"ARG","Argentina",2017,"Q107","low",10,34,34.66643298
+"BOL","Bolivia",2017,"Q107","low",10,121,121
+"GRC","Greece",2017,"Q107","low",10,15,18.262509507
+"RUS","Russia",2017,"Q107","low",10,159,160.423948686
+"SRB","Serbia",2017,"Q107","low",10,68,68
+"USA","United States",2017,"Q107","low",10,27,24.096761505
+"AND","Andorra",2018,"Q107","low",10,15,15
+"AUS","Australia",2018,"Q107","low",10,50,62.67870328
+"BGD","Bangladesh",2018,"Q107","low",10,31,31
+"BRA","Brazil",2018,"Q107","low",10,174,172.255164025
+"CHL","Chile",2018,"Q107","low",10,28,31.709090697
+"CHN","China",2018,"Q107","low",10,147,137.898094154
+"COL","Colombia",2018,"Q107","low",10,144,144
+"ECU","Ecuador",2018,"Q107","low",10,88,88
+"EGY","Egypt",2018,"Q107","low",10,90,90
+"DEU","Germany",2018,"Q107","low",10,19,19
+"HKG","Hong Kong",2018,"Q107","low",10,45,63.710266782
+"IDN","Indonesia",2018,"Q107","low",10,444,408.510052443001
+"IRQ","Iraq",2018,"Q107","low",10,45,45
+"JOR","Jordan",2018,"Q107","low",10,132,132
+"KAZ","Kazakhstan",2018,"Q107","low",10,19,19
+"LBN","Lebanon",2018,"Q107","low",10,30,30
+"MYS","Malaysia",2018,"Q107","low",10,50,50
+"MEX","Mexico",2018,"Q107","low",10,139,141.260199354
+"NGA","Nigeria",2018,"Q107","low",10,212,212.0061213
+"PAK","Pakistan",2018,"Q107","low",10,285,285
+"PER","Peru",2018,"Q107","low",10,53,43.915136384
+"PRI","Puerto Rico",2018,"Q107","low",10,93,93
+"ROU","Romania",2018,"Q107","low",10,87,98.442899033
+"KOR","South Korea",2018,"Q107","low",10,8,8
+"THA","Thailand",2018,"Q107","low",10,57,58.346159185
+"TUR","Turkey",2018,"Q107","low",10,94,94
+"CYP","Cyprus",2019,"Q107","low",10,19,21.398966135
+"JPN","Japan",2019,"Q107","low",10,8,8
+"MAC","Macau",2019,"Q107","low",10,26,26
+"PHL","Philippines",2019,"Q107","low",10,105,116.1807899
+"TWN","Taiwan",2019,"Q107","low",10,36,39.768623119
+"TUN","Tunisia",2019,"Q107","low",10,146,146
+"CAN","Canada",2020,"Q107","low",10,36,43.893771157
+"ETH","Ethiopia",2020,"Q107","low",10,213,213
+"GTM","Guatemala",2020,"Q107","low",10,33,33
+"IRN","Iran",2020,"Q107","low",10,258,258
+"KGZ","Kyrgyzstan",2020,"Q107","low",10,147,139.14561939
+"MNG","Mongolia",2020,"Q107","low",10,48,60.40294611
+"MMR","Myanmar",2020,"Q107","low",10,110,110
+"NZL","New Zealand",2020,"Q107","low",10,14,14
+"NIC","Nicaragua",2020,"Q107","low",10,119,119
+"SGP","Singapore",2020,"Q107","low",10,30,29.95866302
+"TJK","Tajikistan",2020,"Q107","low",10,55,55
+"UKR","Ukraine",2020,"Q107","low",10,120,122.648005808
+"VNM","Vietnam",2020,"Q107","low",10,37,37
+"ZWE","Zimbabwe",2020,"Q107","low",10,256,256
+"ARM","Armenia",2021,"Q107","low",10,171,166.23647398
+"KEN","Kenya",2021,"Q107","low",10,77,77
+"MDV","Maldives",2021,"Q107","low",10,16,16
+"MAR","Morocco",2021,"Q107","low",10,59,59
+"VEN","Venezuela",2021,"Q107","low",10,40,40
+"CZE","Czechia",2022,"Q107","low",10,33,34.833749479
+"GBR","Great Britain",2022,"Q107","low",10,72,58.695990209
+"LBY","Libya",2022,"Q107","low",10,85,85
+"NLD","Netherlands",2022,"Q107","low",10,23,23
+"NIR","Northern Ireland",2022,"Q107","low",10,13,8.950665857
+"SVK","Slovakia",2022,"Q107","low",10,58,59.16741797
+"URY","Uruguay",2022,"Q107","low",10,51,46.014651932
+"UZB","Uzbekistan",2022,"Q107","low",10,54,54
+"IND","India",2023,"Q107","low",10,144,143.901926542
+"ARG","Argentina",2017,"Q107","high",1,10,10.278192962
+"BOL","Bolivia",2017,"Q107","high",1,30,30
+"GRC","Greece",2017,"Q107","high",1,5,5.381265304
+"RUS","Russia",2017,"Q107","high",1,22,21.105319277
+"SRB","Serbia",2017,"Q107","high",1,26,26
+"USA","United States",2017,"Q107","high",1,150,141.178336573
+"AND","Andorra",2018,"Q107","high",1,14,14
+"AUS","Australia",2018,"Q107","high",1,46,44.237544404
+"BGD","Bangladesh",2018,"Q107","high",1,55,55
+"BRA","Brazil",2018,"Q107","high",1,66,67.17722172
+"CHL","Chile",2018,"Q107","high",1,3,2.35804192
+"CHN","China",2018,"Q107","high",1,15,13.976713551
+"COL","Colombia",2018,"Q107","high",1,43,43
+"ECU","Ecuador",2018,"Q107","high",1,34,34
+"EGY","Egypt",2018,"Q107","high",1,5,5
+"DEU","Germany",2018,"Q107","high",1,15,15
+"HKG","Hong Kong",2018,"Q107","high",1,9,5.55451963
+"IDN","Indonesia",2018,"Q107","high",1,60,58.433167445
+"IRQ","Iraq",2018,"Q107","high",1,42,42
+"JOR","Jordan",2018,"Q107","high",1,20,20
+"KAZ","Kazakhstan",2018,"Q107","high",1,32,32
+"LBN","Lebanon",2018,"Q107","high",1,4,4
+"MYS","Malaysia",2018,"Q107","high",1,30,30
+"MEX","Mexico",2018,"Q107","high",1,42,43.678293384
+"NGA","Nigeria",2018,"Q107","high",1,25,25.4892289
+"PAK","Pakistan",2018,"Q107","high",1,46,46
+"PER","Peru",2018,"Q107","high",1,29,31.864490118
+"PRI","Puerto Rico",2018,"Q107","high",1,62,62
+"ROU","Romania",2018,"Q107","high",1,66,64.596726286
+"KOR","South Korea",2018,"Q107","high",1,1,1
+"THA","Thailand",2018,"Q107","high",1,16,15.321630831
+"TUR","Turkey",2018,"Q107","high",1,47,47
+"CYP","Cyprus",2019,"Q107","high",1,37,31.722274503
+"JPN","Japan",2019,"Q107","high",1,24,24
+"MAC","Macau",2019,"Q107","high",1,10,10
+"PHL","Philippines",2019,"Q107","high",1,10,10.549918953
+"TWN","Taiwan",2019,"Q107","high",1,13,11.639883052
+"TUN","Tunisia",2019,"Q107","high",1,21,21
+"CAN","Canada",2020,"Q107","high",1,116,99.93212031
+"ETH","Ethiopia",2020,"Q107","high",1,68,68
+"GTM","Guatemala",2020,"Q107","high",1,67,67
+"IRN","Iran",2020,"Q107","high",1,39,39
+"KGZ","Kyrgyzstan",2020,"Q107","high",1,59,57.81024165
+"MNG","Mongolia",2020,"Q107","high",1,58,65.083355621
+"MMR","Myanmar",2020,"Q107","high",1,28,28
+"NZL","New Zealand",2020,"Q107","high",1,34,34
+"NIC","Nicaragua",2020,"Q107","high",1,28,28
+"SGP","Singapore",2020,"Q107","high",1,22,22.52162269
+"TJK","Tajikistan",2020,"Q107","high",1,2,2
+"UKR","Ukraine",2020,"Q107","high",1,8,7.358001442
+"VNM","Vietnam",2020,"Q107","high",1,43,43
+"ZWE","Zimbabwe",2020,"Q107","high",1,30,30
+"ARM","Armenia",2021,"Q107","high",1,44,48.89652297
+"KEN","Kenya",2021,"Q107","high",1,32,32
+"MDV","Maldives",2021,"Q107","high",1,52,52
+"MAR","Morocco",2021,"Q107","high",1,67,67
+"VEN","Venezuela",2021,"Q107","high",1,18,18
+"CZE","Czechia",2022,"Q107","high",1,19,16.778124697
+"GBR","Great Britain",2022,"Q107","high",1,44,52.210149548
+"LBY","Libya",2022,"Q107","high",1,4,4
+"NLD","Netherlands",2022,"Q107","high",1,18,18
+"NIR","Northern Ireland",2022,"Q107","high",1,14,15.255043742
+"SVK","Slovakia",2022,"Q107","high",1,20,21.707311573
+"URY","Uruguay",2022,"Q107","high",1,31,36.550203701
+"UZB","Uzbekistan",2022,"Q107","high",1,98,98
+"IND","India",2023,"Q107","high",1,47,46.111436799
+"ARG","Argentina",2017,"Q107","high",2,9,10.478264876
+"BOL","Bolivia",2017,"Q107","high",2,13,13
+"GRC","Greece",2017,"Q107","high",2,14,14.506729063
+"RUS","Russia",2017,"Q107","high",2,11,11.17845502
+"SRB","Serbia",2017,"Q107","high",2,9,9
+"USA","United States",2017,"Q107","high",2,60,62.553513443
+"AND","Andorra",2018,"Q107","high",2,31,31
+"AUS","Australia",2018,"Q107","high",2,43,35.173150321
+"BGD","Bangladesh",2018,"Q107","high",2,79,79
+"BRA","Brazil",2018,"Q107","high",2,6,6.060959366
+"CHL","Chile",2018,"Q107","high",2,4,4.606293691
+"CHN","China",2018,"Q107","high",2,18,18.133317779
+"COL","Colombia",2018,"Q107","high",2,12,12
+"ECU","Ecuador",2018,"Q107","high",2,6,6
+"EGY","Egypt",2018,"Q107","high",2,8,8
+"DEU","Germany",2018,"Q107","high",2,13,13
+"HKG","Hong Kong",2018,"Q107","high",2,18,13.770023154
+"IDN","Indonesia",2018,"Q107","high",2,15,23.221641801
+"IRQ","Iraq",2018,"Q107","high",2,18,18
+"JOR","Jordan",2018,"Q107","high",2,3,3
+"KAZ","Kazakhstan",2018,"Q107","high",2,4,4
+"LBN","Lebanon",2018,"Q107","high",2,22,22
+"MYS","Malaysia",2018,"Q107","high",2,25,25
+"MEX","Mexico",2018,"Q107","high",2,8,8.824887045
+"NGA","Nigeria",2018,"Q107","high",2,6,6.0117801
+"PAK","Pakistan",2018,"Q107","high",2,8,8
+"PER","Peru",2018,"Q107","high",2,22,29.178215243
+"PRI","Puerto Rico",2018,"Q107","high",2,9,9
+"ROU","Romania",2018,"Q107","high",2,7,9.093852671
+"KOR","South Korea",2018,"Q107","high",2,3,3
+"THA","Thailand",2018,"Q107","high",2,6,7.21653432
+"TUR","Turkey",2018,"Q107","high",2,18,18
+"CYP","Cyprus",2019,"Q107","high",2,11,11.479793227
+"JPN","Japan",2019,"Q107","high",2,22,22
+"MAC","Macau",2019,"Q107","high",2,3,3
+"PHL","Philippines",2019,"Q107","high",2,7,7.237104829
+"TWN","Taiwan",2019,"Q107","high",2,17,16.211955316
+"TUN","Tunisia",2019,"Q107","high",2,17,17
+"CAN","Canada",2020,"Q107","high",2,97,101.452520282
+"ETH","Ethiopia",2020,"Q107","high",2,16,16
+"GTM","Guatemala",2020,"Q107","high",2,13,13
+"IRN","Iran",2020,"Q107","high",2,3,3
+"KGZ","Kyrgyzstan",2020,"Q107","high",2,4,3.11260349
+"MNG","Mongolia",2020,"Q107","high",2,16,15.668953142
+"MMR","Myanmar",2020,"Q107","high",2,6,6
+"NZL","New Zealand",2020,"Q107","high",2,34,34
+"NIC","Nicaragua",2020,"Q107","high",2,7,7
+"SGP","Singapore",2020,"Q107","high",2,12,12.11688697
+"TJK","Tajikistan",2020,"Q107","high",2,5,5
+"UKR","Ukraine",2020,"Q107","high",2,6,6.288364005
+"VNM","Vietnam",2020,"Q107","high",2,16,16
+"ZWE","Zimbabwe",2020,"Q107","high",2,7,7
+"ARM","Armenia",2021,"Q107","high",2,3,4.32413235
+"KEN","Kenya",2021,"Q107","high",2,11,11
+"MDV","Maldives",2021,"Q107","high",2,33,33
+"MAR","Morocco",2021,"Q107","high",2,8,8
+"VEN","Venezuela",2021,"Q107","high",2,13,13
+"CZE","Czechia",2022,"Q107","high",2,17,14.830747578
+"GBR","Great Britain",2022,"Q107","high",2,33,43.140239696
+"LBY","Libya",2022,"Q107","high",2,16,16
+"NLD","Netherlands",2022,"Q107","high",2,14,14
+"NIR","Northern Ireland",2022,"Q107","high",2,6,9.296441005
+"SVK","Slovakia",2022,"Q107","high",2,17,17.395840039
+"URY","Uruguay",2022,"Q107","high",2,11,11.828009285
+"UZB","Uzbekistan",2022,"Q107","high",2,20,20
+"IND","India",2023,"Q107","high",2,24,22.366720914
+"ARG","Argentina",2017,"Q107","high",3,13,10.628861236
+"BOL","Bolivia",2017,"Q107","high",3,16,16
+"GRC","Greece",2017,"Q107","high",3,26,25.78377367
+"RUS","Russia",2017,"Q107","high",3,16,17.792194178
+"SRB","Serbia",2017,"Q107","high",3,14,14
+"USA","United States",2017,"Q107","high",3,89,90.082058459
+"AND","Andorra",2018,"Q107","high",3,28,28
+"AUS","Australia",2018,"Q107","high",3,65,57.371773307
+"BGD","Bangladesh",2018,"Q107","high",3,43,43
+"BRA","Brazil",2018,"Q107","high",3,2,1.926541295
+"CHL","Chile",2018,"Q107","high",3,7,7.390909144
+"CHN","China",2018,"Q107","high",3,29,28.093584441
+"COL","Colombia",2018,"Q107","high",3,21,21
+"ECU","Ecuador",2018,"Q107","high",3,4,4
+"EGY","Egypt",2018,"Q107","high",3,12,12
+"DEU","Germany",2018,"Q107","high",3,31,31
+"HKG","Hong Kong",2018,"Q107","high",3,35,24.088095509
+"IDN","Indonesia",2018,"Q107","high",3,25,29.652101363
+"IRQ","Iraq",2018,"Q107","high",3,15,15
+"JOR","Jordan",2018,"Q107","high",3,11,11
+"KAZ","Kazakhstan",2018,"Q107","high",3,20,20
+"LBN","Lebanon",2018,"Q107","high",3,45,45
+"MYS","Malaysia",2018,"Q107","high",3,28,28
+"MEX","Mexico",2018,"Q107","high",3,16,16.64089737
+"NGA","Nigeria",2018,"Q107","high",3,12,12.0745989
+"PAK","Pakistan",2018,"Q107","high",3,10,10
+"PER","Peru",2018,"Q107","high",3,25,24.384239424
+"PRI","Puerto Rico",2018,"Q107","high",3,16,16
+"ROU","Romania",2018,"Q107","high",3,26,21.863542783
+"KOR","South Korea",2018,"Q107","high",3,13,13
+"THA","Thailand",2018,"Q107","high",3,8,8.686415736
+"TUR","Turkey",2018,"Q107","high",3,48,48
+"CYP","Cyprus",2019,"Q107","high",3,15,15.479793227
+"JPN","Japan",2019,"Q107","high",3,56,56
+"MAC","Macau",2019,"Q107","high",3,13,13
+"PHL","Philippines",2019,"Q107","high",3,7,5.188848339
+"TWN","Taiwan",2019,"Q107","high",3,28,25.30260773
+"TUN","Tunisia",2019,"Q107","high",3,18,18
+"CAN","Canada",2020,"Q107","high",3,155,142.312046789
+"ETH","Ethiopia",2020,"Q107","high",3,5,5
+"GTM","Guatemala",2020,"Q107","high",3,15,15
+"IRN","Iran",2020,"Q107","high",3,5,5
+"KGZ","Kyrgyzstan",2020,"Q107","high",3,4,2.80195689
+"MNG","Mongolia",2020,"Q107","high",3,20,19.577296671
+"MMR","Myanmar",2020,"Q107","high",3,14,14
+"NZL","New Zealand",2020,"Q107","high",3,75,75
+"NIC","Nicaragua",2020,"Q107","high",3,11,11
+"SGP","Singapore",2020,"Q107","high",3,51,52.93625796
+"TJK","Tajikistan",2020,"Q107","high",3,7,7
+"UKR","Ukraine",2020,"Q107","high",3,14,14.076057373
+"VNM","Vietnam",2020,"Q107","high",3,24,24
+"ZWE","Zimbabwe",2020,"Q107","high",3,7,7
+"ARM","Armenia",2021,"Q107","high",3,3,4.32135053
+"KEN","Kenya",2021,"Q107","high",3,13,13
+"MDV","Maldives",2021,"Q107","high",3,49,49
+"MAR","Morocco",2021,"Q107","high",3,22,22
+"VEN","Venezuela",2021,"Q107","high",3,7,7
+"CZE","Czechia",2022,"Q107","high",3,37,37.431779789
+"GBR","Great Britain",2022,"Q107","high",3,87,103.439157961
+"LBY","Libya",2022,"Q107","high",3,10,10
+"NLD","Netherlands",2022,"Q107","high",3,49,49
+"NIR","Northern Ireland",2022,"Q107","high",3,14,17.371675363
+"SVK","Slovakia",2022,"Q107","high",3,20,22.313931872
+"URY","Uruguay",2022,"Q107","high",3,10,12.04518882
+"UZB","Uzbekistan",2022,"Q107","high",3,28,28
+"IND","India",2023,"Q107","high",3,23,23.147647832
+"ARG","Argentina",2017,"Q107","high",4,17,14.263826592
+"BOL","Bolivia",2017,"Q107","high",4,31,31
+"GRC","Greece",2017,"Q107","high",4,33,30.882721614
+"RUS","Russia",2017,"Q107","high",4,22,21.017197339
+"SRB","Serbia",2017,"Q107","high",4,10,10
+"USA","United States",2017,"Q107","high",4,57,51.361770064
+"AND","Andorra",2018,"Q107","high",4,18,18
+"AUS","Australia",2018,"Q107","high",4,45,42.292109056
+"BGD","Bangladesh",2018,"Q107","high",4,22,22
+"BRA","Brazil",2018,"Q107","high",4,8,8.118712349
+"CHL","Chile",2018,"Q107","high",4,13,8.453746062
+"CHN","China",2018,"Q107","high",4,25,27.150551555
+"COL","Colombia",2018,"Q107","high",4,17,17
+"ECU","Ecuador",2018,"Q107","high",4,14,14
+"EGY","Egypt",2018,"Q107","high",4,7,7
+"DEU","Germany",2018,"Q107","high",4,34,34
+"HKG","Hong Kong",2018,"Q107","high",4,44,31.096447147
+"IDN","Indonesia",2018,"Q107","high",4,15,10.299218919
+"IRQ","Iraq",2018,"Q107","high",4,11,11
+"JOR","Jordan",2018,"Q107","high",4,10,10
+"KAZ","Kazakhstan",2018,"Q107","high",4,24,24
+"LBN","Lebanon",2018,"Q107","high",4,47,47
+"MYS","Malaysia",2018,"Q107","high",4,16,16
+"MEX","Mexico",2018,"Q107","high",4,16,16.593295237
+"NGA","Nigeria",2018,"Q107","high",4,3,2.6846826
+"PAK","Pakistan",2018,"Q107","high",4,9,9
+"PER","Peru",2018,"Q107","high",4,29,28.995233435
+"PRI","Puerto Rico",2018,"Q107","high",4,9,9
+"ROU","Romania",2018,"Q107","high",4,11,9.427558788
+"KOR","South Korea",2018,"Q107","high",4,18,18
+"THA","Thailand",2018,"Q107","high",4,18,19.126419303
+"TUR","Turkey",2018,"Q107","high",4,46,46
+"CYP","Cyprus",2019,"Q107","high",4,16,14.080827092
+"JPN","Japan",2019,"Q107","high",4,32,32
+"MAC","Macau",2019,"Q107","high",4,8,8
+"PHL","Philippines",2019,"Q107","high",4,13,16.047783157
+"TWN","Taiwan",2019,"Q107","high",4,13,8.759333217
+"TUN","Tunisia",2019,"Q107","high",4,19,19
+"CAN","Canada",2020,"Q107","high",4,141,128.063825833
+"ETH","Ethiopia",2020,"Q107","high",4,1,1
+"GTM","Guatemala",2020,"Q107","high",4,25,25
+"IRN","Iran",2020,"Q107","high",4,11,11
+"KGZ","Kyrgyzstan",2020,"Q107","high",4,5,4.74602783
+"MNG","Mongolia",2020,"Q107","high",4,19,15.266553672
+"MMR","Myanmar",2020,"Q107","high",4,8,8
+"NZL","New Zealand",2020,"Q107","high",4,50,50
+"NIC","Nicaragua",2020,"Q107","high",4,10,10
+"SGP","Singapore",2020,"Q107","high",4,44,47.11225034
+"TJK","Tajikistan",2020,"Q107","high",4,14,14
+"UKR","Ukraine",2020,"Q107","high",4,13,13.429908751
+"VNM","Vietnam",2020,"Q107","high",4,14,14
+"ZWE","Zimbabwe",2020,"Q107","high",4,2,2
+"ARM","Armenia",2021,"Q107","high",4,4,4.10102118
+"KEN","Kenya",2021,"Q107","high",4,16,16
+"MDV","Maldives",2021,"Q107","high",4,46,46
+"MAR","Morocco",2021,"Q107","high",4,5,5
+"VEN","Venezuela",2021,"Q107","high",4,16,16
+"CZE","Czechia",2022,"Q107","high",4,35,30.336731904
+"GBR","Great Britain",2022,"Q107","high",4,73,86.14051121
+"LBY","Libya",2022,"Q107","high",4,11,11
+"NLD","Netherlands",2022,"Q107","high",4,72,72
+"NIR","Northern Ireland",2022,"Q107","high",4,11,9.73991439
+"SVK","Slovakia",2022,"Q107","high",4,34,38.412756685
+"URY","Uruguay",2022,"Q107","high",4,9,8.465554442
+"UZB","Uzbekistan",2022,"Q107","high",4,14,14
+"IND","India",2023,"Q107","high",4,37,35.587243028
+"ARG","Argentina",2017,"Q107","high",5,31,25.805149898
+"BOL","Bolivia",2017,"Q107","high",5,54,54
+"GRC","Greece",2017,"Q107","high",5,37,33.39746413
+"RUS","Russia",2017,"Q107","high",5,78,79.386435961
+"SRB","Serbia",2017,"Q107","high",5,46,46
+"USA","United States",2017,"Q107","high",5,108,98.318963894
+"AND","Andorra",2018,"Q107","high",5,52,52
+"AUS","Australia",2018,"Q107","high",5,130,107.915907849
+"BGD","Bangladesh",2018,"Q107","high",5,55,55
+"BRA","Brazil",2018,"Q107","high",5,30,31.483742369
+"CHL","Chile",2018,"Q107","high",5,28,25.750948893
+"CHN","China",2018,"Q107","high",5,41,38.309337771
+"COL","Colombia",2018,"Q107","high",5,49,49
+"ECU","Ecuador",2018,"Q107","high",5,42,42
+"EGY","Egypt",2018,"Q107","high",5,12,12
+"DEU","Germany",2018,"Q107","high",5,128,128
+"HKG","Hong Kong",2018,"Q107","high",5,57,46.436542006
+"IDN","Indonesia",2018,"Q107","high",5,68,75.99000322
+"IRQ","Iraq",2018,"Q107","high",5,8,8
+"JOR","Jordan",2018,"Q107","high",5,31,31
+"KAZ","Kazakhstan",2018,"Q107","high",5,72,72
+"LBN","Lebanon",2018,"Q107","high",5,76,76
+"MYS","Malaysia",2018,"Q107","high",5,57,57
+"MEX","Mexico",2018,"Q107","high",5,57,59.468424188
+"NGA","Nigeria",2018,"Q107","high",5,15,15.8080357
+"PAK","Pakistan",2018,"Q107","high",5,24,24
+"PER","Peru",2018,"Q107","high",5,37,40.364336834
+"PRI","Puerto Rico",2018,"Q107","high",5,51,51
+"ROU","Romania",2018,"Q107","high",5,44,40.062795248
+"KOR","South Korea",2018,"Q107","high",5,18,18
+"THA","Thailand",2018,"Q107","high",5,70,70.613646703
+"TUR","Turkey",2018,"Q107","high",5,72,72
+"CYP","Cyprus",2019,"Q107","high",5,32,32
+"JPN","Japan",2019,"Q107","high",5,62,62
+"MAC","Macau",2019,"Q107","high",5,43,43
+"PHL","Philippines",2019,"Q107","high",5,24,24.113032593
+"TWN","Taiwan",2019,"Q107","high",5,26,21.771780724
+"TUN","Tunisia",2019,"Q107","high",5,14,14
+"CAN","Canada",2020,"Q107","high",5,371,316.439184519
+"ETH","Ethiopia",2020,"Q107","high",5,16,16
+"GTM","Guatemala",2020,"Q107","high",5,72,72
+"IRN","Iran",2020,"Q107","high",5,46,46
+"KGZ","Kyrgyzstan",2020,"Q107","high",5,27,21.68410775
+"MNG","Mongolia",2020,"Q107","high",5,71,69.185080689
+"MMR","Myanmar",2020,"Q107","high",5,25,25
+"NZL","New Zealand",2020,"Q107","high",5,94,94
+"NIC","Nicaragua",2020,"Q107","high",5,46,46
+"SGP","Singapore",2020,"Q107","high",5,93,97.26716467
+"TJK","Tajikistan",2020,"Q107","high",5,21,21
+"UKR","Ukraine",2020,"Q107","high",5,25,24.907719891
+"VNM","Vietnam",2020,"Q107","high",5,39,39
+"ZWE","Zimbabwe",2020,"Q107","high",5,15,15
+"ARM","Armenia",2021,"Q107","high",5,24,28.10046094
+"KEN","Kenya",2021,"Q107","high",5,36,36
+"MDV","Maldives",2021,"Q107","high",5,87,87
+"MAR","Morocco",2021,"Q107","high",5,29,29
+"VEN","Venezuela",2021,"Q107","high",5,22,22
+"CZE","Czechia",2022,"Q107","high",5,48,41.851034793
+"GBR","Great Britain",2022,"Q107","high",5,202,219.602657469
+"LBY","Libya",2022,"Q107","high",5,30,30
+"NLD","Netherlands",2022,"Q107","high",5,201,201
+"NIR","Northern Ireland",2022,"Q107","high",5,25,25.318004142
+"SVK","Slovakia",2022,"Q107","high",5,62,58.275087257
+"URY","Uruguay",2022,"Q107","high",5,54,48.701065101
+"UZB","Uzbekistan",2022,"Q107","high",5,54,54
+"IND","India",2023,"Q107","high",5,61,61.166281234
+"ARG","Argentina",2017,"Q107","high",6,24,20.11309361
+"BOL","Bolivia",2017,"Q107","high",6,33,33
+"GRC","Greece",2017,"Q107","high",6,13,12.975426086
+"RUS","Russia",2017,"Q107","high",6,32,32.16945305
+"SRB","Serbia",2017,"Q107","high",6,13,13
+"USA","United States",2017,"Q107","high",6,34,38.47733813
+"AND","Andorra",2018,"Q107","high",6,21,21
+"AUS","Australia",2018,"Q107","high",6,55,46.626783146
+"BGD","Bangladesh",2018,"Q107","high",6,29,29
+"BRA","Brazil",2018,"Q107","high",6,18,18.22638519
+"CHL","Chile",2018,"Q107","high",6,27,20.8217778
+"CHN","China",2018,"Q107","high",6,28,24.830560616
+"COL","Colombia",2018,"Q107","high",6,22,22
+"ECU","Ecuador",2018,"Q107","high",6,23,23
+"EGY","Egypt",2018,"Q107","high",6,9,9
+"DEU","Germany",2018,"Q107","high",6,30,30
+"HKG","Hong Kong",2018,"Q107","high",6,65,50.182788605
+"IDN","Indonesia",2018,"Q107","high",6,32,28.779120769
+"IRQ","Iraq",2018,"Q107","high",6,10,10
+"JOR","Jordan",2018,"Q107","high",6,9,9
+"KAZ","Kazakhstan",2018,"Q107","high",6,43,43
+"LBN","Lebanon",2018,"Q107","high",6,33,33
+"MYS","Malaysia",2018,"Q107","high",6,34,34
+"MEX","Mexico",2018,"Q107","high",6,36,38.750012075
+"NGA","Nigeria",2018,"Q107","high",6,8,7.2963613
+"PAK","Pakistan",2018,"Q107","high",6,33,33
+"PER","Peru",2018,"Q107","high",6,31,33.855040159
+"PRI","Puerto Rico",2018,"Q107","high",6,27,27
+"ROU","Romania",2018,"Q107","high",6,18,15.587614405
+"KOR","South Korea",2018,"Q107","high",6,29,29
+"THA","Thailand",2018,"Q107","high",6,31,29.689630919
+"TUR","Turkey",2018,"Q107","high",6,98,98
+"CYP","Cyprus",2019,"Q107","high",6,29,22.762688049
+"JPN","Japan",2019,"Q107","high",6,13,13
+"MAC","Macau",2019,"Q107","high",6,29,29
+"PHL","Philippines",2019,"Q107","high",6,20,16.715112624
+"TWN","Taiwan",2019,"Q107","high",6,16,14.038906188
+"TUN","Tunisia",2019,"Q107","high",6,15,15
+"CAN","Canada",2020,"Q107","high",6,156,139.45787364
+"ETH","Ethiopia",2020,"Q107","high",6,4,4
+"GTM","Guatemala",2020,"Q107","high",6,70,70
+"IRN","Iran",2020,"Q107","high",6,5,5
+"KGZ","Kyrgyzstan",2020,"Q107","high",6,12,11.23670031
+"MNG","Mongolia",2020,"Q107","high",6,72,59.667919328
+"MMR","Myanmar",2020,"Q107","high",6,20,20
+"NZL","New Zealand",2020,"Q107","high",6,24,24
+"NIC","Nicaragua",2020,"Q107","high",6,19,19
+"SGP","Singapore",2020,"Q107","high",6,59,61.43943585
+"TJK","Tajikistan",2020,"Q107","high",6,26,26
+"UKR","Ukraine",2020,"Q107","high",6,34,32.504523488
+"VNM","Vietnam",2020,"Q107","high",6,16,16
+"ZWE","Zimbabwe",2020,"Q107","high",6,1,1
+"ARM","Armenia",2021,"Q107","high",6,12,13.63301144
+"KEN","Kenya",2021,"Q107","high",6,30,30
+"MDV","Maldives",2021,"Q107","high",6,41,41
+"MAR","Morocco",2021,"Q107","high",6,29,29
+"VEN","Venezuela",2021,"Q107","high",6,11,11
+"CZE","Czechia",2022,"Q107","high",6,37,36.06425153
+"GBR","Great Britain",2022,"Q107","high",6,80,86.936281521
+"LBY","Libya",2022,"Q107","high",6,17,17
+"NLD","Netherlands",2022,"Q107","high",6,104,104
+"NIR","Northern Ireland",2022,"Q107","high",6,8,8.414868498
+"SVK","Slovakia",2022,"Q107","high",6,43,43.256027826
+"URY","Uruguay",2022,"Q107","high",6,19,18.484779943
+"UZB","Uzbekistan",2022,"Q107","high",6,23,23
+"IND","India",2023,"Q107","high",6,51,50.293796092
+"ARG","Argentina",2017,"Q107","high",7,34,33.667218297
+"BOL","Bolivia",2017,"Q107","high",7,54,54
+"GRC","Greece",2017,"Q107","high",7,23,21.198223313
+"RUS","Russia",2017,"Q107","high",7,35,37.851844363
+"SRB","Serbia",2017,"Q107","high",7,12,12
+"USA","United States",2017,"Q107","high",7,34,31.001018535
+"AND","Andorra",2018,"Q107","high",7,21,21
+"AUS","Australia",2018,"Q107","high",7,40,28.563189325
+"BGD","Bangladesh",2018,"Q107","high",7,31,31
+"BRA","Brazil",2018,"Q107","high",7,13,12.744338331
+"CHL","Chile",2018,"Q107","high",7,15,11.728371537
+"CHN","China",2018,"Q107","high",7,34,33.033010054
+"COL","Colombia",2018,"Q107","high",7,24,24
+"ECU","Ecuador",2018,"Q107","high",7,41,41
+"EGY","Egypt",2018,"Q107","high",7,12,12
+"DEU","Germany",2018,"Q107","high",7,35,35
+"HKG","Hong Kong",2018,"Q107","high",7,73,60.43826086
+"IDN","Indonesia",2018,"Q107","high",7,45,38.42144554
+"IRQ","Iraq",2018,"Q107","high",7,5,5
+"JOR","Jordan",2018,"Q107","high",7,8,8
+"KAZ","Kazakhstan",2018,"Q107","high",7,38,38
+"LBN","Lebanon",2018,"Q107","high",7,52,52
+"MYS","Malaysia",2018,"Q107","high",7,20,20
+"MEX","Mexico",2018,"Q107","high",7,40,43.113753826
+"NGA","Nigeria",2018,"Q107","high",7,15,14.5456277
+"PAK","Pakistan",2018,"Q107","high",7,25,25
+"PER","Peru",2018,"Q107","high",7,36,39.018570726
+"PRI","Puerto Rico",2018,"Q107","high",7,23,23
+"ROU","Romania",2018,"Q107","high",7,27,23.949534031
+"KOR","South Korea",2018,"Q107","high",7,41,41
+"THA","Thailand",2018,"Q107","high",7,14,15.267453584
+"TUR","Turkey",2018,"Q107","high",7,104,104
+"CYP","Cyprus",2019,"Q107","high",7,22,17.20206773
+"JPN","Japan",2019,"Q107","high",7,7,7
+"MAC","Macau",2019,"Q107","high",7,21,21
+"PHL","Philippines",2019,"Q107","high",7,18,16.152366049
+"TWN","Taiwan",2019,"Q107","high",7,8,7.020576514
+"TUN","Tunisia",2019,"Q107","high",7,26,26
+"CAN","Canada",2020,"Q107","high",7,142,129.476745232
+"ETH","Ethiopia",2020,"Q107","high",7,7,7
+"GTM","Guatemala",2020,"Q107","high",7,43,43
+"IRN","Iran",2020,"Q107","high",7,11,11
+"KGZ","Kyrgyzstan",2020,"Q107","high",7,8,9.43974863
+"MNG","Mongolia",2020,"Q107","high",7,54,47.981089572
+"MMR","Myanmar",2020,"Q107","high",7,4,4
+"NZL","New Zealand",2020,"Q107","high",7,30,30
+"NIC","Nicaragua",2020,"Q107","high",7,18,18
+"SGP","Singapore",2020,"Q107","high",7,27,30.37489162
+"TJK","Tajikistan",2020,"Q107","high",7,22,22
+"UKR","Ukraine",2020,"Q107","high",7,31,30.756450863
+"VNM","Vietnam",2020,"Q107","high",7,17,17
+"ZWE","Zimbabwe",2020,"Q107","high",7,2,2
+"ARM","Armenia",2021,"Q107","high",7,12,10.98435663
+"KEN","Kenya",2021,"Q107","high",7,20,20
+"MDV","Maldives",2021,"Q107","high",7,30,30
+"MAR","Morocco",2021,"Q107","high",7,15,15
+"VEN","Venezuela",2021,"Q107","high",7,11,11
+"CZE","Czechia",2022,"Q107","high",7,23,22.427703889
+"GBR","Great Britain",2022,"Q107","high",7,76,87.356558242
+"LBY","Libya",2022,"Q107","high",7,14,14
+"NLD","Netherlands",2022,"Q107","high",7,70,70
+"NIR","Northern Ireland",2022,"Q107","high",7,14,12.713489908
+"SVK","Slovakia",2022,"Q107","high",7,40,39.017196137
+"URY","Uruguay",2022,"Q107","high",7,17,19.551104772
+"UZB","Uzbekistan",2022,"Q107","high",7,28,28
+"IND","India",2023,"Q107","high",7,66,64.752443483
+"ARG","Argentina",2017,"Q107","high",8,22,16.458894256
+"BOL","Bolivia",2017,"Q107","high",8,76,76
+"GRC","Greece",2017,"Q107","high",8,14,11.470660128
+"RUS","Russia",2017,"Q107","high",8,46,44.487894234
+"SRB","Serbia",2017,"Q107","high",8,23,23
+"USA","United States",2017,"Q107","high",8,19,26.658454172
+"AND","Andorra",2018,"Q107","high",8,20,20
+"AUS","Australia",2018,"Q107","high",8,45,44.446527198
+"BGD","Bangladesh",2018,"Q107","high",8,32,32
+"BRA","Brazil",2018,"Q107","high",8,17,16.302615746
+"CHL","Chile",2018,"Q107","high",8,23,21.607592331
+"CHN","China",2018,"Q107","high",8,23,23.162216529
+"COL","Colombia",2018,"Q107","high",8,35,35
+"ECU","Ecuador",2018,"Q107","high",8,28,28
+"EGY","Egypt",2018,"Q107","high",8,14,14
+"DEU","Germany",2018,"Q107","high",8,24,24
+"HKG","Hong Kong",2018,"Q107","high",8,27,23.259238839
+"IDN","Indonesia",2018,"Q107","high",8,92,101.712010445
+"IRQ","Iraq",2018,"Q107","high",8,11,11
+"JOR","Jordan",2018,"Q107","high",8,11,11
+"KAZ","Kazakhstan",2018,"Q107","high",8,25,25
+"LBN","Lebanon",2018,"Q107","high",8,81,81
+"MYS","Malaysia",2018,"Q107","high",8,13,13
+"MEX","Mexico",2018,"Q107","high",8,44,44.018845485
+"NGA","Nigeria",2018,"Q107","high",8,19,18.562235
+"PAK","Pakistan",2018,"Q107","high",8,40,40
+"PER","Peru",2018,"Q107","high",8,45,45.652099418
+"PRI","Puerto Rico",2018,"Q107","high",8,39,39
+"ROU","Romania",2018,"Q107","high",8,22,21.90784233
+"KOR","South Korea",2018,"Q107","high",8,19,19
+"THA","Thailand",2018,"Q107","high",8,26,23.188303175
+"TUR","Turkey",2018,"Q107","high",8,90,90
+"CYP","Cyprus",2019,"Q107","high",8,16,10.242481276
+"JPN","Japan",2019,"Q107","high",8,3,3
+"MAC","Macau",2019,"Q107","high",8,14,14
+"PHL","Philippines",2019,"Q107","high",8,27,24.004165446
+"TWN","Taiwan",2019,"Q107","high",8,8,9.371286652
+"TUN","Tunisia",2019,"Q107","high",8,21,21
+"CAN","Canada",2020,"Q107","high",8,130,118.295601486
+"ETH","Ethiopia",2020,"Q107","high",8,11,11
+"GTM","Guatemala",2020,"Q107","high",8,40,40
+"IRN","Iran",2020,"Q107","high",8,22,22
+"KGZ","Kyrgyzstan",2020,"Q107","high",8,3,3.08340981
+"MNG","Mongolia",2020,"Q107","high",8,61,49.056233192
+"MMR","Myanmar",2020,"Q107","high",8,10,10
+"NZL","New Zealand",2020,"Q107","high",8,16,16
+"NIC","Nicaragua",2020,"Q107","high",8,31,31
+"SGP","Singapore",2020,"Q107","high",8,16,15.59421718
+"TJK","Tajikistan",2020,"Q107","high",8,52,52
+"UKR","Ukraine",2020,"Q107","high",8,15,15.584976547
+"VNM","Vietnam",2020,"Q107","high",8,7,7
+"ZWE","Zimbabwe",2020,"Q107","high",8,3,3
+"ARM","Armenia",2021,"Q107","high",8,14,18.10718888
+"KEN","Kenya",2021,"Q107","high",8,9,9
+"MDV","Maldives",2021,"Q107","high",8,22,22
+"MAR","Morocco",2021,"Q107","high",8,11,11
+"VEN","Venezuela",2021,"Q107","high",8,9,9
+"CZE","Czechia",2022,"Q107","high",8,39,37.488933353
+"GBR","Great Britain",2022,"Q107","high",8,70,81.705078269
+"LBY","Libya",2022,"Q107","high",8,19,19
+"NLD","Netherlands",2022,"Q107","high",8,33,33
+"NIR","Northern Ireland",2022,"Q107","high",8,5,8.179809331
+"SVK","Slovakia",2022,"Q107","high",8,25,25.975901622
+"URY","Uruguay",2022,"Q107","high",8,24,21.410642207
+"UZB","Uzbekistan",2022,"Q107","high",8,23,23
+"IND","India",2023,"Q107","high",8,126,131.965584074
+"ARG","Argentina",2017,"Q107","high",9,6,4.532145532
+"BOL","Bolivia",2017,"Q107","high",9,47,47
+"GRC","Greece",2017,"Q107","high",9,2,1.573737374
+"RUS","Russia",2017,"Q107","high",9,22,22.169945607
+"SRB","Serbia",2017,"Q107","high",9,11,11
+"USA","United States",2017,"Q107","high",9,4,1.295339909
+"AND","Andorra",2018,"Q107","high",9,7,7
+"AUS","Australia",2018,"Q107","high",9,16,11.582021967
+"BGD","Bangladesh",2018,"Q107","high",9,39,39
+"BRA","Brazil",2018,"Q107","high",9,2,1.900525292
+"CHL","Chile",2018,"Q107","high",9,2,1.231268689
+"CHN","China",2018,"Q107","high",9,26,28.49663522
+"COL","Colombia",2018,"Q107","high",9,29,29
+"ECU","Ecuador",2018,"Q107","high",9,14,14
+"EGY","Egypt",2018,"Q107","high",9,5,5
+"DEU","Germany",2018,"Q107","high",9,12,12
+"HKG","Hong Kong",2018,"Q107","high",9,15,15.314495036
+"IDN","Indonesia",2018,"Q107","high",9,84,108.049661329
+"IRQ","Iraq",2018,"Q107","high",9,13,13
+"JOR","Jordan",2018,"Q107","high",9,4,4
+"KAZ","Kazakhstan",2018,"Q107","high",9,20,20
+"LBN","Lebanon",2018,"Q107","high",9,27,27
+"MYS","Malaysia",2018,"Q107","high",9,15,15
+"MEX","Mexico",2018,"Q107","high",9,15,17.226694405
+"NGA","Nigeria",2018,"Q107","high",9,13,13.3039788
+"PAK","Pakistan",2018,"Q107","high",9,22,22
+"PER","Peru",2018,"Q107","high",9,24,23.152651119
+"PRI","Puerto Rico",2018,"Q107","high",9,11,11
+"ROU","Romania",2018,"Q107","high",9,15,11.822590921
+"KOR","South Korea",2018,"Q107","high",9,2,2
+"THA","Thailand",2018,"Q107","high",9,30,31.631089955
+"TUR","Turkey",2018,"Q107","high",9,45,45
+"CYP","Cyprus",2019,"Q107","high",9,5,3.560620319
+"MAC","Macau",2019,"Q107","high",9,9,9
+"PHL","Philippines",2019,"Q107","high",9,19,14.57879255
+"TWN","Taiwan",2019,"Q107","high",9,2,1.4952649
+"TUN","Tunisia",2019,"Q107","high",9,21,21
+"CAN","Canada",2020,"Q107","high",9,65,52.326771857
+"ETH","Ethiopia",2020,"Q107","high",9,9,9
+"GTM","Guatemala",2020,"Q107","high",9,32,32
+"IRN","Iran",2020,"Q107","high",9,12,12
+"KGZ","Kyrgyzstan",2020,"Q107","high",9,3,3.51946284
+"MNG","Mongolia",2020,"Q107","high",9,43,39.166222035
+"MMR","Myanmar",2020,"Q107","high",9,18,18
+"NZL","New Zealand",2020,"Q107","high",9,12,12
+"NIC","Nicaragua",2020,"Q107","high",9,18,18
+"SGP","Singapore",2020,"Q107","high",9,3,2.61573237
+"TJK","Tajikistan",2020,"Q107","high",9,40,40
+"UKR","Ukraine",2020,"Q107","high",9,6,6.039341689
+"VNM","Vietnam",2020,"Q107","high",9,3,3
+"ZWE","Zimbabwe",2020,"Q107","high",9,2,2
+"ARM","Armenia",2021,"Q107","high",9,3,1.91594624
+"KEN","Kenya",2021,"Q107","high",9,6,6
+"MDV","Maldives",2021,"Q107","high",9,16,16
+"MAR","Morocco",2021,"Q107","high",9,8,8
+"VEN","Venezuela",2021,"Q107","high",9,10,10
+"CZE","Czechia",2022,"Q107","high",9,16,16.53833434
+"GBR","Great Britain",2022,"Q107","high",9,21,19.275198627
+"LBY","Libya",2022,"Q107","high",9,25,25
+"NLD","Netherlands",2022,"Q107","high",9,9,9
+"NIR","Northern Ireland",2022,"Q107","high",9,1,1.736344712
+"SVK","Slovakia",2022,"Q107","high",9,5,5.516027939
+"URY","Uruguay",2022,"Q107","high",9,14,12.918235692
+"UZB","Uzbekistan",2022,"Q107","high",9,6,6
+"IND","India",2023,"Q107","high",9,68,68.038644328
+"ARG","Argentina",2017,"Q107","high",10,8,9.037128352
+"BOL","Bolivia",2017,"Q107","high",10,75,75
+"GRC","Greece",2017,"Q107","high",10,6,6.111975046
+"RUS","Russia",2017,"Q107","high",10,25,24.364546716
+"SRB","Serbia",2017,"Q107","high",10,22,22
+"USA","United States",2017,"Q107","high",10,23,28.949986553
+"AND","Andorra",2018,"Q107","high",10,11,11
+"AUS","Australia",2018,"Q107","high",10,26,24.953778838
+"BGD","Bangladesh",2018,"Q107","high",10,25,25
+"BRA","Brazil",2018,"Q107","high",10,30,30.794136969
+"CHL","Chile",2018,"Q107","high",10,6,5.594905083
+"CHN","China",2018,"Q107","high",10,19,19.871792263
+"COL","Colombia",2018,"Q107","high",10,58,58
+"ECU","Ecuador",2018,"Q107","high",10,51,51
+"EGY","Egypt",2018,"Q107","high",10,26,26
+"DEU","Germany",2018,"Q107","high",10,10,10
+"HKG","Hong Kong",2018,"Q107","high",10,5,6.96291427
+"IDN","Indonesia",2018,"Q107","high",10,136,154.267618768
+"IRQ","Iraq",2018,"Q107","high",10,27,27
+"JOR","Jordan",2018,"Q107","high",10,26,26
+"KAZ","Kazakhstan",2018,"Q107","high",10,35,35
+"LBN","Lebanon",2018,"Q107","high",10,12,12
+"MYS","Malaysia",2018,"Q107","high",10,10,10
+"MEX","Mexico",2018,"Q107","high",10,48,48.513359302
+"NGA","Nigeria",2018,"Q107","high",10,64,64.4931187999999
+"PAK","Pakistan",2018,"Q107","high",10,98,98
+"PER","Peru",2018,"Q107","high",10,36,34.405589694
+"PRI","Puerto Rico",2018,"Q107","high",10,51,51
+"ROU","Romania",2018,"Q107","high",10,123,113.904136899
+"KOR","South Korea",2018,"Q107","high",10,1,1
+"THA","Thailand",2018,"Q107","high",10,36,32.85990061
+"TUR","Turkey",2018,"Q107","high",10,32,32
+"CYP","Cyprus",2019,"Q107","high",10,28,17.444549006
+"JPN","Japan",2019,"Q107","high",10,2,2
+"MAC","Macau",2019,"Q107","high",10,6,6
+"PHL","Philippines",2019,"Q107","high",10,26,24.326482632
+"TWN","Taiwan",2019,"Q107","high",10,5,4.433716343
+"TUN","Tunisia",2019,"Q107","high",10,74,74
+"CAN","Canada",2020,"Q107","high",10,31,31.259137359
+"ETH","Ethiopia",2020,"Q107","high",10,54,54
+"GTM","Guatemala",2020,"Q107","high",10,103,103
+"IRN","Iran",2020,"Q107","high",10,41,41
+"KGZ","Kyrgyzstan",2020,"Q107","high",10,102,107.83483585
+"MNG","Mongolia",2020,"Q107","high",10,42,48.269355233
+"MMR","Myanmar",2020,"Q107","high",10,61,61
+"NZL","New Zealand",2020,"Q107","high",10,8,8
+"NIC","Nicaragua",2020,"Q107","high",10,72,72
+"SGP","Singapore",2020,"Q107","high",10,11,11.43308646
+"TJK","Tajikistan",2020,"Q107","high",10,120,120
+"UKR","Ukraine",2020,"Q107","high",10,18,17.352755392
+"VNM","Vietnam",2020,"Q107","high",10,16,16
+"ZWE","Zimbabwe",2020,"Q107","high",10,28,28
+"ARM","Armenia",2021,"Q107","high",10,87,90.1088623
+"KEN","Kenya",2021,"Q107","high",10,35,35
+"MDV","Maldives",2021,"Q107","high",10,42,42
+"MAR","Morocco",2021,"Q107","high",10,61,61
+"VEN","Venezuela",2021,"Q107","high",10,26,26
+"CZE","Czechia",2022,"Q107","high",10,5,4.490227242
+"GBR","Great Britain",2022,"Q107","high",10,37,32.886889417
+"LBY","Libya",2022,"Q107","high",10,104,104
+"NLD","Netherlands",2022,"Q107","high",10,16,16
+"NIR","Northern Ireland",2022,"Q107","high",10,4,5.891966083
+"SVK","Slovakia",2022,"Q107","high",10,26,25.655667571
+"URY","Uruguay",2022,"Q107","high",10,35,36.620294688
+"UZB","Uzbekistan",2022,"Q107","high",10,65,65
+"IND","India",2023,"Q107","high",10,117,115.935764872
