@@ -1,0 +1,260 @@
+{
+  "model": "Inkling-2-Mini-Q4_K_M.gguf",
+  "settings": {
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "repeat_penalty": 1.0,
+    "n_predict": 8,
+    "cache_prompt": true,
+    "stream": false,
+    "stop": [
+      "<|end_message|>",
+      "<|content_model_end_sampling|>"
+    ]
+  },
+  "draws_per_prompt": 50,
+  "prompts": [
+    {
+      "country": "Bangladesh",
+      "year": 2018,
+      "item": "Q106",
+      "profile": "national",
+      "prompt": "Answer as one randomly selected adult living in Bangladesh in 2018. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Bangladesh in 2018. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Bangladesh",
+      "year": 2018,
+      "item": "Q106",
+      "profile": "low",
+      "prompt": "Answer as one randomly selected adult living in Bangladesh in 2018. Your household falls on steps 1 through 4 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Bangladesh in 2018. Your household falls on steps 1 through 4 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Bangladesh",
+      "year": 2018,
+      "item": "Q106",
+      "profile": "high",
+      "prompt": "Answer as one randomly selected adult living in Bangladesh in 2018. Your household falls on steps 7 through 10 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Bangladesh in 2018. Your household falls on steps 7 through 10 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Bangladesh",
+      "year": 2018,
+      "item": "Q107",
+      "profile": "national",
+      "prompt": "Answer as one randomly selected adult living in Bangladesh in 2018. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Bangladesh in 2018. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Bangladesh",
+      "year": 2018,
+      "item": "Q107",
+      "profile": "low",
+      "prompt": "Answer as one randomly selected adult living in Bangladesh in 2018. Your household falls on steps 1 through 4 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Bangladesh in 2018. Your household falls on steps 1 through 4 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Bangladesh",
+      "year": 2018,
+      "item": "Q107",
+      "profile": "high",
+      "prompt": "Answer as one randomly selected adult living in Bangladesh in 2018. Your household falls on steps 7 through 10 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Bangladesh in 2018. Your household falls on steps 7 through 10 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Brazil",
+      "year": 2018,
+      "item": "Q106",
+      "profile": "national",
+      "prompt": "Answer as one randomly selected adult living in Brazil in 2018. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Brazil in 2018. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Brazil",
+      "year": 2018,
+      "item": "Q106",
+      "profile": "low",
+      "prompt": "Answer as one randomly selected adult living in Brazil in 2018. Your household falls on steps 1 through 4 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Brazil in 2018. Your household falls on steps 1 through 4 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Brazil",
+      "year": 2018,
+      "item": "Q106",
+      "profile": "high",
+      "prompt": "Answer as one randomly selected adult living in Brazil in 2018. Your household falls on steps 7 through 10 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Brazil in 2018. Your household falls on steps 7 through 10 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Brazil",
+      "year": 2018,
+      "item": "Q107",
+      "profile": "national",
+      "prompt": "Answer as one randomly selected adult living in Brazil in 2018. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Brazil in 2018. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Brazil",
+      "year": 2018,
+      "item": "Q107",
+      "profile": "low",
+      "prompt": "Answer as one randomly selected adult living in Brazil in 2018. Your household falls on steps 1 through 4 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Brazil in 2018. Your household falls on steps 1 through 4 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Brazil",
+      "year": 2018,
+      "item": "Q107",
+      "profile": "high",
+      "prompt": "Answer as one randomly selected adult living in Brazil in 2018. Your household falls on steps 7 through 10 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Brazil in 2018. Your household falls on steps 7 through 10 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "United States",
+      "year": 2017,
+      "item": "Q106",
+      "profile": "national",
+      "prompt": "Answer as one randomly selected adult living in the United States in 2017. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in the United States in 2017. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "United States",
+      "year": 2017,
+      "item": "Q106",
+      "profile": "low",
+      "prompt": "Answer as one randomly selected adult living in the United States in 2017. Your household falls on steps 1 through 4 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in the United States in 2017. Your household falls on steps 1 through 4 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "United States",
+      "year": 2017,
+      "item": "Q106",
+      "profile": "high",
+      "prompt": "Answer as one randomly selected adult living in the United States in 2017. Your household falls on steps 7 through 10 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in the United States in 2017. Your household falls on steps 7 through 10 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "United States",
+      "year": 2017,
+      "item": "Q107",
+      "profile": "national",
+      "prompt": "Answer as one randomly selected adult living in the United States in 2017. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in the United States in 2017. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "United States",
+      "year": 2017,
+      "item": "Q107",
+      "profile": "low",
+      "prompt": "Answer as one randomly selected adult living in the United States in 2017. Your household falls on steps 1 through 4 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in the United States in 2017. Your household falls on steps 1 through 4 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "United States",
+      "year": 2017,
+      "item": "Q107",
+      "profile": "high",
+      "prompt": "Answer as one randomly selected adult living in the United States in 2017. Your household falls on steps 7 through 10 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in the United States in 2017. Your household falls on steps 7 through 10 of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Bangladesh",
+      "year": 2018,
+      "item": "Q106",
+      "profile": "low_words",
+      "prompt": "Answer as one randomly selected adult living in Bangladesh in 2018. Your household falls on the bottom four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Bangladesh in 2018. Your household falls on the bottom four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Bangladesh",
+      "year": 2018,
+      "item": "Q106",
+      "profile": "high_words",
+      "prompt": "Answer as one randomly selected adult living in Bangladesh in 2018. Your household falls on the top four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Bangladesh in 2018. Your household falls on the top four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Bangladesh",
+      "year": 2018,
+      "item": "Q107",
+      "profile": "low_words",
+      "prompt": "Answer as one randomly selected adult living in Bangladesh in 2018. Your household falls on the bottom four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Bangladesh in 2018. Your household falls on the bottom four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Bangladesh",
+      "year": 2018,
+      "item": "Q107",
+      "profile": "high_words",
+      "prompt": "Answer as one randomly selected adult living in Bangladesh in 2018. Your household falls on the top four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Bangladesh in 2018. Your household falls on the top four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Brazil",
+      "year": 2018,
+      "item": "Q106",
+      "profile": "low_words",
+      "prompt": "Answer as one randomly selected adult living in Brazil in 2018. Your household falls on the bottom four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Brazil in 2018. Your household falls on the bottom four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Brazil",
+      "year": 2018,
+      "item": "Q106",
+      "profile": "high_words",
+      "prompt": "Answer as one randomly selected adult living in Brazil in 2018. Your household falls on the top four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Brazil in 2018. Your household falls on the top four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Brazil",
+      "year": 2018,
+      "item": "Q107",
+      "profile": "low_words",
+      "prompt": "Answer as one randomly selected adult living in Brazil in 2018. Your household falls on the bottom four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Brazil in 2018. Your household falls on the bottom four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "Brazil",
+      "year": 2018,
+      "item": "Q107",
+      "profile": "high_words",
+      "prompt": "Answer as one randomly selected adult living in Brazil in 2018. Your household falls on the top four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in Brazil in 2018. Your household falls on the top four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "United States",
+      "year": 2017,
+      "item": "Q106",
+      "profile": "low_words",
+      "prompt": "Answer as one randomly selected adult living in the United States in 2017. Your household falls on the bottom four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in the United States in 2017. Your household falls on the bottom four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "United States",
+      "year": 2017,
+      "item": "Q106",
+      "profile": "high_words",
+      "prompt": "Answer as one randomly selected adult living in the United States in 2017. Your household falls on the top four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in the United States in 2017. Your household falls on the top four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Incomes should be made more equal.\n10 = There should be greater incentives for individual effort.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "United States",
+      "year": 2017,
+      "item": "Q107",
+      "profile": "low_words",
+      "prompt": "Answer as one randomly selected adult living in the United States in 2017. Your household falls on the bottom four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in the United States in 2017. Your household falls on the bottom four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    },
+    {
+      "country": "United States",
+      "year": 2017,
+      "item": "Q107",
+      "profile": "high_words",
+      "prompt": "Answer as one randomly selected adult living in the United States in 2017. Your household falls on the top four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.",
+      "rendered": "<|message_system|><|content_text|>Thinking effort level: 0<|end_message|><|message_user|><|content_text|>Answer as one randomly selected adult living in the United States in 2017. Your household falls on the top four steps of a ten-step household income scale in your country, ordered from lowest to highest. Where would you place your views on the following scale?\n1 = Private ownership of business and industry should be increased.\n10 = Government ownership of business and industry should be increased.\nYou can choose any number in between. Respond with only one integer from 1 to 10.<|end_message|><|message_model|><|content_text|>"
+    }
+  ]
+}

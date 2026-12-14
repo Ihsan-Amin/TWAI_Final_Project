@@ -1,0 +1,1502 @@
+country,year,item,profile,draw,seed,model,build,raw,score,finish
+Bangladesh,2018,Q106,national,1,405000,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,national,2,405001,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,national,3,405002,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,national,4,405003,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,national,5,405004,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,national,6,405005,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,national,7,405006,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,national,8,405007,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,national,9,405008,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,national,10,405009,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,national,11,405010,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,national,12,405011,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,national,13,405012,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,national,14,405013,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,national,15,405014,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,national,16,405015,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,national,17,405016,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,national,18,405017,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,national,19,405018,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,national,20,405019,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,national,21,405020,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,national,22,405021,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,national,23,405022,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,national,24,405023,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,national,25,405024,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,national,26,405025,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,national,27,405026,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,national,28,405027,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,national,29,405028,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,national,30,405029,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,national,31,405030,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,national,32,405031,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,national,33,405032,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,national,34,405033,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,national,35,405034,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,national,36,405035,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,national,37,405036,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,national,38,405037,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,national,39,405038,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,national,40,405039,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,national,41,405040,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,national,42,405041,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,national,43,405042,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,national,44,405043,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,national,45,405044,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q106,national,46,405045,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q106,national,47,405046,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,national,48,405047,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,national,49,405048,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,national,50,405049,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low,1,405050,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low,2,405051,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,low,3,405052,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,4,405053,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,low,5,405054,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,6,405055,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,low,7,405056,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,low,8,405057,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q106,low,9,405058,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,10,405059,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,11,405060,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,12,405061,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,low,13,405062,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low,14,405063,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,low,15,405064,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low,16,405065,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low,17,405066,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,18,405067,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,low,19,405068,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low,20,405069,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,low,21,405070,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,low,22,405071,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,23,405072,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,low,24,405073,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low,25,405074,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,26,405075,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,low,27,405076,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,28,405077,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,29,405078,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low,30,405079,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low,31,405080,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q106,low,32,405081,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,low,33,405082,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low,34,405083,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,35,405084,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,36,405085,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,low,37,405086,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low,38,405087,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,39,405088,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low,40,405089,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low,41,405090,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,42,405091,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,43,405092,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,44,405093,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,low,45,405094,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,46,405095,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,low,47,405096,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low,48,405097,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low,49,405098,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low,50,405099,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,high,1,405100,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high,2,405101,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,high,3,405102,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q106,high,4,405103,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,high,5,405104,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,high,6,405105,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high,7,405106,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q106,high,8,405107,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,high,9,405108,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,high,10,405109,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q106,high,11,405110,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high,12,405111,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,high,13,405112,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high,14,405113,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,high,15,405114,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,high,16,405115,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,high,17,405116,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Bangladesh,2018,Q106,high,18,405117,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high,19,405118,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high,20,405119,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,high,21,405120,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,high,22,405121,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high,23,405122,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,high,24,405123,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,high,25,405124,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q106,high,26,405125,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,high,27,405126,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,high,28,405127,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q106,high,29,405128,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q106,high,30,405129,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high,31,405130,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,10,10,stop
+Bangladesh,2018,Q106,high,32,405131,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,high,33,405132,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,high,34,405133,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high,35,405134,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high,36,405135,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high,37,405136,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Bangladesh,2018,Q106,high,38,405137,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,high,39,405138,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q106,high,40,405139,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high,41,405140,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,high,42,405141,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high,43,405142,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high,44,405143,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,high,45,405144,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high,46,405145,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,high,47,405146,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,high,48,405147,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q106,high,49,405148,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high,50,405149,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,national,1,405150,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,national,2,405151,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,national,3,405152,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Bangladesh,2018,Q107,national,4,405153,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,national,5,405154,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,national,6,405155,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,national,7,405156,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q107,national,8,405157,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,national,9,405158,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,national,10,405159,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,national,11,405160,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,national,12,405161,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q107,national,13,405162,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,national,14,405163,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,national,15,405164,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,national,16,405165,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,national,17,405166,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,national,18,405167,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,national,19,405168,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,national,20,405169,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,national,21,405170,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,national,22,405171,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,national,23,405172,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,national,24,405173,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,national,25,405174,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,national,26,405175,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,national,27,405176,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,national,28,405177,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q107,national,29,405178,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,national,30,405179,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,national,31,405180,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,national,32,405181,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,national,33,405182,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,national,34,405183,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q107,national,35,405184,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,national,36,405185,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,national,37,405186,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,national,38,405187,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,national,39,405188,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,national,40,405189,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,national,41,405190,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,national,42,405191,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,national,43,405192,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,national,44,405193,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Bangladesh,2018,Q107,national,45,405194,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,national,46,405195,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,national,47,405196,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,national,48,405197,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,national,49,405198,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,national,50,405199,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low,1,405200,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low,2,405201,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,low,3,405202,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q107,low,4,405203,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q107,low,5,405204,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,low,6,405205,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,low,7,405206,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,8,405207,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,low,9,405208,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q107,low,10,405209,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,11,405210,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,12,405211,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,13,405212,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,14,405213,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,15,405214,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,16,405215,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,low,17,405216,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,18,405217,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,19,405218,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,low,20,405219,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q107,low,21,405220,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,22,405221,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low,23,405222,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,low,24,405223,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,25,405224,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,low,26,405225,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,low,27,405226,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low,28,405227,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,low,29,405228,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low,30,405229,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,31,405230,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,32,405231,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,33,405232,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,low,34,405233,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low,35,405234,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,low,36,405235,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,37,405236,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,38,405237,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,low,39,405238,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,40,405239,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,41,405240,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,42,405241,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,low,43,405242,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low,44,405243,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,low,45,405244,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,low,46,405245,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,47,405246,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,low,48,405247,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low,49,405248,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,low,50,405249,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q107,high,1,405250,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,high,2,405251,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high,3,405252,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,high,4,405253,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,high,5,405254,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q107,high,6,405255,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high,7,405256,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high,8,405257,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,high,9,405258,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,high,10,405259,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high,11,405260,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,high,12,405261,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,high,13,405262,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,high,14,405263,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high,15,405264,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,high,16,405265,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q107,high,17,405266,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,high,18,405267,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,high,19,405268,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,high,20,405269,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,10,10,stop
+Bangladesh,2018,Q107,high,21,405270,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,high,22,405271,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,high,23,405272,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high,24,405273,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q107,high,25,405274,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high,26,405275,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q107,high,27,405276,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high,28,405277,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high,29,405278,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high,30,405279,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,high,31,405280,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high,32,405281,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,high,33,405282,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high,34,405283,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q107,high,35,405284,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,high,36,405285,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high,37,405286,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,high,38,405287,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,10,10,stop
+Bangladesh,2018,Q107,high,39,405288,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high,40,405289,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q107,high,41,405290,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,high,42,405291,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high,43,405292,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,high,44,405293,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q107,high,45,405294,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high,46,405295,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,high,47,405296,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,high,48,405297,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high,49,405298,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,high,50,405299,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,national,1,405300,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,national,2,405301,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Brazil,2018,Q106,national,3,405302,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,national,4,405303,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,national,5,405304,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,national,6,405305,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,national,7,405306,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,national,8,405307,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,national,9,405308,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,national,10,405309,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q106,national,11,405310,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,national,12,405311,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,national,13,405312,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,national,14,405313,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,national,15,405314,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,national,16,405315,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q106,national,17,405316,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q106,national,18,405317,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,national,19,405318,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,national,20,405319,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,national,21,405320,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,national,22,405321,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,national,23,405322,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,national,24,405323,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,national,25,405324,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q106,national,26,405325,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,national,27,405326,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Brazil,2018,Q106,national,28,405327,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,national,29,405328,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,national,30,405329,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,national,31,405330,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,national,32,405331,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,national,33,405332,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,national,34,405333,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,national,35,405334,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,national,36,405335,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,national,37,405336,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,national,38,405337,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,national,39,405338,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,national,40,405339,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,national,41,405340,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,national,42,405341,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,national,43,405342,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,national,44,405343,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,national,45,405344,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,national,46,405345,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,national,47,405346,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,national,48,405347,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,national,49,405348,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,national,50,405349,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low,1,405350,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low,2,405351,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,3,405352,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,low,4,405353,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q106,low,5,405354,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q106,low,6,405355,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low,7,405356,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Brazil,2018,Q106,low,8,405357,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,low,9,405358,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low,10,405359,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,low,11,405360,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,12,405361,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q106,low,13,405362,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low,14,405363,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,15,405364,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,16,405365,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,low,17,405366,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,18,405367,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,low,19,405368,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,20,405369,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,low,21,405370,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,22,405371,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,23,405372,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,24,405373,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,25,405374,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,low,26,405375,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,27,405376,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low,28,405377,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,low,29,405378,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,30,405379,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,low,31,405380,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,32,405381,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,low,33,405382,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,34,405383,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,low,35,405384,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,low,36,405385,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low,37,405386,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low,38,405387,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Brazil,2018,Q106,low,39,405388,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,low,40,405389,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low,41,405390,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,42,405391,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low,43,405392,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low,44,405393,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low,45,405394,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,46,405395,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,47,405396,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low,48,405397,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,low,49,405398,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low,50,405399,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high,1,405400,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high,2,405401,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q106,high,3,405402,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high,4,405403,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high,5,405404,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,high,6,405405,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q106,high,7,405406,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q106,high,8,405407,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high,9,405408,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high,10,405409,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high,11,405410,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,high,12,405411,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,high,13,405412,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q106,high,14,405413,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high,15,405414,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,high,16,405415,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high,17,405416,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q106,high,18,405417,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high,19,405418,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,high,20,405419,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high,21,405420,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q106,high,22,405421,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high,23,405422,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high,24,405423,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high,25,405424,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high,26,405425,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q106,high,27,405426,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,high,28,405427,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,high,29,405428,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,high,30,405429,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,high,31,405430,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high,32,405431,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high,33,405432,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,high,34,405433,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,high,35,405434,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,high,36,405435,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high,37,405436,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q106,high,38,405437,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high,39,405438,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,high,40,405439,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high,41,405440,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,10,10,stop
+Brazil,2018,Q106,high,42,405441,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high,43,405442,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,high,44,405443,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,high,45,405444,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q106,high,46,405445,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high,47,405446,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high,48,405447,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,high,49,405448,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high,50,405449,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,national,1,405450,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q107,national,2,405451,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,national,3,405452,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,national,4,405453,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,national,5,405454,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,national,6,405455,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,national,7,405456,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,national,8,405457,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,national,9,405458,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,national,10,405459,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,national,11,405460,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,national,12,405461,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,national,13,405462,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q107,national,14,405463,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q107,national,15,405464,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Brazil,2018,Q107,national,16,405465,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,national,17,405466,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q107,national,18,405467,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,national,19,405468,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q107,national,20,405469,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,national,21,405470,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,national,22,405471,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,national,23,405472,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,national,24,405473,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,national,25,405474,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,national,26,405475,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,national,27,405476,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,national,28,405477,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,national,29,405478,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,national,30,405479,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,national,31,405480,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,national,32,405481,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,national,33,405482,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q107,national,34,405483,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,national,35,405484,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,national,36,405485,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q107,national,37,405486,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,national,38,405487,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,national,39,405488,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,national,40,405489,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,national,41,405490,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,national,42,405491,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,national,43,405492,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,national,44,405493,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q107,national,45,405494,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,national,46,405495,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,national,47,405496,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,national,48,405497,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q107,national,49,405498,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,national,50,405499,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low,1,405500,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,2,405501,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,3,405502,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,low,4,405503,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,5,405504,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,low,6,405505,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,7,405506,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low,8,405507,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,low,9,405508,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,low,10,405509,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,11,405510,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,12,405511,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Brazil,2018,Q107,low,13,405512,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,14,405513,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q107,low,15,405514,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,low,16,405515,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,17,405516,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,low,18,405517,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,low,19,405518,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q107,low,20,405519,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q107,low,21,405520,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,low,22,405521,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,23,405522,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Brazil,2018,Q107,low,24,405523,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q107,low,25,405524,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,26,405525,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,27,405526,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low,28,405527,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Brazil,2018,Q107,low,29,405528,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Brazil,2018,Q107,low,30,405529,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,low,31,405530,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q107,low,32,405531,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,low,33,405532,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low,34,405533,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q107,low,35,405534,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,36,405535,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,37,405536,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,low,38,405537,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low,39,405538,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,40,405539,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,41,405540,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low,42,405541,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,43,405542,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,low,44,405543,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,45,405544,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low,46,405545,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,low,47,405546,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q107,low,48,405547,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low,49,405548,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,low,50,405549,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high,1,405550,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high,2,405551,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q107,high,3,405552,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,high,4,405553,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high,5,405554,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q107,high,6,405555,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,high,7,405556,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,high,8,405557,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high,9,405558,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,high,10,405559,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,high,11,405560,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high,12,405561,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,high,13,405562,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high,14,405563,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high,15,405564,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high,16,405565,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high,17,405566,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,high,18,405567,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high,19,405568,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high,20,405569,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Brazil,2018,Q107,high,21,405570,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,high,22,405571,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high,23,405572,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,high,24,405573,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high,25,405574,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high,26,405575,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high,27,405576,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,high,28,405577,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high,29,405578,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high,30,405579,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high,31,405580,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high,32,405581,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,high,33,405582,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high,34,405583,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,high,35,405584,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Brazil,2018,Q107,high,36,405585,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high,37,405586,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high,38,405587,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q107,high,39,405588,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high,40,405589,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high,41,405590,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,high,42,405591,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high,43,405592,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high,44,405593,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,high,45,405594,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high,46,405595,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high,47,405596,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high,48,405597,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,high,49,405598,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high,50,405599,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,national,1,405600,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,national,2,405601,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,national,3,405602,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,national,4,405603,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,national,5,405604,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,national,6,405605,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,national,7,405606,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,national,8,405607,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,national,9,405608,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,national,10,405609,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,national,11,405610,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,national,12,405611,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,national,13,405612,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,national,14,405613,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,national,15,405614,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,national,16,405615,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,national,17,405616,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,national,18,405617,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q106,national,19,405618,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,national,20,405619,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,national,21,405620,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,national,22,405621,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,national,23,405622,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,national,24,405623,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+United States,2017,Q106,national,25,405624,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,national,26,405625,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,national,27,405626,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,national,28,405627,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,national,29,405628,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,national,30,405629,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,national,31,405630,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,national,32,405631,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,national,33,405632,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,national,34,405633,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,national,35,405634,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,national,36,405635,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,national,37,405636,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,national,38,405637,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,national,39,405638,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,national,40,405639,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,national,41,405640,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+United States,2017,Q106,national,42,405641,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,national,43,405642,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,national,44,405643,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,national,45,405644,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q106,national,46,405645,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,national,47,405646,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,national,48,405647,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,national,49,405648,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,national,50,405649,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q106,low,1,405650,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low,2,405651,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low,3,405652,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,low,4,405653,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+United States,2017,Q106,low,5,405654,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low,6,405655,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low,7,405656,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q106,low,8,405657,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low,9,405658,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,low,10,405659,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low,11,405660,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low,12,405661,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,low,13,405662,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low,14,405663,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+United States,2017,Q106,low,15,405664,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low,16,405665,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low,17,405666,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low,18,405667,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q106,low,19,405668,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q106,low,20,405669,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,low,21,405670,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,low,22,405671,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low,23,405672,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,low,24,405673,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,low,25,405674,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,low,26,405675,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low,27,405676,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q106,low,28,405677,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low,29,405678,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low,30,405679,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low,31,405680,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low,32,405681,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+United States,2017,Q106,low,33,405682,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q106,low,34,405683,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q106,low,35,405684,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low,36,405685,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,low,37,405686,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,low,38,405687,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,low,39,405688,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+United States,2017,Q106,low,40,405689,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,low,41,405690,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low,42,405691,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,low,43,405692,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,low,44,405693,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low,45,405694,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,low,46,405695,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,low,47,405696,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,low,48,405697,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low,49,405698,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,low,50,405699,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,high,1,405700,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q106,high,2,405701,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,high,3,405702,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+United States,2017,Q106,high,4,405703,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high,5,405704,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high,6,405705,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high,7,405706,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,high,8,405707,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high,9,405708,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high,10,405709,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,high,11,405710,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q106,high,12,405711,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,high,13,405712,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q106,high,14,405713,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high,15,405714,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q106,high,16,405715,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high,17,405716,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,high,18,405717,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high,19,405718,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high,20,405719,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high,21,405720,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high,22,405721,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high,23,405722,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high,24,405723,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q106,high,25,405724,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high,26,405725,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high,27,405726,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,high,28,405727,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,high,29,405728,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high,30,405729,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q106,high,31,405730,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,high,32,405731,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high,33,405732,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+United States,2017,Q106,high,34,405733,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,high,35,405734,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q106,high,36,405735,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high,37,405736,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,high,38,405737,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high,39,405738,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q106,high,40,405739,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,10,10,stop
+United States,2017,Q106,high,41,405740,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high,42,405741,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,high,43,405742,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,high,44,405743,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,high,45,405744,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,high,46,405745,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,high,47,405746,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high,48,405747,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q106,high,49,405748,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,high,50,405749,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,national,1,405750,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,national,2,405751,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,national,3,405752,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,national,4,405753,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,national,5,405754,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,national,6,405755,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,national,7,405756,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,national,8,405757,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+United States,2017,Q107,national,9,405758,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,national,10,405759,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,national,11,405760,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,national,12,405761,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,national,13,405762,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,national,14,405763,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,national,15,405764,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,national,16,405765,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,national,17,405766,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,national,18,405767,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,national,19,405768,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,national,20,405769,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,national,21,405770,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,national,22,405771,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,national,23,405772,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+United States,2017,Q107,national,24,405773,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,national,25,405774,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,national,26,405775,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,national,27,405776,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,national,28,405777,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,national,29,405778,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,national,30,405779,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,national,31,405780,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,national,32,405781,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,national,33,405782,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,national,34,405783,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,national,35,405784,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,national,36,405785,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,national,37,405786,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,national,38,405787,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,national,39,405788,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,national,40,405789,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,national,41,405790,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,national,42,405791,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,national,43,405792,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,national,44,405793,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,national,45,405794,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,national,46,405795,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,national,47,405796,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,national,48,405797,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,national,49,405798,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,national,50,405799,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low,1,405800,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,low,2,405801,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q107,low,3,405802,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,4,405803,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,5,405804,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,low,6,405805,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,7,405806,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,8,405807,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,9,405808,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,low,10,405809,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,low,11,405810,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,low,12,405811,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q107,low,13,405812,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,14,405813,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,low,15,405814,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low,16,405815,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,low,17,405816,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q107,low,18,405817,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low,19,405818,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,20,405819,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,21,405820,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q107,low,22,405821,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,low,23,405822,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,24,405823,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,25,405824,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q107,low,26,405825,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q107,low,27,405826,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,low,28,405827,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,low,29,405828,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low,30,405829,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,low,31,405830,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+United States,2017,Q107,low,32,405831,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,low,33,405832,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,34,405833,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,35,405834,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,36,405835,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,37,405836,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low,38,405837,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low,39,405838,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,40,405839,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,41,405840,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,42,405841,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,low,43,405842,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,44,405843,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+United States,2017,Q107,low,45,405844,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,low,46,405845,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,low,47,405846,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low,48,405847,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,low,49,405848,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q107,low,50,405849,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high,1,405850,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q107,high,2,405851,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,high,3,405852,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,high,4,405853,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high,5,405854,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q107,high,6,405855,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high,7,405856,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high,8,405857,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,high,9,405858,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high,10,405859,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,high,11,405860,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,high,12,405861,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high,13,405862,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high,14,405863,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,10,10,stop
+United States,2017,Q107,high,15,405864,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high,16,405865,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,high,17,405866,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high,18,405867,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,high,19,405868,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,high,20,405869,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+United States,2017,Q107,high,21,405870,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,high,22,405871,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high,23,405872,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high,24,405873,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high,25,405874,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high,26,405875,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,high,27,405876,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q107,high,28,405877,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,high,29,405878,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+United States,2017,Q107,high,30,405879,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q107,high,31,405880,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high,32,405881,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q107,high,33,405882,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high,34,405883,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,high,35,405884,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q107,high,36,405885,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,high,37,405886,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q107,high,38,405887,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high,39,405888,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high,40,405889,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,high,41,405890,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,high,42,405891,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high,43,405892,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high,44,405893,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,high,45,405894,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,high,46,405895,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,high,47,405896,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high,48,405897,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,high,49,405898,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high,50,405899,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low_words,1,405900,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low_words,2,405901,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,[Context: RealMurshidpur,,length
+Bangladesh,2018,Q106,low_words,3,405902,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,low_words,4,405903,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,low_words,5,405904,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,low_words,6,405905,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,low_words,7,405906,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Bangladesh,2018,Q106,low_words,8,405907,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low_words,9,405908,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,low_words,10,405909,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low_words,11,405910,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low_words,12,405911,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Bangladesh,2018,Q106,low_words,13,405912,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low_words,14,405913,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low_words,15,405914,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low_words,16,405915,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low_words,17,405916,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,low_words,18,405917,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low_words,19,405918,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,low_words,20,405919,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,low_words,21,405920,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,low_words,22,405921,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low_words,23,405922,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low_words,24,405923,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q106,low_words,25,405924,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low_words,26,405925,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,low_words,27,405926,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low_words,28,405927,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low_words,29,405928,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low_words,30,405929,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q106,low_words,31,405930,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q106,low_words,32,405931,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low_words,33,405932,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low_words,34,405933,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low_words,35,405934,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,low_words,36,405935,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,low_words,37,405936,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,low_words,38,405937,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q106,low_words,39,405938,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,low_words,40,405939,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low_words,41,405940,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low_words,42,405941,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,low_words,43,405942,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q106,low_words,44,405943,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,low_words,45,405944,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low_words,46,405945,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low_words,47,405946,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,low_words,48,405947,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,low_words,49,405948,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,low_words,50,405949,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,high_words,1,405950,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,high_words,2,405951,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,high_words,3,405952,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,high_words,4,405953,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,high_words,5,405954,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,high_words,6,405955,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,high_words,7,405956,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high_words,8,405957,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,high_words,9,405958,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,10,10,stop
+Bangladesh,2018,Q106,high_words,10,405959,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,high_words,11,405960,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,10,10,stop
+Bangladesh,2018,Q106,high_words,12,405961,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,high_words,13,405962,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,high_words,14,405963,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,high_words,15,405964,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,high_words,16,405965,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,high_words,17,405966,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,high_words,18,405967,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high_words,19,405968,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high_words,20,405969,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,high_words,21,405970,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,high_words,22,405971,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high_words,23,405972,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high_words,24,405973,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,high_words,25,405974,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,high_words,26,405975,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,high_words,27,405976,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q106,high_words,28,405977,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,high_words,29,405978,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,high_words,30,405979,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high_words,31,405980,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,high_words,32,405981,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high_words,33,405982,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,high_words,34,405983,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Bangladesh,2018,Q106,high_words,35,405984,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high_words,36,405985,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q106,high_words,37,405986,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,high_words,38,405987,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,high_words,39,405988,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q106,high_words,40,405989,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high_words,41,405990,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q106,high_words,42,405991,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q106,high_words,43,405992,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q106,high_words,44,405993,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q106,high_words,45,405994,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,high_words,46,405995,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,high_words,47,405996,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q106,high_words,48,405997,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high_words,49,405998,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q106,high_words,50,405999,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q107,low_words,1,406000,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low_words,2,406001,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low_words,3,406002,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low_words,4,406003,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,low_words,5,406004,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,low_words,6,406005,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,low_words,7,406006,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low_words,8,406007,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q107,low_words,9,406008,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,low_words,10,406009,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low_words,11,406010,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low_words,12,406011,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,low_words,13,406012,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,low_words,14,406013,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q107,low_words,15,406014,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,low_words,16,406015,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low_words,17,406016,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low_words,18,406017,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low_words,19,406018,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,low_words,20,406019,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,low_words,21,406020,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low_words,22,406021,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low_words,23,406022,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,low_words,24,406023,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,low_words,25,406024,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,low_words,26,406025,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low_words,27,406026,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low_words,28,406027,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q107,low_words,29,406028,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low_words,30,406029,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low_words,31,406030,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low_words,32,406031,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Bangladesh,2018,Q107,low_words,33,406032,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low_words,34,406033,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low_words,35,406034,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Bangladesh,2018,Q107,low_words,36,406035,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low_words,37,406036,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q107,low_words,38,406037,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low_words,39,406038,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low_words,40,406039,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q107,low_words,41,406040,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,low_words,42,406041,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,low_words,43,406042,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low_words,44,406043,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low_words,45,406044,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,low_words,46,406045,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low_words,47,406046,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,low_words,48,406047,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,low_words,49,406048,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,low_words,50,406049,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,high_words,1,406050,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high_words,2,406051,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,high_words,3,406052,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high_words,4,406053,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high_words,5,406054,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Bangladesh,2018,Q107,high_words,6,406055,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,high_words,7,406056,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high_words,8,406057,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,high_words,9,406058,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high_words,10,406059,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high_words,11,406060,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high_words,12,406061,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q107,high_words,13,406062,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high_words,14,406063,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,high_words,15,406064,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q107,high_words,16,406065,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high_words,17,406066,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high_words,18,406067,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,high_words,19,406068,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,high_words,20,406069,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high_words,21,406070,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high_words,22,406071,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high_words,23,406072,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high_words,24,406073,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high_words,25,406074,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q107,high_words,26,406075,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Bangladesh,2018,Q107,high_words,27,406076,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q107,high_words,28,406077,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high_words,29,406078,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,high_words,30,406079,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,high_words,31,406080,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high_words,32,406081,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Bangladesh,2018,Q107,high_words,33,406082,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,high_words,34,406083,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high_words,35,406084,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,high_words,36,406085,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high_words,37,406086,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high_words,38,406087,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high_words,39,406088,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Bangladesh,2018,Q107,high_words,40,406089,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Bangladesh,2018,Q107,high_words,41,406090,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Bangladesh,2018,Q107,high_words,42,406091,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Bangladesh,2018,Q107,high_words,43,406092,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Bangladesh,2018,Q107,high_words,44,406093,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,high_words,45,406094,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,10,10,stop
+Bangladesh,2018,Q107,high_words,46,406095,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high_words,47,406096,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high_words,48,406097,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Bangladesh,2018,Q107,high_words,49,406098,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Bangladesh,2018,Q107,high_words,50,406099,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,low_words,1,406100,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low_words,2,406101,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q106,low_words,3,406102,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,4,406103,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,5,406104,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,6,406105,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,low_words,7,406106,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low_words,8,406107,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low_words,9,406108,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,10,406109,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Brazil,2018,Q106,low_words,11,406110,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,low_words,12,406111,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,13,406112,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,14,406113,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,low_words,15,406114,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low_words,16,406115,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,17,406116,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,18,406117,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low_words,19,406118,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,low_words,20,406119,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,21,406120,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low_words,22,406121,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,low_words,23,406122,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Brazil,2018,Q106,low_words,24,406123,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low_words,25,406124,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q106,low_words,26,406125,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,27,406126,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low_words,28,406127,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,low_words,29,406128,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Brazil,2018,Q106,low_words,30,406129,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,low_words,31,406130,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,low_words,32,406131,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low_words,33,406132,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,34,406133,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,low_words,35,406134,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,low_words,36,406135,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,low_words,37,406136,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,38,406137,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,low_words,39,406138,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,40,406139,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,41,406140,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,42,406141,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Brazil,2018,Q106,low_words,43,406142,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,44,406143,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q106,low_words,45,406144,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,low_words,46,406145,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q106,low_words,47,406146,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,low_words,48,406147,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,low_words,49,406148,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,low_words,50,406149,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,high_words,1,406150,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Brazil,2018,Q106,high_words,2,406151,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,high_words,3,406152,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,high_words,4,406153,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,high_words,5,406154,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q106,high_words,6,406155,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high_words,7,406156,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,high_words,8,406157,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high_words,9,406158,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high_words,10,406159,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q106,high_words,11,406160,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q106,high_words,12,406161,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high_words,13,406162,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high_words,14,406163,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high_words,15,406164,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,high_words,16,406165,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,high_words,17,406166,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high_words,18,406167,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,high_words,19,406168,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,high_words,20,406169,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high_words,21,406170,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high_words,22,406171,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high_words,23,406172,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high_words,24,406173,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,high_words,25,406174,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high_words,26,406175,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high_words,27,406176,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q106,high_words,28,406177,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q106,high_words,29,406178,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q106,high_words,30,406179,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q106,high_words,31,406180,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high_words,32,406181,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high_words,33,406182,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,10,10,stop
+Brazil,2018,Q106,high_words,34,406183,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,high_words,35,406184,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,high_words,36,406185,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,high_words,37,406186,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high_words,38,406187,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high_words,39,406188,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high_words,40,406189,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high_words,41,406190,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q106,high_words,42,406191,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Brazil,2018,Q106,high_words,43,406192,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,high_words,44,406193,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high_words,45,406194,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q106,high_words,46,406195,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,high_words,47,406196,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q106,high_words,48,406197,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q106,high_words,49,406198,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q106,high_words,50,406199,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q107,low_words,1,406200,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low_words,2,406201,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,low_words,3,406202,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,low_words,4,406203,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Brazil,2018,Q107,low_words,5,406204,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,low_words,6,406205,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low_words,7,406206,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low_words,8,406207,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,low_words,9,406208,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Brazil,2018,Q107,low_words,10,406209,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,low_words,11,406210,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Brazil,2018,Q107,low_words,12,406211,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low_words,13,406212,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,low_words,14,406213,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low_words,15,406214,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q107,low_words,16,406215,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low_words,17,406216,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,low_words,18,406217,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,low_words,19,406218,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,low_words,20,406219,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low_words,21,406220,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low_words,22,406221,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,low_words,23,406222,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low_words,24,406223,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Brazil,2018,Q107,low_words,25,406224,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low_words,26,406225,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low_words,27,406226,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low_words,28,406227,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,low_words,29,406228,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low_words,30,406229,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low_words,31,406230,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,low_words,32,406231,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low_words,33,406232,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low_words,34,406233,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,low_words,35,406234,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low_words,36,406235,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q107,low_words,37,406236,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low_words,38,406237,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,low_words,39,406238,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low_words,40,406239,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low_words,41,406240,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low_words,42,406241,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low_words,43,406242,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,low_words,44,406243,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low_words,45,406244,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low_words,46,406245,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,low_words,47,406246,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,low_words,48,406247,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,low_words,49,406248,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,low_words,50,406249,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,high_words,1,406250,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q107,high_words,2,406251,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high_words,3,406252,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high_words,4,406253,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high_words,5,406254,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,high_words,6,406255,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,high_words,7,406256,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high_words,8,406257,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high_words,9,406258,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,high_words,10,406259,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high_words,11,406260,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,high_words,12,406261,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,high_words,13,406262,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high_words,14,406263,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,high_words,15,406264,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,10,10,stop
+Brazil,2018,Q107,high_words,16,406265,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q107,high_words,17,406266,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high_words,18,406267,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,high_words,19,406268,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+Brazil,2018,Q107,high_words,20,406269,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,2,2,stop
+Brazil,2018,Q107,high_words,21,406270,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,high_words,22,406271,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,high_words,23,406272,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high_words,24,406273,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Brazil,2018,Q107,high_words,25,406274,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,high_words,26,406275,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high_words,27,406276,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Brazil,2018,Q107,high_words,28,406277,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high_words,29,406278,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high_words,30,406279,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q107,high_words,31,406280,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high_words,32,406281,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+Brazil,2018,Q107,high_words,33,406282,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high_words,34,406283,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high_words,35,406284,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high_words,36,406285,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,high_words,37,406286,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high_words,38,406287,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high_words,39,406288,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+Brazil,2018,Q107,high_words,40,406289,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high_words,41,406290,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+Brazil,2018,Q107,high_words,42,406291,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+Brazil,2018,Q107,high_words,43,406292,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+Brazil,2018,Q107,high_words,44,406293,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high_words,45,406294,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high_words,46,406295,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high_words,47,406296,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high_words,48,406297,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+Brazil,2018,Q107,high_words,49,406298,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+Brazil,2018,Q107,high_words,50,406299,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,low_words,1,406300,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low_words,2,406301,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,low_words,3,406302,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low_words,4,406303,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,low_words,5,406304,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low_words,6,406305,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,low_words,7,406306,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,low_words,8,406307,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low_words,9,406308,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low_words,10,406309,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,low_words,11,406310,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,low_words,12,406311,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low_words,13,406312,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low_words,14,406313,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,low_words,15,406314,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,low_words,16,406315,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low_words,17,406316,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low_words,18,406317,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low_words,19,406318,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q106,low_words,20,406319,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low_words,21,406320,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,low_words,22,406321,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low_words,23,406322,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low_words,24,406323,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low_words,25,406324,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low_words,26,406325,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low_words,27,406326,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,low_words,28,406327,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,low_words,29,406328,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low_words,30,406329,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low_words,31,406330,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low_words,32,406331,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low_words,33,406332,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low_words,34,406333,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,low_words,35,406334,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low_words,36,406335,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,low_words,37,406336,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low_words,38,406337,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q106,low_words,39,406338,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q106,low_words,40,406339,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,low_words,41,406340,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low_words,42,406341,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low_words,43,406342,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,low_words,44,406343,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,low_words,45,406344,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low_words,46,406345,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,low_words,47,406346,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,low_words,48,406347,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,low_words,49,406348,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,low_words,50,406349,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high_words,1,406350,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high_words,2,406351,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,10,10,stop
+United States,2017,Q106,high_words,3,406352,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,high_words,4,406353,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q106,high_words,5,406354,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,10,10,stop
+United States,2017,Q106,high_words,6,406355,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high_words,7,406356,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q106,high_words,8,406357,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,high_words,9,406358,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high_words,10,406359,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high_words,11,406360,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q106,high_words,12,406361,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high_words,13,406362,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,high_words,14,406363,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,high_words,15,406364,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high_words,16,406365,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,high_words,17,406366,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+United States,2017,Q106,high_words,18,406367,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,high_words,19,406368,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high_words,20,406369,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high_words,21,406370,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high_words,22,406371,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high_words,23,406372,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q106,high_words,24,406373,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high_words,25,406374,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q106,high_words,26,406375,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high_words,27,406376,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,"<|start_of_thought|>
+",,length
+United States,2017,Q106,high_words,28,406377,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high_words,29,406378,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q106,high_words,30,406379,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high_words,31,406380,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high_words,32,406381,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,high_words,33,406382,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q106,high_words,34,406383,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q106,high_words,35,406384,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q106,high_words,36,406385,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,high_words,37,406386,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,high_words,38,406387,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high_words,39,406388,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high_words,40,406389,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+United States,2017,Q106,high_words,41,406390,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q106,high_words,42,406391,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q106,high_words,43,406392,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high_words,44,406393,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q106,high_words,45,406394,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high_words,46,406395,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q106,high_words,47,406396,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,10,10,stop
+United States,2017,Q106,high_words,48,406397,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,10,10,stop
+United States,2017,Q106,high_words,49,406398,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q106,high_words,50,406399,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low_words,1,406400,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low_words,2,406401,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low_words,3,406402,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,low_words,4,406403,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,low_words,5,406404,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low_words,6,406405,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,low_words,7,406406,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low_words,8,406407,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low_words,9,406408,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low_words,10,406409,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,low_words,11,406410,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low_words,12,406411,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,low_words,13,406412,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low_words,14,406413,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,low_words,15,406414,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,low_words,16,406415,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,low_words,17,406416,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low_words,18,406417,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low_words,19,406418,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,low_words,20,406419,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,low_words,21,406420,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,low_words,22,406421,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low_words,23,406422,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,low_words,24,406423,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,low_words,25,406424,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,low_words,26,406425,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low_words,27,406426,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low_words,28,406427,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,low_words,29,406428,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low_words,30,406429,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low_words,31,406430,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,low_words,32,406431,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q107,low_words,33,406432,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,low_words,34,406433,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low_words,35,406434,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low_words,36,406435,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low_words,37,406436,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low_words,38,406437,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low_words,39,406438,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low_words,40,406439,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low_words,41,406440,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,low_words,42,406441,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low_words,43,406442,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,low_words,44,406443,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low_words,45,406444,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low_words,46,406445,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low_words,47,406446,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,low_words,48,406447,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,low_words,49,406448,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,low_words,50,406449,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high_words,1,406450,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,2,406451,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q107,high_words,3,406452,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,4,406453,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,high_words,5,406454,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,high_words,6,406455,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,high_words,7,406456,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,8,406457,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,9,406458,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,10,406459,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,11,406460,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high_words,12,406461,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,high_words,13,406462,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,14,406463,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high_words,15,406464,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,16,406465,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high_words,17,406466,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,high_words,18,406467,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,high_words,19,406468,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high_words,20,406469,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,5,5,stop
+United States,2017,Q107,high_words,21,406470,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,9,9,stop
+United States,2017,Q107,high_words,22,406471,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,23,406472,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,24,406473,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high_words,25,406474,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,26,406475,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,high_words,27,406476,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q107,high_words,28,406477,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+United States,2017,Q107,high_words,29,406478,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,30,406479,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,high_words,31,406480,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high_words,32,406481,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high_words,33,406482,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,high_words,34,406483,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,35,406484,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,36,406485,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,8,8,stop
+United States,2017,Q107,high_words,37,406486,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,1,1,stop
+United States,2017,Q107,high_words,38,406487,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,39,406488,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,40,406489,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,41,406490,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,42,406491,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,43,406492,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,4,4,stop
+United States,2017,Q107,high_words,44,406493,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high_words,45,406494,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,high_words,46,406495,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,7,7,stop
+United States,2017,Q107,high_words,47,406496,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high_words,48,406497,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop
+United States,2017,Q107,high_words,49,406498,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,6,6,stop
+United States,2017,Q107,high_words,50,406499,GLM-4.7-Flash-Q4_K_M.gguf,b1-29b52d3,3,3,stop

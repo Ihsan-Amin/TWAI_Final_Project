@@ -1,0 +1,16 @@
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.Rhistory
+.venv/
+.env
+*.docx
+*.doc
+*.pdf
+*.zip
+*.html
+/results/
+/outputs/
+/fresh_*/
+/survey_rebuilt.csv
+/node_modules/
